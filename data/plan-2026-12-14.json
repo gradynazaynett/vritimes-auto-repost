@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T13:22:53.824580+07:00",
+  "generated_at": "2026-12-14T14:25:36.085900+07:00",
   "window_start_wib": "2026-12-12T00:00:00+07:00",
-  "window_end_wib": "2026-12-14T08:30:00+07:00",
+  "window_end_wib": "2026-12-14T14:25:21.603987+07:00",
   "used_fallback_window": false,
   "dry_run": true,
   "slots": [
@@ -11,69 +11,51 @@
       "time_wib": "09:00",
       "theme": "Berita korporasi / pengumuman paling kuat",
       "article": {
-        "url": "https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5",
-        "title": "Waskita Beton Precast Raih Peningkatan Skor Green Product Readymix menjadi 90,5 dan Pertahankan Predikat Gold",
-        "company": "PT Waskita Beton Precast Tbk",
-        "published_at": "2026-12-14T07:15:00+07:00",
+        "url": "https://vritimes.com/id/articles/adb0e6de-7e60-476a-bff1-5270e21f1ba3/bcc2ef0f-edfc-4221-b0ed-c4b811eec11f",
+        "title": "MOBOT Bangun Ekosistem Motor Listrik, Gandeng 100 Mitra Lokal",
+        "company": "MOTAI",
+        "published_at": "2026-12-14T09:48:51+07:00",
         "category": "Korporasi",
-        "image_url": "tests/fixtures/images/bg_corporate.jpg",
-        "raw_image_url": "tests/fixtures/images/bg_corporate.jpg",
-        "body": "JAKARTA, 14 Desember 2026 — PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 sekaligus mempertahankan predikat Gold dari lembaga sertifikasi independen. Capaian ini menandai peningkatan signifikan dibandingkan penilaian tahun sebelumnya sebesar 86,2 berkat optimalisasi bahan baku ramah lingkungan serta efisiensi energi di 14 fasilitas batching plant yang beroperasi di berbagai wilayah Indonesia. Sepanjang 2026, perseroan juga mengalokasikan investasi sebesar Rp 48 miliar untuk modernisasi sistem daur ulang air limbah produksi yang mampu menekan emisi karbon hingga 18% per meter kubik beton. \"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" ujar Fajar Pratama, Direktur Operasi PT Waskita Beton Precast Tbk. Menurut data internal perusahaan, lebih dari 65% proyek strategis yang disuplai pada triwulan keempat 2026 telah mengadopsi formula beton hijau tersebut. Manajemen menargetkan seluruh lini precast dan readymix perseroan mampu mencapai efisiensi energi tambahan 10% pada 2027 sebagai bagian dari peta jalan keberlanjutan jangka panjang perusahaan.",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/cc9e08d0-cf92-4eae-a653-38db8c3fd2c5/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/cc9e08d0-cf92-4eae-a653-38db8c3fd2c5/public",
+        "body": "MOTAI memperkenalkan MOBOT BT-2 dan U+ME sebagai bagian dari pengembangan jaringan mobilitas cerdas, dengan target jangka panjang lebih dari 20.000 titik infrastruktur di Indonesia.\n\nJAKARTA — Peralihan menuju kendaraan listrik tidak hanya berbicara tentang mengganti mesin berbahan bakar minyak dengan motor bertenaga baterai. Ketersediaan tempat pengisian energi, kemudahan perawatan, hingga jaringan layanan menjadi bagian penting yang menentukan apakah teknologi tersebut benar-benar dapat digunakan dalam aktivitas sehari-hari.\n\nTantangan itulah yang coba dijawab MOTAI melalui kehadiran MOBOT dan U+ME di Indonesia. Dalam soft launching di Bali Coffee Club Jakarta, Lebak Bulus, Jakarta Selatan, Sabtu (12/12/2026), perusahaan teknologi tersebut memperkenalkan motor listrik pintar MOBOT BT-2 sekaligus memaparkan rencana pengembangan ekosistem mobilitas cerdas.\n\nPeluncuran tersebut turut mendapat dukungan dan ucapan selamat melalui karangan bunga dari sejumlah menteri, anggota DPR RI, Komisaris Utama PT BAPP Tommy Soeharto, serta berbagai pihak lainnya.\n\nAcara ini dihadiri sejumlah tokoh. Dari DPR RI hadir Iman Adi Nugraha, S.E., Ak. dan Rusda Mahmud (Komisi VII, Fraksi Partai Demokrat), serta H. Teuku Ibrahim, S.T., M.M. dan dr. Raja Faisal Manganju Sitorus (Komisi XIII, Fraksi Partai Demokrat). Hadir pula Wakil Komandan Pusat Polisi Militer Angkatan Darat Brigjen TNI Rory Achmad Sembiring, S.H. bersama istri, Ny. Nesti Juwita; Komisaris Utama PT Pelni Lisman Hasibuan; Staf Ahli Menteri UMKM Syahmud Ngabalin; dan Kepala Bagian Pengelolaan Data Kejaksaan Agung Alex Rahman, S.H., M.H.\n\nBaca Juga : https://voicejogja.com/pemerataan-ai-jadi-kunci-daya-saing-umkm-terlibat/\n\nTurut hadir Wakil Ketua Umum KADIN Indonesia drh. Cecep Muhammad Wahyudin, S.H., M.H., Prof. Dr. KH. Husnan Bey Fananie, M.A., ahli hukum Prof. Dr. Youngky Fernando, S.H., M.H., Executive Vice President PT Bank Central Asia Tbk (BCA) Ika Maya Sari Khaidir, Wakil Ketua Umum GM FKPPI Desy Silalahi, dan Sekretaris Jenderal PP Satria Ibu Yoni Agung Triharto. Dari kalangan pengusaha hadir Ir. Andreas Reza Nazaruddin, M.H., Tulus Midaryanto (PT Bumi Asri Prima Pratama), serta Dolly Adolina Prameswari (dosen dan pengusaha).\n\nLebih dari Sekadar Memperkenalkan Motor Listrik\n\nMOBOT dan U+ME merupakan dua merek dalam ekosistem MOTAI yang memiliki fokus berbeda. MOBOT berorientasi pada pengembangan dan manufaktur kendaraan, sedangkan U+ME menghubungkan layanan penjualan, pengisian energi, penukaran baterai, serta perawatan kendaraan.\n\nEkosistem tersebut dikembangkan dengan memadukan kecerdasan buatan atau artificial intelligence (AI), Internet of Things (IoT), perangkat keras pintar, teknologi cloud, dan layanan langsung kepada pengguna.\n\nPresiden Direktur MOBOT, Dr. Achmad Taufan Soedirdjo, S.H., M.H., mengatakan bahwa persaingan industri mobilitas mulai bergeser dari sekadar produk menuju pembangunan infrastruktur yang mendukung penggunaannya.\n\n\"Kami tidak datang hanya membawa motor. Kami membangun jaringan yang menghubungkan kendaraan, energi, cloud, stasiun tukar baterai, dan fasilitas pengisian daya dalam satu sistem,\" ujarnya.\n\nMelalui pendekatan tersebut, MOTAI ingin menghadirkan pengalaman berkendara listrik yang tidak berhenti pada pembelian kendaraan, tetapi juga mencakup kemudahan memperoleh energi dan layanan setelah pembelian.\n\nMOBOT BT-2 Terhubung dengan Smartphone\n\nProduk yang diperkenalkan dalam acara tersebut adalah MOBOT BT-2, motor listrik pintar yang dilengkapi konektivitas smartphone.\n\nMelalui aplikasi pada ponsel, pengguna dapat memantau lokasi kendaraan dan kondisi baterai. Fitur pelacakan lokasi juga dirancang membantu pemilik menemukan kendaraan ketika diparkir di area luas, seperti pusat perbelanjaan atau gedung parkir.\n\nMenurut Achmad Taufan, pengembangan fitur tersebut mempertimbangkan kebiasaan masyarakat Indonesia yang menggunakan sepeda motor untuk berbagai kebutuhan, mulai dari bekerja hingga menunjang aktivitas keluarga.\n\n\"Motor bagi masyarakat kita adalah alat kerja dan alat keluarga. Pengendara perlu tahu sisa baterainya sebelum jalan, dan perlu tahu motornya ada di mana. Itu yang kami jawab dengan BT-2,\" katanya.\n\nBT-2 juga menawarkan dua pilihan pengisian energi, yakni pengisian daya langsung (charging) dan penukaran baterai (battery swapping).\n\nPengisian daya dapat dilakukan ketika kendaraan diparkir di rumah atau kantor. Sementara itu, penukaran baterai ditujukan untuk mendukung pengguna dengan mobilitas tinggi, termasuk pengemudi ojek daring dan kurir, melalui stasiun yang kompatibel.\n\nTarget 20.000 Titik Infrastruktur dan Perluasan Kemitraan\n\nDi luar pengembangan kendaraan, U+ME menyiapkan jaringan infrastruktur mobilitas cerdas yang ditargetkan mencapai lebih dari 20.000 titik di Indonesia dalam rencana jangka panjang.\n\nTitik layanan tersebut direncanakan tersebar di kawasan permukiman, pusat komersial, dan pusat aktivitas logistik. Jaringannya akan menghubungkan fasilitas pengisian daya, stasiun penukaran baterai, layanan penjualan, serta perawatan kendaraan.\n\nPembangunan tahap awal akan difokuskan di kawasan Jabodetabek sebelum diperluas secara bertahap ke kota-kota lain.\n\nU+ME menyatakan telah menandatangani kerja sama dengan lebih dari 100 mitra lokal yang tersebar di Jakarta, Bandung, Surabaya, dan Bali. Angka tersebut menjadi bagian dari langkah awal pengembangan jaringan layanan di Indonesia.\n\nAchmad Taufan menyebut kemitraan lokal sebagai salah satu fondasi pengembangan bisnis tersebut. Perusahaan membuka peluang kerja sama bagi dealer sepeda motor, bengkel, hingga calon wirausaha dan pelaku usaha mikro, kecil, dan menengah (UMKM).\n\nMitra akan mendapatkan dukungan berupa platform teknologi, standar sistem energi, pengelolaan operasional digital, serta layanan terintegrasi. Bentuk kegiatan usaha yang ditawarkan meliputi penjualan kendaraan, penyediaan fasilitas pengisian daya, penukaran baterai, dan perawatan.\n\nU+ME juga memperkenalkan skema pemanfaatan sumber daya bersama dan pembagian hasil. Melalui skema ini, mitra diharapkan dapat berpartisipasi dalam jaringan tanpa harus membangun sendiri teknologi dan sistem pendukungnya.\n\n\"Bengkel di sudut kampung pun bisa menjadi bagian dari jaringan kami. Kami ingin UMKM ikut tumbuh bersama industri kendaraan listrik, bukan hanya menonton,\" kata Achmad Taufan.\n\nIndonesia Disiapkan Menjadi Pasar Percontohan\n\nMOTAI menempatkan Indonesia sebagai salah satu pusat pertumbuhan strategis di Asia Tenggara. Besarnya pasar sepeda motor dan beragamnya kebutuhan mobilitas masyarakat menjadi pertimbangan perusahaan dalam mengembangkan bisnisnya di Tanah Air.\n\nPengalaman membangun model bisnis, sistem operasional, dan jaringan layanan di Indonesia nantinya direncanakan menjadi landasan untuk ekspansi ke negara-negara lain di kawasan Asia Tenggara.\n\nAchmad Taufan mengatakan keberhasilan pengembangan tersebut akan bergantung pada kombinasi teknologi yang dibawa perusahaan dan pemahaman pasar yang dimiliki mitra lokal.\n\n\"Kami membawa teknologi, standar sistem energi, dan platform digital. Mitra lokal membawa pemahaman pasar. Kombinasi itulah yang kami uji di Indonesia,\" ujarnya.\n\nPengembangan MOTAI juga tidak berhenti pada kendaraan roda dua. Perusahaan menyampaikan rencana untuk mengembangkan robot pengiriman dan perangkat mobilitas cerdas lainnya bagi pasar Indonesia.\n\nNamun, pengembangan teknologi tersebut disebut tetap mempertimbangkan kebutuhan pasar dan kesiapan infrastruktur. Motor listrik BT-2 menjadi langkah awal untuk membangun fondasi jaringan energi dan data yang kelak dapat mendukung perangkat lain.\n\n\"Kami tidak terburu-buru. Fondasinya harus kuat dulu,\" kata Achmad Taufan.\n\nInfrastruktur Menjadi Penentu Masa Depan Kendaraan Listrik\n\nPeluncuran MOBOT BT-2 dan pengembangan U+ME memperlihatkan bahwa adopsi kendaraan listrik membutuhkan lebih dari sekadar kehadiran produk baru.\n\nKetersediaan infrastruktur pengisian energi, kemudahan perawatan, kesiapan jaringan layanan, serta keterlibatan pelaku usaha menjadi bagian yang saling berkaitan.\n\nBagi pengguna, pilihan teknologi baru pada akhirnya perlu dibuktikan melalui kemudahan dan manfaat dalam kegiatan sehari-hari. Sementara bagi pelaku usaha, perkembangan ekosistem kendaraan listrik dapat membuka ruang partisipasi melalui jaringan distribusi dan layanan pendukung.\n\nMOTAI kini memulai langkahnya di Indonesia dengan menggandeng mitra lokal, memperkenalkan MOBOT BT-2, dan menyiapkan pengembangan infrastruktur secara bertahap.\n\nTarget lebih dari 20.000 titik layanan dan rencana ekspansi regional masih menjadi agenda jangka panjang perusahaan. Realisasinya akan bergantung pada kemampuan membangun jaringan, kesiapan infrastruktur, serta penerimaan pasar.\n\nPada akhirnya, keberhasilan mobilitas listrik bukan hanya ditentukan oleh kecanggihan kendaraan, melainkan juga oleh ekosistem yang membuat teknologi tersebut semakin mudah dijangkau dan digunakan masyarakat. (RED)",
         "image_width": null,
         "image_height": null,
         "low_res": false
       },
-      "selection_reason": "Capaian korporasi dan sertifikasi hijau yang sangat kuat untuk slot pagi.",
+      "selection_reason": "Berita ekspansi dan peluncuran motor listrik yang kuat untuk slot pagi",
       "captions": {
-        "caption_default": "PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 dan mempertahankan predikat Gold berdasarkan penilaian lembaga sertifikasi independen. Capaian tersebut meningkat dari penilaian tahun sebelumnya sebesar 86,2. Perseroan turut mengalokasikan investasi sebesar 48 miliar rupiah untuk modernisasi sistem daur ulang air limbah produksi sepanjang tahun 2026 dan menargetkan efisiensi energi tambahan 10% pada tahun 2027.\n\n\"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" — Fajar Pratama (Direktur Operasi PT Waskita Beton Precast Tbk).\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5\n\n#VRITIMES #WaskitaBetonPrecast #GreenProduct #KonstruksiBerkelanjutan #Infrastruktur #PTWaskitaBetonPrecastTbk",
-        "caption_instagram": "PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 dan mempertahankan predikat Gold berdasarkan penilaian lembaga sertifikasi independen. Capaian tersebut meningkat dari penilaian tahun sebelumnya sebesar 86,2. Perseroan turut mengalokasikan investasi sebesar 48 miliar rupiah untuk modernisasi sistem daur ulang air limbah produksi sepanjang tahun 2026 dan menargetkan efisiensi energi tambahan 10% pada tahun 2027.\n\n\"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" — Fajar Pratama (Direktur Operasi PT Waskita Beton Precast Tbk).\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5\nLink di bio untuk akses cepat.\n\n#VRITIMES #WaskitaBetonPrecast #GreenProduct #KonstruksiBerkelanjutan #Infrastruktur #PTWaskitaBetonPrecastTbk",
+        "caption_default": "MOTAI resmi memperkenalkan motor listrik pintar MOBOT BT-2 dan U+ME di Bali Coffee Club Jakarta pada tanggal 12 Desember 2026. Dalam langkah strategis ini, U+ME telah berhasil menggandeng lebih dari 100 mitra lokal di berbagai kota besar dengan target jangka panjang membangun lebih dari 20.000 titik infrastruktur pendukung.\n\nMenanggapi pencapaian penting tersebut, Presiden Direktur MOBOT Dr. Achmad Taufan Soedirdjo, S.H., M.H. menyatakan, \"Kami tidak datang hanya membawa motor. Kami membangun jaringan yang menghubungkan kendaraan, energi, cloud, stasiun tukar baterai, dan fasilitas pengisian daya dalam satu sistem.\"\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/adb0e6de-7e60-476a-bff1-5270e21f1ba3/bcc2ef0f-edfc-4221-b0ed-c4b811eec11f\n\n#VRITIMES #MOTAI #MOBOT #MotorListrik #Bisnis #Korporasi",
+        "caption_instagram": "MOTAI resmi memperkenalkan motor listrik pintar MOBOT BT-2 dan U+ME di Bali Coffee Club Jakarta pada tanggal 12 Desember 2026. Dalam langkah strategis ini, U+ME telah berhasil menggandeng lebih dari 100 mitra lokal di berbagai kota besar dengan target jangka panjang membangun lebih dari 20.000 titik infrastruktur pendukung.\n\nMenanggapi pencapaian penting tersebut, Presiden Direktur MOBOT Dr. Achmad Taufan Soedirdjo, S.H., M.H. menyatakan, \"Kami tidak datang hanya membawa motor. Kami membangun jaringan yang menghubungkan kendaraan, energi, cloud, stasiun tukar baterai, dan fasilitas pengisian daya dalam satu sistem.\"\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/adb0e6de-7e60-476a-bff1-5270e21f1ba3/bcc2ef0f-edfc-4221-b0ed-c4b811eec11f\nLink di bio untuk akses cepat.\n\n#VRITIMES #MOTAI #MOBOT #MotorListrik #Bisnis #Korporasi",
         "hashtags": [
           "#VRITIMES",
-          "#WaskitaBetonPrecast",
-          "#GreenProduct",
-          "#KonstruksiBerkelanjutan",
-          "#Infrastruktur",
-          "#PTWaskitaBetonPrecastTbk"
+          "#MOTAI",
+          "#MOBOT",
+          "#MotorListrik",
+          "#Bisnis",
+          "#Korporasi"
         ],
-        "word_count": 99,
+        "word_count": 86,
         "facts": {
           "key_facts": [
-            "PT Waskita Beton Precast Tbk meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 dan mempertahankan predikat Gold.",
-            "Capaian tersebut meningkat dari penilaian tahun sebelumnya sebesar 86,2.",
-            "Perseroan mengalokasikan investasi sebesar Rp 48 miliar untuk modernisasi sistem daur ulang air limbah produksi sepanjang 2026.",
-            "Manajemen menargetkan efisiensi energi tambahan 10% pada 2027."
+            "MOTAI memperkenalkan motor listrik pintar MOBOT BT-2 dan U+ME dengan target jangka panjang lebih dari 20.000 titik infrastruktur.",
+            "Peluncuran MOBOT BT-2 dilaksanakan di Bali Coffee Club Jakarta, Lebak Bulus, Jakarta Selatan pada tanggal 12 Desember 2026.",
+            "MOBOT BT-2 dilengkapi dengan konektivitas smartphone yang memungkinkan pengguna memantau lokasi kendaraan dan kondisi baterai.",
+            "U+ME telah menandatangani kerja sama dengan lebih dari 100 mitra lokal di Jakarta, Bandung, Surabaya, dan Bali."
           ],
           "key_numbers": [
-            "90,5",
-            "86,2",
-            "14",
-            "2026",
-            "48 miliar",
-            "18%",
-            "65%",
-            "2026",
-            "10%",
-            "2027"
+            "20.000",
+            "100"
           ],
           "direct_quote": {
-            "quote": "Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,",
-            "speaker_name": "Fajar Pratama",
-            "speaker_role": "Direktur Operasi PT Waskita Beton Precast Tbk"
+            "quote": "Kami tidak datang hanya membawa motor. Kami membangun jaringan yang menghubungkan kendaraan, energi, cloud, stasiun tukar baterai, dan fasilitas pengisian daya dalam satu sistem,",
+            "speaker_name": "Dr. Achmad Taufan Soedirdjo, S.H., M.H.",
+            "speaker_role": "Presiden Direktur MOBOT"
           },
-          "external_sources": [
-            "lembaga sertifikasi independen"
-          ],
+          "external_sources": [],
           "verified_numbers": [
-            "90,5",
-            "86,2",
-            "14",
-            "2026",
-            "48 miliar",
-            "18%",
-            "65%",
-            "2026",
-            "10%",
-            "2027"
+            "20.000",
+            "100"
           ],
           "dropped_numbers": [],
           "quote_verified": true
@@ -89,64 +71,46 @@
       "time_wib": "13:00",
       "theme": "Human-interest, CSR, atau komunitas",
       "article": {
-        "url": "https://www.vritimes.com/id/articles/sucofindo-hut-70-akses-air-bersih-kepahiang",
-        "title": "Rayakan HUT ke-70, SUCOFINDO Hadirkan Perluas Akses Air Bersih bagi Masyarakat Kepahiang, Bengkulu",
-        "company": "SUCOFINDO",
-        "published_at": "2026-12-13T14:20:00+07:00",
-        "category": "CSR & Komunitas",
-        "image_url": "tests/fixtures/images/bg_csr.jpg",
-        "raw_image_url": "tests/fixtures/images/bg_csr.jpg",
-        "body": "KEPAHIANG, 13 Desember 2026 — Dalam rangka merayakan Hari Ulang Tahun ke-70, PT SUCOFINDO meresmikan program Tanggung Jawab Sosial dan Lingkungan berupa pembangunan fasilitas sumur bor dan jaringan distribusi air bersih bagi lebih dari 420 kepala keluarga di Kabupaten Kepahiang, Provinsi Bengkulu. Inisiatif sosial ini dilaksanakan bekerja sama dengan pemerintah daerah dan kelompok masyarakat desa untuk mengatasi kendala pasokan air bersih yang kerap terjadi saat musim kemarau panjang. Selain pembangunan infrastruktur berkapasitas 35.000 liter per hari, tim SUCOFINDO juga memberikan pelatihan perawatan berkala dan pengujian kualitas air laboratorium secara gratis selama 12 bulan pertama. \"Akses air bersih yang layak merupakan fondasi kesehatan dan produktivitas masyarakat desa, sehingga program ini kami rancang agar berkelanjutan dan dikelola mandiri oleh warga,\" ujar Budi Santoso, Kepala Divisi TJSL PT SUCOFINDO. Program ini merupakan bagian dari rangkaian 70 aksi sosial perusahaan di seluruh Indonesia sepanjang 2026 yang berfokus pada air bersih, pendidikan dasar, serta pemberdayaan UMKM lokal di sekitar wilayah operasional.",
+        "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/96d59209-347f-42c7-a4ca-69efd60c4659",
+        "title": "Sambut HUT ke-131 BRI, Region 6 Salurkan Bantuan CSR untuk Masyarakat Sekitar",
+        "company": "BRI",
+        "published_at": "2026-12-12T20:41:10+07:00",
+        "category": "CSR",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/2ccd05a5-4e48-44f3-8dfa-d42607220333/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/2ccd05a5-4e48-44f3-8dfa-d42607220333/public",
+        "body": "Dalam rangka menyemarakkan rangkaian peringatan Hari Ulang Tahun (HUT) ke-131 BRI, BRI Region 6 terus menunjukkan komitmen dan kepeduliannya terhadap masyarakat melalui penyaluran bantuan sosial dalam program Corporate Social Responsibility (CSR).\n\nKegiatan ini merupakan salah satu wujud nyata kepedulian dan tanggung jawab sosial BRI untuk memberikan manfaat positif bagi masyarakat, khususnya warga yang berada di sekitar lingkungan operasional perusahaan. Melalui program CSR ini, BRI tidak hanya hadir sebagai lembaga perbankan yang berfokus pada layanan dan pertumbuhan bisnis, tetapi juga sebagai mitra masyarakat yang senantiasa berupaya memberikan kontribusi bagi lingkungan dan kehidupan sosial.\n\nMomentum peringatan HUT ke-131 BRI menjadi kesempatan bagi seluruh Insan BRILiaN untuk memperkuat semangat berbagi, meningkatkan kepedulian sosial, serta menghadirkan nilai-nilai kebaikan yang dapat dirasakan secara langsung oleh masyarakat.\n\nMelalui kegiatan ini, BRI Region 6 berharap bantuan yang disalurkan dapat memberikan manfaat dan membantu memenuhi kebutuhan masyarakat penerima bantuan. Ke depan, BRI Region 6 akan terus memperkuat komitmen untuk tumbuh bersama masyarakat melalui berbagai program sosial yang berkelanjutan.",
         "image_width": null,
         "image_height": null,
         "low_res": false
       },
-      "selection_reason": "Program CSR dan komunitas yang relevan untuk slot siang.",
+      "selection_reason": "Penyaluran CSR dan kepedulian sosial yang pas untuk slot siang",
       "captions": {
-        "caption_default": "PT SUCOFINDO merayakan HUT ke-70 dengan meresmikan fasilitas sumur bor dan jaringan distribusi air bersih di Kabupaten Kepahiang, Provinsi Bengkulu, pada 2026. Program TJSL ini dirancang untuk mengatasi krisis air bersih bagi 420 kepala keluarga yang sering kesulitan saat musim kemarau. Fasilitas baru ini memiliki kapasitas 35.000 liter air per hari dan didampingi pelatihan gratis selama 12 bulan pertama, sejalan dengan komitmen pemerintah daerah dalam meningkatkan kesejahteraan warga.\n\n\"Akses air bersih yang layak merupakan fondasi kesehatan dan produktivitas masyarakat desa, sehingga program ini kami rancang agar berkelanjutan dan dikelola mandiri oleh warga,\" — Budi Santoso (Kepala Divisi TJSL PT SUCOFINDO). Melalui inisiatif ini, perusahaan berharap infrastruktur yang dibangun dapat dimanfaatkan secara optimal oleh masyarakat sekitar.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/sucofindo-hut-70-akses-air-bersih-kepahiang\n\n#VRITIMES #SUCOFINDO #CSR #AirBersih #Bengkulu #CSRKomunitas",
-        "caption_instagram": "PT SUCOFINDO merayakan HUT ke-70 dengan meresmikan fasilitas sumur bor dan jaringan distribusi air bersih di Kabupaten Kepahiang, Provinsi Bengkulu, pada 2026. Program TJSL ini dirancang untuk mengatasi krisis air bersih bagi 420 kepala keluarga yang sering kesulitan saat musim kemarau. Fasilitas baru ini memiliki kapasitas 35.000 liter air per hari dan didampingi pelatihan gratis selama 12 bulan pertama, sejalan dengan komitmen pemerintah daerah dalam meningkatkan kesejahteraan warga.\n\n\"Akses air bersih yang layak merupakan fondasi kesehatan dan produktivitas masyarakat desa, sehingga program ini kami rancang agar berkelanjutan dan dikelola mandiri oleh warga,\" — Budi Santoso (Kepala Divisi TJSL PT SUCOFINDO). Melalui inisiatif ini, perusahaan berharap infrastruktur yang dibangun dapat dimanfaatkan secara optimal oleh masyarakat sekitar.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/sucofindo-hut-70-akses-air-bersih-kepahiang\nLink di bio untuk akses cepat.\n\n#VRITIMES #SUCOFINDO #CSR #AirBersih #Bengkulu #CSRKomunitas",
+        "caption_default": "BRI Region 6 menyalurkan bantuan CSR dalam rangka memperingati perayaan HUT ke-131 BRI yang dilaksanakan bagi masyarakat di sekitar wilayah lingkungan operasional kantor.\n\nPenyaluran bantuan sosial ini merupakan wujud nyata kepedulian perusahaan terhadap lingkungan sekitar sekaligus komitmen untuk terus tumbuh bersama masyarakat melalui program sosial yang berkelanjutan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/96d59209-347f-42c7-a4ca-69efd60c4659\n\n#VRITIMES #BRI #CSR #BantuanSosial #HUTBRI",
+        "caption_instagram": "BRI Region 6 menyalurkan bantuan CSR dalam rangka memperingati perayaan HUT ke-131 BRI yang dilaksanakan bagi masyarakat di sekitar wilayah lingkungan operasional kantor.\n\nPenyaluran bantuan sosial ini merupakan wujud nyata kepedulian perusahaan terhadap lingkungan sekitar sekaligus komitmen untuk terus tumbuh bersama masyarakat melalui program sosial yang berkelanjutan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/96d59209-347f-42c7-a4ca-69efd60c4659\nLink di bio untuk akses cepat.\n\n#VRITIMES #BRI #CSR #BantuanSosial #HUTBRI",
         "hashtags": [
           "#VRITIMES",
-          "#SUCOFINDO",
+          "#BRI",
           "#CSR",
-          "#AirBersih",
-          "#Bengkulu",
-          "#CSRKomunitas"
+          "#BantuanSosial",
+          "#HUTBRI"
         ],
-        "word_count": 115,
+        "word_count": 47,
         "facts": {
           "key_facts": [
-            "SUCOFINDO merayakan HUT ke-70 dengan membangun fasilitas sumur bor dan jaringan distribusi air bersih di Kabupaten Kepahiang, Provinsi Bengkulu.",
-            "Program ini ditujukan bagi lebih dari 420 kepala keluarga di Kabupaten Kepahiang untuk mengatasi kendala pasokan air bersih saat musim kemarau.",
-            "Infrastruktur air bersih yang dibangun memiliki kapasitas 35.000 liter per hari.",
-            "SUCOFINDO memberikan pelatihan perawatan berkala dan pengujian kualitas air laboratorium secara gratis selama 12 bulan pertama."
+            "BRI Region 6 menyalurkan bantuan CSR dalam rangka HUT ke-131 BRI.",
+            "Penyaluran bantuan sosial ini merupakan wujud kepedulian terhadap masyarakat sekitar lingkungan operasional.",
+            "BRI Region 6 berkomitmen untuk terus tumbuh bersama masyarakat melalui program sosial yang berkelanjutan."
           ],
           "key_numbers": [
-            "ke-70",
-            "420",
-            "35.000",
-            "12",
-            "70",
-            "2026"
+            "ke-131"
           ],
-          "direct_quote": {
-            "quote": "Akses air bersih yang layak merupakan fondasi kesehatan dan produktivitas masyarakat desa, sehingga program ini kami rancang agar berkelanjutan dan dikelola mandiri oleh warga,",
-            "speaker_name": "Budi Santoso",
-            "speaker_role": "Kepala Divisi TJSL PT SUCOFINDO"
-          },
-          "external_sources": [
-            "pemerintah daerah"
-          ],
+          "direct_quote": null,
+          "external_sources": [],
           "verified_numbers": [
-            "ke-70",
-            "420",
-            "35.000",
-            "12",
-            "70",
-            "2026"
+            "ke-131"
           ],
           "dropped_numbers": [],
-          "quote_verified": true
+          "quote_verified": false
         }
       },
       "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-14/slot-2.jpg",
@@ -159,64 +123,52 @@
       "time_wib": "16:00",
       "theme": "Tips, teknologi, riset, atau edukatif",
       "article": {
-        "url": "https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik",
-        "title": "Tips Memilih Peralatan Elektronik yang Hemat Listrik agar Tagihan Bulanan Lebih Terkendali",
+        "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/a9aac7d0-b935-4eb7-9d43-7a1ffc8c2fee",
+        "title": "5 Kebiasaan Sederhana untuk Membangun Masa Depan yang Lebih Baik",
         "company": "Bank Neo Commerce",
-        "published_at": "2026-12-12T10:30:00+07:00",
+        "published_at": "2026-12-13T00:17:09+07:00",
         "category": "Tips & Edukasi",
-        "image_url": "tests/fixtures/images/bg_tips.jpg",
-        "raw_image_url": "tests/fixtures/images/bg_tips.jpg",
-        "body": "JAKARTA, 12 Desember 2026 — Pengeluaran listrik rumah tangga sering kali menjadi salah satu pos biaya rutin terbesar setiap bulan, terutama bagi keluarga muda dan pelaku usaha rumahan. PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi agar arus kas bulanan tetap sehat dan terkendali. Langkah pertama adalah memperhatikan label Tanda Hemat Energi berbintang empat atau lima dari Kementerian ESDM yang terbukti mampu memangkas konsumsi daya hingga 30% dibandingkan perangkat konvensional. Kedua, pilih perangkat berteknologi inverter untuk pendingin ruangan dan lemari es karena konsumsi listriknya lebih stabil saat menyala lebih dari 8 jam sehari. \"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" ujar Rina Wijaya, Head of Financial Literacy Bank Neo Commerce. Menurut data survei literasi keuangan internal terhadap 1.500 responden perkotaan, rumah tangga yang mengganti lampu konvensional ke LED dan mengatur suhu AC di 25 derajat Celsius dapat menghemat tagihan listrik rata-rata Rp 180.000 hingga Rp 320.000 per bulan.",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/90956514-28e5-4bf5-a332-30d24c03727b/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/90956514-28e5-4bf5-a332-30d24c03727b/public",
+        "body": "Mempersiapkan masa depan dapat dimulai dari kebiasaan kecil yang dilakukan secara konsisten. Mulai dari lebih peduli terhadap lingkungan, mengatur konsumsi, hingga mengelola keuangan, setiap keputusan sehari-hari dapat membentuk kualitas hidup dalam jangka panjang.\n\nBerikut lima kebiasaan sederhana yang bisa mulai diterapkan:\n\n1. Membiasakan Diri Memilah Sampah\n\nMemisahkan sampah organik, anorganik, dan bahan yang dapat didaur ulang membantu mengurangi limbah sekaligus membangun kepedulian terhadap lingkungan. Kebiasaan ini juga melatih seseorang untuk lebih bertanggung jawab terhadap barang yang digunakan dan dibuang.\n\n2. Membawa Perlengkapan Pakai Ulang\n\nMembawa botol minum, tas belanja, atau wadah makan sendiri dapat mengurangi penggunaan produk sekali pakai. Selain lebih ramah lingkungan, kebiasaan ini juga membantu mengurangi pengeluaran kecil yang sering tidak disadari.\n\n3. Lebih Bijak dalam Berbelanja\n\nMembuat daftar kebutuhan sebelum berbelanja, membandingkan harga, dan mempertimbangkan kembali pembelian impulsif dapat membantu mengendalikan konsumsi. Dengan begitu, pengeluaran bisa dialokasikan untuk kebutuhan yang lebih penting.\n\n4. Menyisihkan Penghasilan Secara Rutin\n\nMenyisihkan sebagian penghasilan di awal bulan dapat membantu membangun kebiasaan menabung. Dana tersebut bisa dialokasikan untuk kebutuhan darurat, rencana perjalanan, pendidikan, maupun tujuan finansial lainnya.\n\n5. Mulai Mempelajari Instrumen Investasi\n\nSetelah memiliki kebiasaan mengatur pengeluaran dan menyisihkan dana, langkah berikutnya adalah mengenal instrumen investasi. Memahami karakteristik, potensi keuntungan, dan risiko setiap produk dapat membantu seseorang menentukan pilihan sesuai tujuan keuangan dan profil risikonya.\n\nSalah satu instrumen yang dapat dipelajari adalah reksa dana. Produk investasi ini memungkinkan masyarakat berinvestasi melalui pengelolaan dana secara kolektif oleh Manajer Investasi. Sebelum memulainya, ada beberapa hal mendasar yang perlu dipahami.\n\nMembangun masa depan finansial membutuhkan proses dan kedisiplinan. Mempelajari instrumen investasi, menyisihkan dana secara rutin, serta memahami risiko merupakan kebiasaan yang dapat dimulai dari sekarang. Setiap keputusan sebaiknya disesuaikan dengan kebutuhan dan kemampuan masing-masing.\n\nPerkembangan layanan digital membuat transaksi reksa dana dapat dilakukan secara online. Melalui reksa dana online di neobank, pengguna dapat mengakses pilihan produk reksa dana yang tersedia melalui aplikasi.\n\nSalah satu pilihan yang tersedia adalah reksa dana melalui mitra di aplikasi neobank dari Bank Neo Commerce. Dengan minimum pembelian mulai dari Rp10.000, pengguna dapat mengakses berbagai pilihan produk reksa dana yang dikelola oleh perusahaan Manajer Investasi profesional. Setiap produk memiliki karakteristik, komposisi portofolio, dan tingkat risiko yang berbeda.\n\nSebelum melakukan transaksi, pengguna perlu membaca informasi produk, memahami risiko, serta memastikan produk yang dipilih sesuai dengan tujuan dan profil risiko.\n\nInvestasi reksa dana mengandung risiko. Calon investor wajib membaca dan memahami prospektus serta Ringkasan Informasi Produk sebelum melakukan investasi. Kinerja masa lalu tidak mencerminkan kinerja di masa mendatang.\n\nCalon investor wajib membaca dan memahami prospektus, Fund Fact Sheet, serta Ringkasan Informasi Produk dan Layanan (RIPLAY) sebelum melakukan investasi.\n\nJika ingin mulai investasi reksa dana, unduh aplikasi neobank melalui PlayStore atau App Store . Untuk informasi lebih lanjut, kunjungi halaman Reksa Dana di website resmi Bank Neo Commerce .\n\nPT Bank Neo Commerce Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dan Bank Indonesia (BI), serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS).",
         "image_width": null,
         "image_height": null,
         "low_res": false
       },
-      "selection_reason": "Tips keuangan dan edukasi rumah tangga yang tepat untuk slot sore.",
+      "selection_reason": "Tips praktis dan edukatif untuk publik dan pembaca umum",
       "captions": {
-        "caption_default": "PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi pada minggu ini di Jakarta. Perangkat dengan label Tanda Hemat Energi bintang empat atau lima terbukti dapat memangkas konsumsi daya hingga 30%. Selain itu, teknologi inverter sangat disarankan untuk pendingin ruangan dan lemari es yang menyala lebih dari 8 jam sehari demi menekan pengeluaran. Menurut data Kementerian ESDM, penggantian lampu ke LED serta pengaturan suhu AC di 25 derajat Celsius juga berkontribusi besar menghemat tagihan listrik bulanan.\n\n\"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" — Rina Wijaya (Head of Financial Literacy Bank Neo Commerce).\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #HematEnergi #Edukasi #TipsEdukasi",
-        "caption_instagram": "PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi pada minggu ini di Jakarta. Perangkat dengan label Tanda Hemat Energi bintang empat atau lima terbukti dapat memangkas konsumsi daya hingga 30%. Selain itu, teknologi inverter sangat disarankan untuk pendingin ruangan dan lemari es yang menyala lebih dari 8 jam sehari demi menekan pengeluaran. Menurut data Kementerian ESDM, penggantian lampu ke LED serta pengaturan suhu AC di 25 derajat Celsius juga berkontribusi besar menghemat tagihan listrik bulanan.\n\n\"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" — Rina Wijaya (Head of Financial Literacy Bank Neo Commerce).\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #HematEnergi #Edukasi #TipsEdukasi",
+        "caption_default": "PT Bank Neo Commerce Tbk menyatakan bahwa mempersiapkan masa depan dapat dimulai dari lima kebiasaan sederhana seperti memilah sampah, membawa perlengkapan pakai ulang, bijak berbelanja, menyisihkan penghasilan, dan mempelajari instrumen investasi. Transaksi reksa dana kini dapat dilakukan secara online melalui aplikasi neobank dengan minimum pembelian mulai dari Rp10.000.\n\nKebiasaan finansial yang bijak dan terencana sejak dini memberikan dampak positif bagi stabilitas keuangan jangka panjang masyarakat. Menurut data Otoritas Jasa Keuangan (OJK), pemahaman literasi keuangan yang baik membantu nasabah dalam memilih produk perbankan dan investasi yang aman sesuai kebutuhan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/a9aac7d0-b935-4eb7-9d43-7a1ffc8c2fee\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #InvestasiAman #EdukasiFinansial #TipsEdukasi",
+        "caption_instagram": "PT Bank Neo Commerce Tbk menyatakan bahwa mempersiapkan masa depan dapat dimulai dari lima kebiasaan sederhana seperti memilah sampah, membawa perlengkapan pakai ulang, bijak berbelanja, menyisihkan penghasilan, dan mempelajari instrumen investasi. Transaksi reksa dana kini dapat dilakukan secara online melalui aplikasi neobank dengan minimum pembelian mulai dari Rp10.000.\n\nKebiasaan finansial yang bijak dan terencana sejak dini memberikan dampak positif bagi stabilitas keuangan jangka panjang masyarakat. Menurut data Otoritas Jasa Keuangan (OJK), pemahaman literasi keuangan yang baik membantu nasabah dalam memilih produk perbankan dan investasi yang aman sesuai kebutuhan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/a9aac7d0-b935-4eb7-9d43-7a1ffc8c2fee\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #InvestasiAman #EdukasiFinansial #TipsEdukasi",
         "hashtags": [
           "#VRITIMES",
           "#BankNeoCommerce",
           "#TipsKeuangan",
-          "#HematEnergi",
-          "#Edukasi",
+          "#InvestasiAman",
+          "#EdukasiFinansial",
           "#TipsEdukasi"
         ],
-        "word_count": 112,
+        "word_count": 88,
         "facts": {
           "key_facts": [
-            "PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi.",
-            "Perangkat dengan label Tanda Hemat Energi bintang empat atau lima dapat memangkas konsumsi daya hingga 30%.",
-            "Teknologi inverter disarankan untuk pendingin ruangan dan lemari es yang menyala lebih dari 8 jam sehari.",
-            "Penggantian lampu ke LED dan pengaturan suhu AC di 25 derajat Celsius dapat menghemat tagihan listrik bulanan."
+            "Mempersiapkan masa depan dapat dimulai dari lima kebiasaan sederhana seperti memilah sampah, membawa perlengkapan pakai ulang, bijak berbelanja, menyisihkan penghasilan, dan mempelajari instrumen investasi.",
+            "Transaksi reksa dana kini dapat dilakukan secara online melalui aplikasi neobank dari Bank Neo Commerce.",
+            "Minimum pembelian reksa dana di aplikasi neobank mulai dari Rp10.000.",
+            "PT Bank Neo Commerce Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dan Bank Indonesia (BI), serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS)."
           ],
           "key_numbers": [
-            "30%",
-            "8 jam",
-            "1.500",
-            "25 derajat",
-            "Rp 180.000",
-            "Rp 320.000"
+            "Rp10.000"
           ],
-          "direct_quote": {
-            "quote": "Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,",
-            "speaker_name": "Rina Wijaya",
-            "speaker_role": "Head of Financial Literacy Bank Neo Commerce"
-          },
+          "direct_quote": null,
           "external_sources": [
-            "Kementerian ESDM"
+            "Otoritas Jasa Keuangan (OJK)",
+            "Bank Indonesia (BI)",
+            "Lembaga Penjamin Simpanan (LPS)"
           ],
           "verified_numbers": [
-            "30%",
-            "8 jam",
-            "1.500",
-            "25 derajat",
-            "Rp 180.000",
-            "Rp 320.000"
+            "Rp10.000"
           ],
           "dropped_numbers": [],
-          "quote_verified": true
+          "quote_verified": false
         }
       },
       "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-14/slot-3.jpg",
@@ -227,44 +179,164 @@
   ],
   "backups": [
     {
-      "url": "https://www.vritimes.com/id/articles/geapp-sun-to-sea-pesisir-indonesia",
-      "title": "Inisiatif Sun to Sea dari Global Energy Alliance for People and Planet Perkuat Dukungan bagi Masyarakat Pesisir Indonesia",
-      "company": "GEAPP",
-      "category": "Energi & Lingkungan",
-      "reason": "Inisiatif energi berkelanjutan yang sangat baik."
+      "url": "https://vritimes.com/id/articles/20b22e80-39b0-41f6-9024-f63d4b1d2a9c/26f12791-9d41-426b-b039-2dc54b87a1f1",
+      "title": "Bersinergi dengan Pemkot Tasikmalaya, KAI Daop 2 Tata Stasiun Tasikmalaya, Untuk Meningkatkan Pelayanan Pengguna Jasa KA",
+      "company": "PT Kereta Api Indonesia",
+      "category": "Umum",
+      "reason": "Sinergi penataan stasiun kereta api yang menarik"
     },
     {
-      "url": "https://www.vritimes.com/id/articles/kai-logistik-138-ribu-pengiriman-hewan",
-      "title": "KAI Logistik Layani Lebih dari 138 Ribu Pengiriman Hewan Peliharaan hingga Triwulan III 2026, Tumbuh 19%",
-      "company": "KAI Logistik",
-      "category": "Logistik",
-      "reason": "Pertumbuhan bisnis logistik yang menarik."
+      "url": "https://vritimes.com/id/articles/06bf817f-c16e-4478-b1fd-856e9e508b4b/1101989e-14ff-49e4-84d9-a6ebb0a0f433",
+      "title": "\"Anak saya sudah sampai di sekolah?\" Cukup tanya, langsung dijawab… LOTBI, teman AI dari Korea yang mengingatmu, resmi hadir di Indonesia",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Peluncuran aplikasi AI yang inovatif untuk keluarga"
     }
   ],
   "skipped": [
     {
-      "url": "https://www.vritimes.com/id/articles/outlook-harian-xauusd-broker-forex",
-      "title": "Outlook Harian XAUUSD dan Pergerakan Harga Emas Hari Ini Jelang Data Inflasi AS",
-      "company": "PT Broker Berjangka Harian",
+      "url": "https://vritimes.com/id/articles/6ec92a0c-6546-4dbb-84b5-04a1b3d3be20/d53a199f-0bf5-48f8-8e35-8a50ce42dbca",
+      "title": "TradingPRO Umumkan 8 Pemenang Kontes Trading IDR 2026 dengan Total Hadiah Rp160 Juta",
+      "company": "TradingPRO",
       "reason": "Analisis pasar harian berulang"
     },
     {
-      "url": "https://www.vritimes.com/id/articles/rilis-sangat-pendek",
-      "title": "Perusahaan Gelar Pertemuan Mitra Tahunan",
-      "company": "PT Singkat",
-      "reason": "Isi rilis terlalu pendek"
+      "url": "https://vritimes.com/id/articles/ee88e44a-1b12-4b92-b1aa-a471ad36c8d2/c6da593c-22f2-485a-bd07-ca8470e17753",
+      "title": "Panel Incoming Outgoing dan Metering: Fungsinya di Gardu Pabrik",
+      "company": "PT Galleon Cahaya Investama",
+      "reason": "Artikel SEO tanpa nilai berita"
     },
     {
-      "url": "https://www.vritimes.com/id/articles/kampanye-politik-koalisi-partai",
-      "title": "Koalisi Partai Gelar Konsolidasi Kampanye Politik Nasional",
-      "company": "Sekretariat Koalisi",
-      "reason": "Topik sensitif atau kontroversial"
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/89c28def-ecd5-4486-b215-a38e6f20ccc8",
+      "title": "WTI Anjlok 5,75%, Sinyal Bearish Menguat pada Perdagangan Awal Pekan",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
     },
     {
-      "url": "https://www.vritimes.com/id/articles/ramaikan-12-12-diskon-sepatu",
-      "title": "Ramaikan 12.12, Ini Harganya untuk Koleksi Sepatu Diskon Hingga 70%",
-      "company": "Brand Sepatu Promo",
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/2d888569-482a-442d-aae1-4ef2190f3b17",
+      "title": "Harga Emas Gagal Tembus US$3.747, Tekanan Bearish Menguat",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/13924cab-57f1-41cb-ac86-c535eb610f0b/defd4f34-7795-4f08-b32c-e4a4ffe8e359",
+      "title": "Kode Kubikel 20 kV: Arti IM, QM, DM1A, dan CM",
+      "company": "PT Mikmar Gracindo",
+      "reason": "Artikel SEO tanpa nilai berita"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/342f2dfb-e562-4d52-bcbc-938ad79e1c77/9157e29f-46e1-48ca-be6f-f6ee1a784d55",
+      "title": "Sambut 2027 Lebih Produktif Bersama itel VistaTab 32 yang Hadirkan Pengalaman Kerja ala PC",
+      "company": "VRITIMES",
       "reason": "Promo diskon atau harga murni"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/342f2dfb-e562-4d52-bcbc-938ad79e1c77/64426c80-88cf-44bb-82f3-a7685af2ee3c",
+      "title": "Ramaikan 12.12, Ini Harga dan Spesifikasi itel A300X, HP Rp1 Jutaan dengan Memori 6/128",
+      "company": "VRITIMES",
+      "reason": "Promo diskon atau harga murni"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/93b75f60-ab7e-4773-bc2c-bb3aabbe86a9/9c839fff-5eb3-450a-9845-439e03f2e3c7",
+      "title": "Malam Tahun Baru 2026 di Seminyak: Panduan Menginap di Petitenget",
+      "company": "VRITIMES",
+      "reason": "Panduan liburan terlalu spesifik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e6268256-97f3-432f-b913-c44b5e958aae/a3c3eea2-ef5c-4f14-8d48-182c72814d58",
+      "title": "i-Reporter Tops 5,000 Companies Across 16 Countries as Manufacturers Prepare Frontline Data for AI",
+      "company": "VRITIMES",
+      "reason": "Artikel berbahasa Inggris"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/c95603c9-893a-46dc-90f8-e93dcef54fe2",
+      "title": "Microsoft 365 Kembali Alami Gangguan, Pengguna Aplikasi Desktop Terdampak",
+      "company": "VRITIMES",
+      "reason": "Gangguan layanan pihak ketiga"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/66f73d67-7902-42d6-9afd-95b9ed22af9a/df6557a7-5be4-4bc9-a2f1-e04249a576ef",
+      "title": "202 Pelaku Usaha Ikuti Speed Networking, Upayakan Rekor MURI Kontak Bisnis Terbanyak",
+      "company": "VRITIMES",
+      "reason": "Fokus pencatatan rekor MURI"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/e3bb0873-c23d-42f9-82f5-3e553d707bdb",
+      "title": "BRI Region 6 Konsisten Dorong Kemajuan UMKM Melalui Berbagai Program Pemberdayaan",
+      "company": "VRITIMES",
+      "reason": "Pengulangan topik pemberdayaan UMKM"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/97c9f7ab-43fc-4cf2-ac30-db761783213c",
+      "title": "Bisnis Beromzet dan Karier di Luar Negeri, Alumni BINUS @Malang Buktikan Kompetensi di Industri",
+      "company": "VRITIMES",
+      "reason": "Kisah alumni terlalu promosi"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/23acf283-5308-4564-8a32-dd3f8863a6fc",
+      "title": "Vendor WhatsApp Mengecewakan? Saatnya Pindah, Ini Langkahnya",
+      "company": "VRITIMES",
+      "reason": "Promosi aplikasi CRM bisnis"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9630315-d2e4-4b9e-91b0-bd71528ce3ca/b35274b0-ee6d-4ef5-b45c-642e6ff1c3c9",
+      "title": "Ketua Dewan Pembina Koperasi Multi Pihak Modern Teknologi Nusantara (KOMETA), Boby Hermawan, melakukan peninjauan ke fasilitas peternakan ayam petelur KOMETA Farm di Desa Cidokom, Kabupaten Bogor, pada Minggu (13/12/2026)",
+      "company": "VRITIMES",
+      "reason": "Kunjungan fasilitas peternakan koperasi"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/edd76d38-220f-47eb-b448-e52ca7c3c509",
+      "title": "BRI Region 6 Tingkatkan Edukasi Keamanan Nasabah, Waspada Penipuan yang Mengatasnamakan Petugas Bank",
+      "company": "VRITIMES",
+      "reason": "Imbauan keamanan berulang bank"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7ad328c3-98eb-4943-8e9e-12ce8cc1a55a/c806842d-f453-4ffb-8e6b-4e92d6cf5326",
+      "title": "Sanct Social Hadir di Seminar Women's Studies STT Bethel Indonesia, Event Kelima Sejak September",
+      "company": "PT Sanct Social Indonesia",
+      "reason": "Kehadiran di seminar kampus"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cd24e7b0-06b9-44fd-b10d-b1d831ce39ce/9ee34796-e537-4a54-9427-89a86ee86fb2",
+      "title": "Dukung Kesiapan Listrik Nataru, PLN NPC Perkuat Kapabilitas Infrastruktur Ketenagalistrikan",
+      "company": "PT PLN Nusantara Power Construction",
+      "reason": "Kesiapan infrastruktur ketenagalistrikan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cd24e7b0-06b9-44fd-b10d-b1d831ce39ce/eae6bf56-40d9-4b00-8935-582a247b1f22",
+      "title": "PLTU Sorong 4x7 MW: Proyek Merah Putih, Optimalkan Komponen dan Tenaga Kerja Lokal",
+      "company": "PT PLN Nusantara Power Construction",
+      "reason": "Proyek pembangunan pembangkit listrik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/94376d5b-3927-4f70-9ea6-9bb3cc4d65e3",
+      "title": "433 Wisudawan/ti BINUS @Bandung Warnai Wisuda 76 BINUS University dengan Prestasi dan Inovasi",
+      "company": "VRITIMES",
+      "reason": "Berita seremoni wisuda kampus"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/58ab23e6-72c3-4523-8158-41e1aaa1ae22",
+      "title": "Punya Dana Mengendap? Mengenal Pilihan Deposito yang Dapat Dipertimbangkan",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Penjelasan produk deposito perbankan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/f9baafd7-ac61-4f61-8647-719a4e56f037",
+      "title": "Liburan 2027: Merencanakan Pengalaman Tanpa Mengganggu Keuangan",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Perencanaan liburan tahun depan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/b463bf12-6c79-4985-a099-3f090eb6ba82/9174f02a-7577-44ff-8402-4c244d0d87c7",
+      "title": "Layanan Rental, Refill, dan Maintenance Fasilitas Industri Profesional di Indonesia",
+      "company": "VRITIMES",
+      "reason": "Jasa maintenance industri profesional"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/62c8e73f-610e-47f2-a928-419381b9fac6",
+      "title": "Melalui Digital Psychology Forum 2026, BINUS @Malang Eksplorasi Inovasi Teknologi Berpusat pada Manusia",
+      "company": "PT PAL Indonesia",
+      "reason": "Forum psikologi digital kampus"
     }
   ]
 }
