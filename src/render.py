@@ -46,18 +46,32 @@ def _fetch_image_as_data_uri(
     elif Path(raw).exists():
         content = Path(raw).read_bytes()
     else:
-        with httpx.Client(headers={"User-Agent": user_agent}, timeout=25.0) as client:
+        with httpx.Client(
+            headers={
+                "User-Agent": user_agent,
+                "Accept": "image/jpeg, image/png, image/webp;q=0.9, */*;q=0.8",
+            },
+            timeout=25.0,
+        ) as client:
             resp = client.get(raw, follow_redirects=True)
             resp.raise_for_status()
             content = resp.content
+            resp_ct = (resp.headers.get("content-type") or "").split(";")[0].strip().lower()
 
-    with Image.open(BytesIO(content)) as img:
-        w, h = img.size
-        fmt = (img.format or "JPEG").lower()
-        mime = "image/jpeg" if fmt in ("jpg", "jpeg") else f"image/{fmt}"
+    w, h = None, None
+    mime = "image/jpeg"
+    try:
+        with Image.open(BytesIO(content)) as img:
+            w, h = img.size
+            fmt = (img.format or "JPEG").lower()
+            mime = "image/jpeg" if fmt in ("jpg", "jpeg") else f"image/{fmt}"
+    except Exception:
+        # Chromium natively decodes AVIF/WebP even if Pillow lacks a codec plugin
+        if "resp_ct" in locals() and resp_ct.startswith("image/"):
+            mime = resp_ct
 
     b64 = base64.b64encode(content).decode("ascii")
-    low_res = w < min_source_width
+    low_res = (w < min_source_width) if w is not None else False
     return f"data:{mime};base64,{b64}", w, h, low_res
 
 

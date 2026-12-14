@@ -21,12 +21,12 @@ logger = logging.getLogger(__name__)
 MARKET_BROKER_PATTERNS = [
     r"\b(analisis|analisa|proyeksi|outlook|prediksi|ulasan)\s+(pasar|harian|mingguan|teknikal|forex|emas|minyak|indeks)\b",
     r"\b(xauusd|eurusd|gbpusd|usdjpy|nasdaq|dow\s+jones|s&p\s*500|brent|wti)\b",
-    r"\b(pergerakan\s+(harga\s+)?(emas|minyak|rupiah|ihsg)|sinyal\s+trading)\b",
-    r"\b(pialang\s+berjangka|broker\s+forex|trading\s+forex)\b",
+    r"\b(pergerakan\s+(harga\s+)?(emas|minyak|rupiah|ihsg)|sinyal\s+(trading|bearish|bullish))\b",
+    r"\b(pialang\s+berjangka|broker\s+forex|trading\s+forex|dupoin\s+futures|perdagangan\s+derivatif)\b",
 ]
 
 TRADING_BANKING_PROMO_PATTERNS = [
-    r"\b(aplikasi\s+trading|daftar\s+trading|bonus\s+deposit|spread\s+rendah|leverage\s+\d+)\b",
+    r"\b(aplikasi\s+trading|daftar\s+trading|kontes\s+trading|bonus\s+deposit|spread\s+rendah|leverage\s+\d+|tradingpro)\b",
     r"\b(buka\s+rekening\s+dapat|cashback\s+hingga\s+rp|promo\s+kartu\s+kredit|bunga\s+deposito\s+spesial)\b",
 ]
 
@@ -38,6 +38,7 @@ PURE_DISCOUNT_PROMO_PATTERNS = [
 
 SEO_NON_NEWS_PATTERNS = [
     r"^(apa\s+itu|pengertian|definisi|cara\s+mengatasi\s+error|tutorial\s+install)\b",
+    r":\s*fungsinya\s+di\b",
 ]
 
 SENSITIVE_TOPIC_PATTERNS = [
@@ -127,6 +128,8 @@ def apply_hard_filters(
 class _LLMSelectedSlot(BaseModel):
     slot: int = Field(ge=1, le=3)
     url: str
+    company: str = Field(description="Nama singkat perusahaan/brand pemilik rilis untuk 'Image Source'")
+    category: str = Field(description="Kategori berita singkat Bahasa Indonesia (1-3 kata)")
     reason: str
 
 
@@ -304,11 +307,12 @@ Dari daftar kandidat press release berikut, pilih MAKSIMAL 3 artikel terbaik unt
 - Slot 3 (16:00 WIB): tips, teknologi, riset/data, atau insight edukatif untuk bisnis/UMKM/publik.
 
 Aturan WAJIB:
-1. Maksimal 1 artikel per perusahaan (`company` harus unik di 3 slot terpilih).
-2. Usahakan 3 kategori berbeda.
-3. Tolak artikel yang terasa promosi murahan, analisis pasar berulang, atau minim nilai berita; masukkan ke `skipped` dengan alasan 3-5 kata dalam Bahasa Indonesia.
-4. Pilih hingga {selection_cfg.backup_count} artikel cadangan ke `backups`.
-5. Gunakan `url` PERSIS seperti pada input.
+1. Utamakan press release berbahasa Indonesia (hindari artikel berbahasa Inggris kecuali kandidat Indonesia kurang dari 3).
+2. Maksimal 1 artikel per perusahaan (`company` harus unik di 3 slot terpilih). Isi field `company` dengan nama brand/perusahaan sebenarnya dari isi rilis (untuk kredit "Image Source: ..."), dan `category` dengan kategori singkat Bahasa Indonesia.
+3. Usahakan 3 kategori berbeda.
+4. Tolak artikel yang terasa promosi murahan, analisis pasar berulang, gangguan layanan pihak ketiga tanpa berita resmi perusahaan, atau artikel SEO teknis tanpa nilai berita; masukkan ke `skipped` dengan alasan 3-5 kata dalam Bahasa Indonesia.
+5. Pilih hingga {selection_cfg.backup_count} artikel cadangan ke `backups`.
+6. Gunakan `url` PERSIS seperti pada input.
 
 Kandidat (JSON):
 {article_summaries}
@@ -339,6 +343,10 @@ Kandidat (JSON):
         art = by_url.get(item.url)
         if not art or art.url in used_urls:
             continue
+        if item.company.strip():
+            art = art.model_copy(update={"company": item.company.strip()})
+        if item.category.strip():
+            art = art.model_copy(update={"category": item.category.strip()})
         if art.company.lower() in used_companies:
             continue
         sc = slot_map.get(item.slot)

@@ -2,11 +2,14 @@
 
 from __future__ import annotations
 
+import html as html_lib
 import json
 import logging
 import re
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
 from io import BytesIO
 from pathlib import Path
 from typing import Iterable
@@ -144,6 +147,14 @@ def parse_indonesian_datetime(raw: str, default_tz: ZoneInfo = WIB) -> datetime 
         dt = datetime.fromisoformat(iso_candidate)
         return dt.astimezone(default_tz) if dt.tzinfo else dt.replace(tzinfo=default_tz)
     except ValueError:
+        pass
+
+    # 1b) RFC 2822 (standard RSS pubDate, e.g. "Mon, 14 Dec 2026 05:33:33 +0000")
+    try:
+        dt = parsedate_to_datetime(text)
+        if dt:
+            return dt.astimezone(default_tz) if dt.tzinfo else dt.replace(tzinfo=default_tz)
+    except (TypeError, ValueError):
         pass
 
     # 2) DD Month YYYY [HH:MM]
@@ -371,6 +382,88 @@ def parse_article_html(html: str, url: str) -> Article:
     )
 
 
+def _infer_company_from_text(title: str, body: str) -> str:
+    """Best-effort company/brand extraction when RSS omits an explicit author/company tag."""
+    # Look for "Tentang <Company>" boilerplate at bottom of press release
+    m_about = re.search(r"Tentang\s+([A-Z][A-Za-z0-9&.,\-\s]{1,50}?)(?:\n|\.| adalah| merupakan)", body)
+    if m_about:
+        return _clean_text(m_about.group(1))
+    # Look for explicit Indonesian company entity "PT ... Tbk" or "PT ..."
+    m_pt = re.search(r"\b(PT\s+[A-Z][A-Za-z0-9&\-]+(?:\s+[A-Z][A-Za-z0-9&\-]+){0,4}(?:\s+Tbk)?)\b", body)
+    if m_pt:
+        return _clean_text(m_pt.group(1))
+    # Fallback: leading brand name in headline before Indonesian action verb
+    m_head = re.match(
+        r"^([A-Z][A-Za-z0-9&\-\.]+(?:\s+[A-Z][A-Za-z0-9&\-\.]+){0,2})\s+"
+        r"(?:Raih|Luncurkan|Resmikan|Hadirkan|Bangun|Umumkan|Perluas|Gandeng|Catat|Bagikan|Tops|Launches)\b",
+        title.strip(),
+    )
+    if m_head:
+        return _clean_text(m_head.group(1))
+    return "VRITIMES"
+
+
+def parse_rss_xml(xml_text: str) -> list[Article]:
+    """Parse VRITIMES official RSS 2.0 XML directly without scraping article HTML pages."""
+    root = ET.fromstring(xml_text)
+    content_ns = "{http://purl.org/rss/1.0/modules/content/}encoded"
+    dc_creator_ns = "{http://purl.org/dc/elements/1.1/}creator"
+    media_content_ns = "{http://search.yahoo.com/mrss/}content"
+
+    articles: list[Article] = []
+    for item in root.findall(".//item"):
+        link = _clean_text(item.findtext("link") or item.findtext("guid") or "")
+        title = _clean_text(html_lib.unescape(item.findtext("title") or ""))
+        if not link or not title:
+            continue
+
+        pub_raw = _clean_text(item.findtext("pubDate") or "")
+        pub_dt = parse_indonesian_datetime(pub_raw) or datetime.now(WIB)
+
+        raw_html = item.findtext(content_ns) or item.findtext("description") or ""
+        soup = BeautifulSoup(html_lib.unescape(raw_html), "html.parser")
+        paragraphs = [
+            _clean_text(el.get_text(" ", strip=True))
+            for el in soup.find_all(["p", "li"])
+            if len(_clean_text(el.get_text(" ", strip=True))) >= 15
+        ]
+        body = "\n\n".join(paragraphs) if paragraphs else _clean_text(soup.get_text("\n", strip=True))
+
+        # Image from <enclosure url="..."> or <media:content url="..."> or inline <img>
+        raw_img = ""
+        enc = item.find("enclosure")
+        if enc is not None and enc.attrib.get("url"):
+            raw_img = _clean_text(enc.attrib["url"])
+        if not raw_img:
+            media = item.find(media_content_ns)
+            if media is not None and media.attrib.get("url"):
+                raw_img = _clean_text(media.attrib["url"])
+        if not raw_img:
+            first_img = soup.find("img", src=True)
+            if first_img:
+                raw_img = _clean_text(first_img["src"])
+
+        company = _clean_text(item.findtext(dc_creator_ns) or item.findtext("author") or "")
+        if not company:
+            company = _infer_company_from_text(title, body)
+
+        category = _clean_text(item.findtext("category") or "") or "Umum"
+
+        articles.append(
+            Article(
+                url=link,
+                title=title,
+                company=company,
+                published_at=pub_dt,
+                category=category,
+                raw_image_url=raw_img,
+                image_url=normalize_imagedelivery_url(raw_img),
+                body=body,
+            )
+        )
+    return articles
+
+
 class VRITimesFetcher:
     """Fetches press releases from VRITIMES HTML pages, official JSON/RSS feed, or local fixture."""
 
@@ -429,7 +522,11 @@ class VRITimesFetcher:
             return article
         try:
             self._polite_sleep()
-            resp = client.get(article.image_url, follow_redirects=True)
+            resp = client.get(
+                article.image_url,
+                headers={"Accept": "image/jpeg, image/png, image/webp;q=0.9, */*;q=0.8"},
+                follow_redirects=True,
+            )
             self._last_request_at = time.monotonic()
             resp.raise_for_status()
             with Image.open(BytesIO(resp.content)) as img:
@@ -486,15 +583,8 @@ class VRITimesFetcher:
                     )
                     articles.append(self.probe_image_dimensions(client, art))
             else:
-                # XML / RSS fallback
-                soup = BeautifulSoup(resp.text, "xml")
-                for item in soup.find_all("item"):
-                    link = _clean_text(item.link.get_text()) if item.link else ""
-                    if not link:
-                        continue
-                    detail_resp = self._get_with_retry(client, link)
-                    art = parse_article_html(detail_resp.text, link)
-                    articles.append(self.probe_image_dimensions(client, art))
+                # Direct RSS 2.0 XML parsing (no HTML scraping of vritimes.com needed!)
+                articles = parse_rss_xml(resp.text)
             return articles
 
     def fetch_from_web(self) -> list[Article]:

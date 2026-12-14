@@ -3,7 +3,12 @@
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from src.fetch import compute_date_window, normalize_imagedelivery_url, parse_indonesian_datetime
+from src.fetch import (
+    compute_date_window,
+    normalize_imagedelivery_url,
+    parse_indonesian_datetime,
+    parse_rss_xml,
+)
 
 WIB = ZoneInfo("Asia/Jakarta")
 
@@ -48,3 +53,25 @@ def test_parse_indonesian_date_formats():
     assert dt == datetime(2026, 12, 14, 7, 45, tzinfo=WIB)
     dt_iso = parse_indonesian_datetime("2026-12-14T01:00:00Z")
     assert dt_iso == datetime(2026, 12, 14, 8, 0, tzinfo=WIB)
+    dt_rfc = parse_indonesian_datetime("Mon, 14 Dec 2026 05:33:33 +0000")
+    assert dt_rfc == datetime(2026, 12, 14, 12, 33, 33, tzinfo=WIB)
+
+
+def test_parse_vritimes_rss_xml():
+    sample_xml = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+      <channel>
+        <item>
+          <title>MOBOT Bangun Ekosistem Motor Listrik, Gandeng 100 Mitra Lokal</title>
+          <link>https://vritimes.com/id/articles/abc/123</link>
+          <pubDate>Mon, 14 Dec 2026 02:48:51 +0000</pubDate>
+          <enclosure url="https://imagedelivery.net/hash/prd/img-1/w=1200,h=630,fit=pad" type="image/avif" length="0"/>
+          <content:encoded><![CDATA[<p>MOBOT menggandeng 100 mitra lokal untuk memperluas ekosistem motor listrik di Indonesia.</p>]]></content:encoded>
+        </item>
+      </channel>
+    </rss>"""
+    items = parse_rss_xml(sample_xml)
+    assert len(items) == 1
+    assert items[0].company == "MOBOT"
+    assert items[0].image_url.endswith("/public")
+    assert items[0].published_at == datetime(2026, 12, 14, 9, 48, 51, tzinfo=WIB)
