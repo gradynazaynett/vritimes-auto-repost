@@ -14,6 +14,10 @@ on:
         description: "Override DRY_RUN (true/false)"
         required: false
         default: "true"
+      use_fixture:
+        description: "Gunakan artikel contoh lokal untuk uji pipeline & gh-pages (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -47,11 +51,16 @@ jobs:
 
       - name: Run daily plan
         run: |
-          DATE_ARG=""
+          ARGS=""
           if [ -n "${{ inputs.date }}" ]; then
-            DATE_ARG="--date ${{ inputs.date }}"
+            ARGS="$ARGS --date ${{ inputs.date }}"
+          elif [ "${{ inputs.use_fixture }}" = "true" ]; then
+            ARGS="$ARGS --date 2026-12-14"
           fi
-          uv run python -m src.main plan $DATE_ARG
+          if [ "${{ inputs.use_fixture }}" = "true" ]; then
+            ARGS="$ARGS --fixture tests/fixtures/sample_articles_2026_12_14.json"
+          fi
+          uv run python -m src.main plan $ARGS
 
       - name: Commit plan & linkinbio state to main branch
         run: |
