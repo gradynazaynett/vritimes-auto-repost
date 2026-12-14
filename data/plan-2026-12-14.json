@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:07:02.577902+07:00",
+  "window_start_wib": "2026-12-12T00:00:00+07:00",
+  "window_end_wib": "2026-12-14T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": true,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5",
+        "title": "Waskita Beton Precast Raih Peningkatan Skor Green Product Readymix menjadi 90,5 dan Pertahankan Predikat Gold",
+        "company": "PT Waskita Beton Precast Tbk",
+        "published_at": "2026-12-14T07:15:00+07:00",
+        "category": "Korporasi",
+        "image_url": "tests/fixtures/images/bg_corporate.jpg",
+        "raw_image_url": "tests/fixtures/images/bg_corporate.jpg",
+        "body": "JAKARTA, 14 Desember 2026 — PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 sekaligus mempertahankan predikat Gold dari lembaga sertifikasi independen. Capaian ini menandai peningkatan signifikan dibandingkan penilaian tahun sebelumnya sebesar 86,2 berkat optimalisasi bahan baku ramah lingkungan serta efisiensi energi di 14 fasilitas batching plant yang beroperasi di berbagai wilayah Indonesia. Sepanjang 2026, perseroan juga mengalokasikan investasi sebesar Rp 48 miliar untuk modernisasi sistem daur ulang air limbah produksi yang mampu menekan emisi karbon hingga 18% per meter kubik beton. \"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" ujar Fajar Pratama, Direktur Operasi PT Waskita Beton Precast Tbk. Menurut data internal perusahaan, lebih dari 65% proyek strategis yang disuplai pada triwulan keempat 2026 telah mengadopsi formula beton hijau tersebut. Manajemen menargetkan seluruh lini precast dan readymix perseroan mampu mencapai efisiensi energi tambahan 10% pada 2027 sebagai bagian dari peta jalan keberlanjutan jangka panjang perusahaan.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Cocok untuk slot 1 (Berita korporasi / pengumuman paling kuat)",
+      "captions": {
+        "caption_default": "JAKARTA, 14 Desember 2026 — PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 sekaligus mempertahankan predikat Gold dari lembaga sertifikasi independen. Capaian ini menandai peningkatan signifikan dibandingkan penilaian tahun sebelumnya sebesar 86,2 berkat optimalisasi bahan baku ramah lingkungan serta efisiensi energi di 14 fasilitas batching plant yang beroperasi di berbagai wilayah Indonesia.\n\n\"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" ujar Fajar Pratama, Direktur Operasi PT Waskita Beton Precast Tbk.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5\n\n#VRITIMES #PTWaskitaBetonPrecastTbk #Korporasi #SiaranPers #Indonesia",
+        "caption_instagram": "JAKARTA, 14 Desember 2026 — PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 sekaligus mempertahankan predikat Gold dari lembaga sertifikasi independen. Capaian ini menandai peningkatan signifikan dibandingkan penilaian tahun sebelumnya sebesar 86,2 berkat optimalisasi bahan baku ramah lingkungan serta efisiensi energi di 14 fasilitas batching plant yang beroperasi di berbagai wilayah Indonesia.\n\n\"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" ujar Fajar Pratama, Direktur Operasi PT Waskita Beton Precast Tbk.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/waskita-beton-precast-green-product-90-5\nLink di bio untuk akses cepat.\n\n#VRITIMES #PTWaskitaBetonPrecastTbk #Korporasi #SiaranPers #Indonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#PTWaskitaBetonPrecastTbk",
+          "#Korporasi",
+          "#SiaranPers",
+          "#Indonesia"
+        ],
+        "word_count": 97,
+        "facts": {
+          "key_facts": [
+            "JAKARTA, 14 Desember 2026 — PT Waskita Beton Precast Tbk berhasil meraih peningkatan skor sertifikasi Green Product untuk lini produk beton Readymix menjadi 90,5 sekaligus mempertahankan predikat Gold dari lembaga sertifikasi independen.",
+            "Capaian ini menandai peningkatan signifikan dibandingkan penilaian tahun sebelumnya sebesar 86,2 berkat optimalisasi bahan baku ramah lingkungan serta efisiensi energi di 14 fasilitas batching plant yang beroperasi di berbagai wilayah Indonesia.",
+            "Sepanjang 2026, perseroan juga mengalokasikan investasi sebesar Rp 48 miliar untuk modernisasi sistem daur ulang air limbah produksi yang mampu menekan emisi karbon hingga 18% per meter kubik beton.",
+            "\"Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,\" ujar Fajar Pratama, Direktur Operasi PT Waskita Beton Precast Tbk."
+          ],
+          "key_numbers": [
+            "90,5",
+            "14",
+            "2026",
+            "86,2",
+            "48 miliar"
+          ],
+          "direct_quote": {
+            "quote": "Peningkatan skor menjadi 90,5 ini merupakan bukti konsistensi kami dalam menghadirkan material konstruksi rendah karbon yang tetap memenuhi standar mutu tinggi proyek infrastruktur nasional,",
+            "speaker_name": "Fajar Pratama",
+            "speaker_role": "Direktur Operasi PT Waskita Beton Precast Tbk"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "90,5",
+            "14",
+            "2026",
+            "86,2",
+            "48 miliar"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-14/slot-1.jpg",
+      "cover_public_url": "",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://www.vritimes.com/id/articles/kai-logistik-138-ribu-pengiriman-hewan",
+        "title": "KAI Logistik Layani Lebih dari 138 Ribu Pengiriman Hewan Peliharaan hingga Triwulan III 2026, Tumbuh 19%",
+        "company": "KAI Logistik",
+        "published_at": "2026-12-14T06:45:00+07:00",
+        "category": "Logistik",
+        "image_url": "tests/fixtures/images/bg_backup1.jpg",
+        "raw_image_url": "tests/fixtures/images/bg_backup1.jpg",
+        "body": "JAKARTA, 14 Desember 2026 — PT Kereta Api Logistik atau KAI Logistik mencatat kinerja positif pada layanan pengiriman hewan peliharaan melalui KALOG Express dengan volume melampaui 138 ribu pengiriman hingga Triwulan III 2026. Angka tersebut tumbuh 19% dibandingkan periode yang sama tahun sebelumnya berkat perluasan jaringan 172 titik layanan di Pulau Jawa dan Bali serta penerapan protokol keselamatan hewan yang lebih ketat. Setiap hewan yang dikirim wajib melewati pemeriksaan kesehatan awal, penempatan di kandang berventilasi standar, serta pengawasan petugas terlatih selama perjalanan kereta api. \"Kepercayaan pelanggan menjadi dorongan utama bagi kami untuk terus menjaga standar keamanan, kenyamanan, dan ketepatan waktu pengiriman hewan peliharaan,\" ujar Fredi Firmansyah, Direktur Utama KAI Logistik. Perusahaan juga menghadirkan fitur pelacakan waktu nyata di aplikasi digital sehingga pemilik hewan dapat memantau posisi pengiriman secara transparan hingga tiba di stasiun tujuan. Ke depan, perseroan berencana menambah layanan konsultasi dokumen karantina hewan serta ruang tunggu berpendingin udara di 25 stasiun utama guna meningkatkan kenyamanan pelanggan.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Cocok untuk slot 2 (Human-interest, CSR, atau komunitas)",
+      "captions": {
+        "caption_default": "JAKARTA, 14 Desember 2026 — PT Kereta Api Logistik atau KAI Logistik mencatat kinerja positif pada layanan pengiriman hewan peliharaan melalui KALOG Express dengan volume melampaui 138 ribu pengiriman hingga Triwulan III 2026. Angka tersebut tumbuh 19% dibandingkan periode yang sama tahun sebelumnya berkat perluasan jaringan 172 titik layanan di Pulau Jawa dan Bali serta penerapan protokol keselamatan hewan yang lebih ketat.\n\n\"Kepercayaan pelanggan menjadi dorongan utama bagi kami untuk terus menjaga standar keamanan, kenyamanan, dan ketepatan waktu pengiriman hewan peliharaan,\" ujar Fredi Firmansyah, Direktur Utama KAI Logistik.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/kai-logistik-138-ribu-pengiriman-hewan\n\n#VRITIMES #KAILogistik #Logistik #SiaranPers #Indonesia",
+        "caption_instagram": "JAKARTA, 14 Desember 2026 — PT Kereta Api Logistik atau KAI Logistik mencatat kinerja positif pada layanan pengiriman hewan peliharaan melalui KALOG Express dengan volume melampaui 138 ribu pengiriman hingga Triwulan III 2026. Angka tersebut tumbuh 19% dibandingkan periode yang sama tahun sebelumnya berkat perluasan jaringan 172 titik layanan di Pulau Jawa dan Bali serta penerapan protokol keselamatan hewan yang lebih ketat.\n\n\"Kepercayaan pelanggan menjadi dorongan utama bagi kami untuk terus menjaga standar keamanan, kenyamanan, dan ketepatan waktu pengiriman hewan peliharaan,\" ujar Fredi Firmansyah, Direktur Utama KAI Logistik.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/kai-logistik-138-ribu-pengiriman-hewan\nLink di bio untuk akses cepat.\n\n#VRITIMES #KAILogistik #Logistik #SiaranPers #Indonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#KAILogistik",
+          "#Logistik",
+          "#SiaranPers",
+          "#Indonesia"
+        ],
+        "word_count": 88,
+        "facts": {
+          "key_facts": [
+            "JAKARTA, 14 Desember 2026 — PT Kereta Api Logistik atau KAI Logistik mencatat kinerja positif pada layanan pengiriman hewan peliharaan melalui KALOG Express dengan volume melampaui 138 ribu pengiriman hingga Triwulan III 2026.",
+            "Angka tersebut tumbuh 19% dibandingkan periode yang sama tahun sebelumnya berkat perluasan jaringan 172 titik layanan di Pulau Jawa dan Bali serta penerapan protokol keselamatan hewan yang lebih ketat.",
+            "Setiap hewan yang dikirim wajib melewati pemeriksaan kesehatan awal, penempatan di kandang berventilasi standar, serta pengawasan petugas terlatih selama perjalanan kereta api.",
+            "\"Kepercayaan pelanggan menjadi dorongan utama bagi kami untuk terus menjaga standar keamanan, kenyamanan, dan ketepatan waktu pengiriman hewan peliharaan,\" ujar Fredi Firmansyah, Direktur Utama KAI Logistik."
+          ],
+          "key_numbers": [
+            "138",
+            "2026",
+            "19",
+            "14",
+            "138 ribu"
+          ],
+          "direct_quote": {
+            "quote": "Kepercayaan pelanggan menjadi dorongan utama bagi kami untuk terus menjaga standar keamanan, kenyamanan, dan ketepatan waktu pengiriman hewan peliharaan,",
+            "speaker_name": "Fredi Firmansyah",
+            "speaker_role": "Direktur Utama KAI Logistik"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "138",
+            "2026",
+            "19",
+            "14",
+            "138 ribu"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-14/slot-2.jpg",
+      "cover_public_url": "",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik",
+        "title": "Tips Memilih Peralatan Elektronik yang Hemat Listrik agar Tagihan Bulanan Lebih Terkendali",
+        "company": "Bank Neo Commerce",
+        "published_at": "2026-12-12T10:30:00+07:00",
+        "category": "Tips & Edukasi",
+        "image_url": "tests/fixtures/images/bg_tips.jpg",
+        "raw_image_url": "tests/fixtures/images/bg_tips.jpg",
+        "body": "JAKARTA, 12 Desember 2026 — Pengeluaran listrik rumah tangga sering kali menjadi salah satu pos biaya rutin terbesar setiap bulan, terutama bagi keluarga muda dan pelaku usaha rumahan. PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi agar arus kas bulanan tetap sehat dan terkendali. Langkah pertama adalah memperhatikan label Tanda Hemat Energi berbintang empat atau lima dari Kementerian ESDM yang terbukti mampu memangkas konsumsi daya hingga 30% dibandingkan perangkat konvensional. Kedua, pilih perangkat berteknologi inverter untuk pendingin ruangan dan lemari es karena konsumsi listriknya lebih stabil saat menyala lebih dari 8 jam sehari. \"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" ujar Rina Wijaya, Head of Financial Literacy Bank Neo Commerce. Menurut data survei literasi keuangan internal terhadap 1.500 responden perkotaan, rumah tangga yang mengganti lampu konvensional ke LED dan mengatur suhu AC di 25 derajat Celsius dapat menghemat tagihan listrik rata-rata Rp 180.000 hingga Rp 320.000 per bulan.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Cocok untuk slot 3 (Tips, teknologi, riset, atau edukatif)",
+      "captions": {
+        "caption_default": "JAKARTA, 12 Desember 2026 — Pengeluaran listrik rumah tangga sering kali menjadi salah satu pos biaya rutin terbesar setiap bulan, terutama bagi keluarga muda dan pelaku usaha rumahan. PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi agar arus kas bulanan tetap sehat dan terkendali.\n\n\"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" ujar Rina Wijaya, Head of Financial Literacy Bank Neo Commerce.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik\n\n#VRITIMES #BankNeoCommerce #TipsEdukasi #SiaranPers #Indonesia",
+        "caption_instagram": "JAKARTA, 12 Desember 2026 — Pengeluaran listrik rumah tangga sering kali menjadi salah satu pos biaya rutin terbesar setiap bulan, terutama bagi keluarga muda dan pelaku usaha rumahan. PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi agar arus kas bulanan tetap sehat dan terkendali.\n\n\"Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,\" ujar Rina Wijaya, Head of Financial Literacy Bank Neo Commerce.\n\nBaca selengkapnya di VRITIMES 👉 https://www.vritimes.com/id/articles/bank-neo-commerce-tips-elektronik-hemat-listrik\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #TipsEdukasi #SiaranPers #Indonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#BankNeoCommerce",
+          "#TipsEdukasi",
+          "#SiaranPers",
+          "#Indonesia"
+        ],
+        "word_count": 81,
+        "facts": {
+          "key_facts": [
+            "JAKARTA, 12 Desember 2026 — Pengeluaran listrik rumah tangga sering kali menjadi salah satu pos biaya rutin terbesar setiap bulan, terutama bagi keluarga muda dan pelaku usaha rumahan.",
+            "PT Bank Neo Commerce Tbk membagikan panduan praktis memilih peralatan elektronik hemat energi agar arus kas bulanan tetap sehat dan terkendali.",
+            "Langkah pertama adalah memperhatikan label Tanda Hemat Energi berbintang empat atau lima dari Kementerian ESDM yang terbukti mampu memangkas konsumsi daya hingga 30% dibandingkan perangkat konvensional.",
+            "Kedua, pilih perangkat berteknologi inverter untuk pendingin ruangan dan lemari es karena konsumsi listriknya lebih stabil saat menyala lebih dari 8 jam sehari."
+          ],
+          "key_numbers": [
+            "12",
+            "2026",
+            "30",
+            "8",
+            "1.500"
+          ],
+          "direct_quote": {
+            "quote": "Pengelolaan keuangan yang baik tidak hanya soal menabung, tetapi juga cermat menekan biaya operasional harian rumah tangga melalui pilihan perangkat yang efisien,",
+            "speaker_name": "Rina Wijaya",
+            "speaker_role": "Head of Financial Literacy Bank Neo Commerce"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "12",
+            "2026",
+            "30",
+            "8",
+            "1.500"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-14/slot-3.jpg",
+      "cover_public_url": "",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://www.vritimes.com/id/articles/sucofindo-hut-70-akses-air-bersih-kepahiang",
+      "title": "Rayakan HUT ke-70, SUCOFINDO Hadirkan Perluas Akses Air Bersih bagi Masyarakat Kepahiang, Bengkulu",
+      "company": "SUCOFINDO",
+      "category": "CSR & Komunitas",
+      "reason": "Cadangan berita berkualitas"
+    },
+    {
+      "url": "https://www.vritimes.com/id/articles/geapp-sun-to-sea-pesisir-indonesia",
+      "title": "Inisiatif Sun to Sea dari Global Energy Alliance for People and Planet Perkuat Dukungan bagi Masyarakat Pesisir Indonesia",
+      "company": "GEAPP",
+      "category": "Energi & Lingkungan",
+      "reason": "Cadangan berita berkualitas"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.vritimes.com/id/articles/outlook-harian-xauusd-broker-forex",
+      "title": "Outlook Harian XAUUSD dan Pergerakan Harga Emas Hari Ini Jelang Data Inflasi AS",
+      "company": "PT Broker Berjangka Harian",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://www.vritimes.com/id/articles/rilis-sangat-pendek",
+      "title": "Perusahaan Gelar Pertemuan Mitra Tahunan",
+      "company": "PT Singkat",
+      "reason": "Isi rilis terlalu pendek"
+    },
+    {
+      "url": "https://www.vritimes.com/id/articles/kampanye-politik-koalisi-partai",
+      "title": "Koalisi Partai Gelar Konsolidasi Kampanye Politik Nasional",
+      "company": "Sekretariat Koalisi",
+      "reason": "Topik sensitif atau kontroversial"
+    },
+    {
+      "url": "https://www.vritimes.com/id/articles/ramaikan-12-12-diskon-sepatu",
+      "title": "Ramaikan 12.12, Ini Harganya untuk Koleksi Sepatu Diskon Hingga 70%",
+      "company": "Brand Sepatu Promo",
+      "reason": "Promo diskon atau harga murni"
+    }
+  ]
+}
