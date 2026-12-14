@@ -11,7 +11,7 @@ source:
   fallback_hours: 48
 
 llm:
-  model: "gemini-2.5-flash"
+  model: "gemini-3.5-flash-lite"
   temperature: 0.2
 
 slots:

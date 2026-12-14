@@ -21,7 +21,7 @@ class SourceConfig(BaseModel):
 
 
 class LLMConfig(BaseModel):
-    model: str = "gemini-2.5-flash"
+    model: str = "gemini-3.5-flash-lite"
     temperature: float = 0.2
 
 
