@@ -89,6 +89,15 @@ def test_skips_seo_non_news():
     assert reason is not None
     assert "seo" in reason.lower()
 
+    tech_glossary = _make_article(
+        "Kode Kubikel 20 kV: Arti IM, QM, DM1A, dan CM",
+        VALID_LONG_BODY,
+        company="PT Mikmar Gracindo",
+    )
+    reason2 = evaluate_hard_filters(tech_glossary)
+    assert reason2 is not None
+    assert "seo" in reason2.lower()
+
 
 def test_skips_sensitive_topic():
     body = (

@@ -37,8 +37,9 @@ PURE_DISCOUNT_PROMO_PATTERNS = [
 ]
 
 SEO_NON_NEWS_PATTERNS = [
-    r"^(apa\s+itu|pengertian|definisi|cara\s+mengatasi\s+error|tutorial\s+install)\b",
-    r":\s*fungsinya\s+di\b",
+    r"^(apa\s+itu|pengertian|definisi|cara\s+mengatasi\s+error|tutorial\s+install|mengenal\s+kode|arti\s+kode)\b",
+    r":\s*(fungsinya|arti|pengertian|jenis|perbedaan|cara\s+kerja)\b",
+    r"\b(kubikel\s+\d+\s*kv|panel\s+incoming\s+outgoing|gardu\s+pabrik|trafo\s+distribusi|relay\s+proteksi)\b",
 ]
 
 SENSITIVE_TOPIC_PATTERNS = [
@@ -310,9 +311,10 @@ Aturan WAJIB:
 1. Utamakan press release berbahasa Indonesia (hindari artikel berbahasa Inggris kecuali kandidat Indonesia kurang dari 3).
 2. Maksimal 1 artikel per perusahaan (`company` harus unik di 3 slot terpilih). Isi field `company` dengan nama brand/perusahaan sebenarnya dari isi rilis (untuk kredit "Image Source: ..."), dan `category` dengan kategori singkat Bahasa Indonesia.
 3. Usahakan 3 kategori berbeda.
-4. Tolak artikel yang terasa promosi murahan, analisis pasar berulang, gangguan layanan pihak ketiga tanpa berita resmi perusahaan, atau artikel SEO teknis tanpa nilai berita; masukkan ke `skipped` dengan alasan 3-5 kata dalam Bahasa Indonesia.
-5. Pilih hingga {selection_cfg.backup_count} artikel cadangan ke `backups`.
-6. Gunakan `url` PERSIS seperti pada input.
+4. Tolak artikel yang terasa promosi murahan, analisis pasar berulang, gangguan layanan pihak ketiga tanpa berita resmi perusahaan, atau artikel SEO/glosarium/edukasi teknis industri yang terlalu niche tanpa nilai berita (seperti penjelasan kode komponen listrik/mesin/panel); masukkan ke `skipped` dengan alasan 3-5 kata dalam Bahasa Indonesia.
+5. Untuk Slot 3 (16:00 WIB), utamakan tips praktis untuk bisnis/UMKM/publik luas, riset/data menarik, inovasi teknologi populer, atau berita korporasi/prestasi kuat yang relevan bagi pembaca umum.
+6. Pilih hingga {selection_cfg.backup_count} artikel cadangan ke `backups`.
+7. Gunakan `url` PERSIS seperti pada input.
 
 Kandidat (JSON):
 {article_summaries}
