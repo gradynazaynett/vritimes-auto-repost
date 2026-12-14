@@ -314,11 +314,33 @@ def parse_article_html(html: str, url: str) -> Article:
                 break
     category = category or "Umum"
 
-    # 6) og:image -> normalized imagedelivery /public
+    # 6) og:image -> twitter:image -> JSON-LD image -> main article <img> -> normalized imagedelivery /public
     og_img = soup.find("meta", attrs={"property": "og:image"})
     raw_image_url = _clean_text(og_img["content"]) if og_img and og_img.get("content") else ""
-    if not raw_image_url and isinstance(json_ld_data.get("image"), str):
-        raw_image_url = json_ld_data["image"]
+    if not raw_image_url:
+        tw_img = soup.find("meta", attrs={"name": "twitter:image"}) or soup.find(
+            "meta", attrs={"property": "twitter:image"}
+        )
+        if tw_img and tw_img.get("content"):
+            raw_image_url = _clean_text(tw_img["content"])
+    if not raw_image_url:
+        ld_img = json_ld_data.get("image")
+        if isinstance(ld_img, str):
+            raw_image_url = _clean_text(ld_img)
+        elif isinstance(ld_img, list) and ld_img:
+            first_ld = ld_img[0]
+            raw_image_url = _clean_text(first_ld.get("url", "") if isinstance(first_ld, dict) else str(first_ld))
+        elif isinstance(ld_img, dict) and ld_img.get("url"):
+            raw_image_url = _clean_text(str(ld_img["url"]))
+    if not raw_image_url:
+        img_container = soup.find("article") or soup.find("main") or soup.body
+        if img_container:
+            for img_tag in img_container.find_all("img", src=True):
+                src = _clean_text(img_tag.get("src", ""))
+                if not src or src.startswith("data:") or "logo" in src.lower() or "icon" in src.lower():
+                    continue
+                raw_image_url = urljoin(url, src)
+                break
     image_url = normalize_imagedelivery_url(raw_image_url)
 
     # 7) Full body text
