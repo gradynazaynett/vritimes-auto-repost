@@ -1,0 +1,20 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Generated runtime outputs (keep folder structure via .gitkeep if needed)
+output/
+assets/logo_extracted/
+*.log
+
+# OS
+.DS_Store

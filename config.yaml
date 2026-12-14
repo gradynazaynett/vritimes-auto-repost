@@ -1,0 +1,68 @@
+# Konfigurasi proyek VRITIMES Auto Repost
+timezone: "Asia/Jakarta"
+
+source:
+  base_url: "https://www.vritimes.com/id"
+  user_agent: "VRITIMES-AutoRepost/1.0 (+https://www.vritimes.com/id)"
+  request_delay_seconds: 1.2
+  timeout_seconds: 25
+  max_pages: 4
+  min_candidates_before_fallback: 3
+  fallback_hours: 48
+
+llm:
+  model: "gemini-2.5-flash"
+  temperature: 0.2
+
+slots:
+  - number: 1
+    time_wib: "09:00"
+    theme: "Berita korporasi / pengumuman paling kuat"
+  - number: 2
+    time_wib: "13:00"
+    theme: "Human-interest, CSR, atau komunitas"
+  - number: 3
+    time_wib: "16:00"
+    theme: "Tips, teknologi, riset, atau edukatif"
+
+selection:
+  min_word_count: 150
+  max_per_company: 1
+  backup_count: 2
+
+cover:
+  width: 1080
+  height: 1350
+  min_source_width: 1000
+  max_file_size_mb: 8
+  jpeg_quality: 92
+  logo_path: "assets/logo-vritimes-white.png"
+  template_path: "templates/cover.html"
+
+publishing:
+  provider: "repliz"
+  repliz_api_base: "https://api.repliz.com/public"
+  # Jika true, `plan` langsung menjadwalkan semua slot ke Repliz di 09:00/13:00/16:00 WIB.
+  # Jika false (default), tiap slot dipublish oleh `post --slot N` pada jam masing-masing.
+  use_repliz_native_schedule: false
+  retry_attempts: 2
+  retry_backoff_seconds: 5
+  platforms:
+    instagram:
+      enabled: true
+      account_id: "6b1f6dcabef4036675616520"
+      account_name: "VRITIMES Indonesia (@vritimes.id)"
+    facebook:
+      enabled: true
+      account_id: "6b1f6d94bef4036675616444"
+      account_name: "Vritimes Indonesia"
+    linkedin:
+      enabled: true
+      account_id: "6b1f6952bef4036675613fbd"
+      account_name: "VRITIMES Indonesia (vritimesid)"
+
+paths:
+  db_path: "data/history.db"
+  data_dir: "data"
+  output_dir: "output"
+  linkinbio_path: "data/linkinbio.json"

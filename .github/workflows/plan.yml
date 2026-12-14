@@ -1,0 +1,81 @@
+name: VRITIMES Daily Plan (08:30 WIB)
+
+on:
+  schedule:
+    # 08:30 WIB (UTC+7) = 01:30 UTC, Senin-Jumat (1-5)
+    - cron: "30 1 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Tanggal rencana YYYY-MM-DD (kosongkan untuk hari ini WIB)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Override DRY_RUN (true/false)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      PAUSE: ${{ vars.PAUSE || 'false' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      REPLIZ_ACCESS_KEY: ${{ secrets.REPLIZ_ACCESS_KEY }}
+      REPLIZ_SECRET_KEY: ${{ secrets.REPLIZ_SECRET_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      PUBLIC_MEDIA_BASE_URL: ${{ vars.PUBLIC_MEDIA_BASE_URL }}
+      VRITIMES_FEED_URL: ${{ secrets.VRITIMES_FEED_URL }}
+      VRITIMES_AUTH_HEADER: ${{ secrets.VRITIMES_AUTH_HEADER }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Sync Python 3.11 dependencies
+        run: uv sync --python 3.11
+
+      - name: Install Playwright Chromium
+        run: uv run playwright install chromium --with-deps
+
+      - name: Run daily plan
+        run: |
+          DATE_ARG=""
+          if [ -n "${{ inputs.date }}" ]; then
+            DATE_ARG="--date ${{ inputs.date }}"
+          fi
+          uv run python -m src.main plan $DATE_ARG
+
+      - name: Commit plan & linkinbio state to main branch
+        run: |
+          git config user.name "vritimes-bot"
+          git config user.email "bot@vritimes.com"
+          git add data/plan-*.json data/linkinbio.json
+          git diff --cached --quiet || git commit -m "chore: daily VRITIMES plan $(TZ=Asia/Jakarta date +%Y-%m-%d)"
+          git push
+
+      - name: Publish rendered covers to gh-pages for public HTTPS URLs
+        if: env.PUBLIC_MEDIA_BASE_URL != ''
+        run: |
+          PLAN_DATE="${{ inputs.date }}"
+          if [ -z "$PLAN_DATE" ]; then
+            PLAN_DATE=$(TZ=Asia/Jakarta date +%Y-%m-%d)
+          fi
+          if [ -d "output/$PLAN_DATE" ]; then
+            mkdir -p /tmp/gh-pages-covers
+            cp -r "output/$PLAN_DATE" "/tmp/gh-pages-covers/$PLAN_DATE"
+            git fetch origin gh-pages || true
+            git checkout gh-pages 2>/dev/null || git checkout --orphan gh-pages
+            mkdir -p "covers/$PLAN_DATE"
+            cp -r "/tmp/gh-pages-covers/$PLAN_DATE/"* "covers/$PLAN_DATE/"
+            git add "covers/$PLAN_DATE"
+            git diff --cached --quiet || git commit -m "chore: publish covers $PLAN_DATE"
+            git push origin gh-pages
+          fi

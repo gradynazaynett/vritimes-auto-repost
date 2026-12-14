@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="350" viewBox="0 0 76 350" fill="none">
+  <!-- Left blue bar (shortest) -->
+  <polygon points="0,78 20,93 20,308 0,293" fill="#0B7BFF"/>
+  <!-- Middle white bar (medium) -->
+  <polygon points="28,39 48,54 48,329 28,314" fill="#FFFFFF"/>
+  <!-- Right blue bar (tallest) -->
+  <polygon points="56,0 76,15 76,350 56,335" fill="#007BFF"/>
+</svg>

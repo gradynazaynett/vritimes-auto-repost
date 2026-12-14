@@ -1,0 +1,57 @@
+name: VRITIMES Post Slot 1 (09:00 WIB)
+
+on:
+  schedule:
+    # 09:00 WIB (UTC+7) = 02:00 UTC, Senin-Jumat (1-5)
+    - cron: "0 2 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Tanggal rencana YYYY-MM-DD (kosongkan untuk hari ini WIB)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Override DRY_RUN (true/false)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  post-slot-1:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      PAUSE: ${{ vars.PAUSE || 'false' }}
+      REVIEW_WINDOW_MINUTES: ${{ vars.REVIEW_WINDOW_MINUTES || '0' }}
+      REPLIZ_ACCESS_KEY: ${{ secrets.REPLIZ_ACCESS_KEY }}
+      REPLIZ_SECRET_KEY: ${{ secrets.REPLIZ_SECRET_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      PUBLIC_MEDIA_BASE_URL: ${{ vars.PUBLIC_MEDIA_BASE_URL }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Sync Python 3.11 dependencies
+        run: uv sync --python 3.11
+
+      - name: Post Slot 1
+        run: |
+          DATE_ARG=""
+          if [ -n "${{ inputs.date }}" ]; then
+            DATE_ARG="--date ${{ inputs.date }}"
+          fi
+          uv run python -m src.main post --slot 1 $DATE_ARG
+
+      - name: Persist SQLite history & updated plan status
+        run: |
+          git config user.name "vritimes-bot"
+          git config user.email "bot@vritimes.com"
+          git add data/history.db data/plan-*.json
+          git diff --cached --quiet || git commit -m "chore: record slot 1 post $(TZ=Asia/Jakarta date +%Y-%m-%d)"
+          git push

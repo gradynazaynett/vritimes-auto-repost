@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>VRITIMES Article Repost</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #0a0a0a;
+      font-family: "Plus Jakarta Sans", "Montserrat", "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .canvas {
+      position: relative;
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #111;
+    }
+
+    .bg-photo {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1350px;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .top-scrim {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 240px;
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.24) 0%,
+        rgba(0, 0, 0, 0.0) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* Bottom black gradient (~55% of canvas height, 100% -> 0%) */
+    .bottom-gradient {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 750px;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.96) 0%,
+        rgba(0, 0, 0, 0.84) 28%,
+        rgba(0, 0, 0, 0.56) 56%,
+        rgba(0, 0, 0, 0.20) 80%,
+        rgba(0, 0, 0, 0.0) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* Top-left blue Press Release badge */
+    .badge {
+      position: absolute;
+      top: 118px;
+      left: 108px;
+      background: #0040F0;
+      color: #FFFFFF;
+      font-size: 27px;
+      font-weight: 400;
+      letter-spacing: 0.045em;
+      line-height: 1.15;
+      padding: 8px 18px;
+      z-index: 10;
+    }
+
+    /* Top-right VRITIMES white logo */
+    .logo {
+      position: absolute;
+      top: 102px;
+      right: 106px;
+      height: 70px;
+      width: auto;
+      object-fit: contain;
+      z-index: 10;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.25));
+    }
+
+    /* Bottom-left blue-white decorative angled ribbon */
+    .decor-strip {
+      position: absolute;
+      left: 56px;
+      bottom: 104px;
+      width: 74px;
+      height: 342px;
+      z-index: 10;
+    }
+
+    /* Headline anchored to bottom, guaranteed >= 40px above Image Source (top: 1199px) */
+    .headline-wrap {
+      position: absolute;
+      left: 148px;
+      bottom: 196px; /* 1350 - 196 = 1154px => 45px above top:1199px */
+      width: 862px;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .headline {
+      color: #FFFFFF;
+      font-size: 47px;
+      font-weight: 700;
+      line-height: 1.39;
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.38);
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    /* Bottom-right Image Source attribution */
+    .image-source {
+      position: absolute;
+      top: 1199px;
+      right: 114px; /* 1080 - 966 = 114px */
+      max-width: 780px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 26px;
+      font-weight: 400;
+      line-height: 1.25;
+      text-align: right;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      z-index: 10;
+      text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-photo" src="{{BG_IMAGE_URI}}" alt="Cover Photo" />
+    <div class="top-scrim"></div>
+    <div class="bottom-gradient"></div>
+
+    <div class="badge">Press Release</div>
+    <img class="logo" src="{{LOGO_URI}}" alt="VRITIMES" />
+    <img class="decor-strip" src="{{DECOR_URI}}" alt="" />
+
+    <div class="headline-wrap">
+      <h1 id="headline" class="headline">{{HEADLINE}}</h1>
+    </div>
+
+    <div id="image-source" class="image-source">Image Source: {{IMAGE_SOURCE}}</div>
+  </div>
+
+  <script>
+    window.fitHeadline = function fitHeadline() {
+      const headline = document.getElementById("headline");
+      const source = document.getElementById("image-source");
+      let fontSize = 47;
+      const minFontSize = 38;
+      const lineHeightRatio = 1.39;
+
+      function measureLines(size) {
+        headline.style.fontSize = size + "px";
+        const lineHeight = size * lineHeightRatio;
+        return Math.round(headline.getBoundingClientRect().height / lineHeight);
+      }
+
+      while (fontSize > minFontSize && measureLines(fontSize) > 4) {
+        fontSize -= 1;
+      }
+
+      // Hard safety check: guarantee >= 40px clearance above Image Source
+      const srcTop = source.getBoundingClientRect().top;
+      while (fontSize > 34 && headline.getBoundingClientRect().bottom > srcTop - 40) {
+        fontSize -= 1;
+        headline.style.fontSize = fontSize + "px";
+      }
+
+      return {
+        fontSize,
+        lines: measureLines(fontSize),
+        headlineBottom: Math.round(headline.getBoundingClientRect().bottom),
+        sourceTop: Math.round(srcTop),
+        clearancePx: Math.round(srcTop - headline.getBoundingClientRect().bottom)
+      };
+    };
+    window.fitHeadline();
+  </script>
+</body>
+</html>
