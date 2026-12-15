@@ -42,9 +42,8 @@ cover:
 publishing:
   provider: "repliz"
   repliz_api_base: "https://api.repliz.com/public"
-  # Jika true, `plan` langsung menjadwalkan semua slot ke Repliz di 09:00/13:00/16:00 WIB.
-  # Jika false (default), tiap slot dipublish oleh `post --slot N` pada jam masing-masing.
-  use_repliz_native_schedule: false
+  # True: `schedule-all` di workflow pagi langsung menjadwalkan semua slot ke Repliz di 09:00/13:00/16:00 WIB.
+  use_repliz_native_schedule: true
   retry_attempts: 2
   retry_backoff_seconds: 5
   platforms:

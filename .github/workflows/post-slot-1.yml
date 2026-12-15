@@ -1,9 +1,6 @@
-name: VRITIMES Post Slot 1 (09:00 WIB)
+name: VRITIMES Post Slot 1 (Manual / Retry)
 
 on:
-  schedule:
-    # 09:00 WIB (UTC+7) = 02:00 UTC, Senin-Jumat (1-5)
-    - cron: "0 2 * * 1-5"
   workflow_dispatch:
     inputs:
       date:
@@ -13,7 +10,7 @@ on:
       dry_run:
         description: "Override DRY_RUN (true/false)"
         required: false
-        default: "true"
+        default: "false"
 
 permissions:
   contents: write
@@ -22,7 +19,7 @@ jobs:
   post-slot-1:
     runs-on: ubuntu-latest
     env:
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      DRY_RUN: ${{ inputs.dry_run || vars.DRY_RUN || 'true' }}
       PAUSE: ${{ vars.PAUSE || 'false' }}
       REVIEW_WINDOW_MINUTES: ${{ vars.REVIEW_WINDOW_MINUTES || '0' }}
       REPLIZ_ACCESS_KEY: ${{ secrets.REPLIZ_ACCESS_KEY }}

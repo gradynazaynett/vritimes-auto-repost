@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import logging
 import sys
-from datetime import datetime, timezone
+import time
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import httpx
 import typer
 
 from src.caption import generate_verified_caption
@@ -65,12 +67,26 @@ def plan(
     fixture: Path | None = typer.Option(
         None, "--fixture", help="Path file JSON artikel lokal untuk uji offline."
     ),
+    force: bool = typer.Option(
+        False, "--force", help="Paksa buat ulang plan meski file plan hari ini sudah ada."
+    ),
     config_path: Path = typer.Option(Path("config.yaml"), "--config", help="Path config.yaml."),
 ) -> None:
     """Ambil kandidat VRITIMES, pilih 3 slot, buat caption terverifikasi & cover 1080x1350."""
     cfg = load_config(config_path)
     effective_dry_run = cfg.env.dry_run if dry_run is None else dry_run
     plan_date, now_wib = _parse_wib_date(date)
+
+    data_dir = cfg.resolve_path(cfg.app.paths.data_dir)
+    plan_file = _plan_file_path(data_dir, plan_date)
+    if plan_file.exists() and not force:
+        logger.info(
+            "Plan untuk %s sudah ada di %s — lewati (gunakan --force untuk buat ulang).",
+            plan_date,
+            plan_file,
+        )
+        typer.echo(f"Plan untuk {plan_date} sudah ada ({plan_file}) — dilewati.")
+        return
 
     notifier = TelegramNotifier(cfg.env.telegram_bot_token, cfg.env.telegram_chat_id)
     db = HistoryDB(cfg.resolve_path(cfg.app.paths.db_path))
@@ -206,6 +222,12 @@ def post(
         notifier.send_text(f"ℹ️ {msg}")
         raise typer.Exit(code=0)
 
+    if slot_plan.status == "posted":
+        msg = f"Slot #{slot} ({plan_date}) sudah berstatus posted — lewati untuk mencegah double-post."
+        logger.info(msg)
+        typer.echo(msg)
+        return
+
     # Optional review window skip check
     skip_marker = data_dir / f"skip-{plan_date}-slot-{slot}"
     if skip_marker.exists() or (
@@ -295,6 +317,152 @@ def post(
     notifier.notify_post_result(plan_date, slot_plan, results, dry_run=False)
 
     if slot_plan.status == "failed":
+        raise typer.Exit(code=1)
+
+
+def _wait_for_public_urls(urls: list[str], timeout_seconds: int = 120) -> None:
+    """Wait until GitHub Pages finishes deploying the newly pushed cover JPEGs (HTTP 200)."""
+    pending = [u for u in urls if u and u.startswith("https://")]
+    if not pending or timeout_seconds <= 0:
+        return
+    deadline = time.monotonic() + timeout_seconds
+    with httpx.Client(timeout=15.0, follow_redirects=True) as client:
+        while pending and time.monotonic() < deadline:
+            still_missing: list[str] = []
+            for url in pending:
+                try:
+                    resp = client.head(url)
+                    if resp.status_code != 200:
+                        still_missing.append(url)
+                except Exception:
+                    still_missing.append(url)
+            if not still_missing:
+                logger.info("Semua URL cover publik sudah aktif (HTTP 200 OK).")
+                return
+            pending = still_missing
+            logger.info("Menunggu %d cover aktif di GitHub Pages...", len(pending))
+            time.sleep(6)
+    if pending:
+        logger.warning("Timeout menunggu URL cover publik: %s", pending)
+
+
+@app.command("schedule-all")
+def schedule_all(
+    date: str | None = typer.Option(None, "--date", help="Tanggal rencana YYYY-MM-DD (WIB)."),
+    dry_run: bool | None = typer.Option(
+        None, "--dry-run/--no-dry-run", help="Override DRY_RUN dari .env."
+    ),
+    wait_media_seconds: int = typer.Option(
+        120, "--wait-media-seconds", help="Batas tunggu (detik) agar cover aktif di GitHub Pages."
+    ),
+    config_path: Path = typer.Option(Path("config.yaml"), "--config", help="Path config.yaml."),
+) -> None:
+    """Jadwalkan semua slot hari ini langsung ke Repliz (09:00, 13:00, 16:00 WIB)."""
+    cfg = load_config(config_path)
+    effective_dry_run = cfg.env.dry_run if dry_run is None else dry_run
+    plan_date, _ = _parse_wib_date(date)
+    notifier = TelegramNotifier(cfg.env.telegram_bot_token, cfg.env.telegram_chat_id)
+
+    if cfg.is_paused():
+        msg = f"PAUSE aktif — penjadwalan otomatis ({plan_date}) dibatalkan."
+        logger.warning(msg)
+        notifier.send_text(f"⏸️ {msg}")
+        return
+
+    data_dir = cfg.resolve_path(cfg.app.paths.data_dir)
+    plan_file = _plan_file_path(data_dir, plan_date)
+    if not plan_file.exists():
+        msg = f"File plan tidak ditemukan: {plan_file}"
+        logger.error(msg)
+        notifier.notify_error("schedule-all", msg)
+        raise typer.Exit(code=1)
+
+    daily_plan = DailyPlan.model_validate_json(plan_file.read_text(encoding="utf-8"))
+    pending_slots = [s for s in daily_plan.slots if s.status not in ("posted", "skipped")]
+    if not pending_slots:
+        typer.echo(f"Semua slot untuk {plan_date} sudah berstatus posted/skipped.")
+        return
+
+    if effective_dry_run:
+        typer.echo(f"[DRY RUN] schedule-all ({plan_date}): {len(pending_slots)} slot siap dijadwalkan (tidak diposting).")
+        return
+
+    active_platforms = cfg.active_platforms()
+    if not active_platforms:
+        logger.warning("Tidak ada platform aktif di config.yaml.")
+        return
+
+    _wait_for_public_urls(
+        [s.cover_public_url for s in pending_slots], timeout_seconds=wait_media_seconds
+    )
+
+    publisher = ReplizPublisher(
+        api_base=cfg.app.publishing.repliz_api_base,
+        access_key=cfg.env.repliz_access_key,
+        secret_key=cfg.env.repliz_secret_key,
+        retry_attempts=cfg.app.publishing.retry_attempts,
+        retry_backoff_seconds=cfg.app.publishing.retry_backoff_seconds,
+    )
+    db = HistoryDB(cfg.resolve_path(cfg.app.paths.db_path))
+
+    now_utc = datetime.now(timezone.utc)
+    past_slot_offset_min = 1
+    any_failed = False
+
+    for slot_plan in pending_slots:
+        if db.is_duplicate(slot_plan.article.url, slot_plan.article.title):
+            logger.info("Slot #%d sudah tercatat di DB — lewati.", slot_plan.slot)
+            slot_plan.status = "posted"
+            continue
+
+        image_url = slot_plan.cover_public_url
+        if not image_url and slot_plan.cover_local_path:
+            cover_file = Path(slot_plan.cover_local_path)
+            if cover_file.exists():
+                image_url = upload_to_repliz_storage(
+                    cover_file,
+                    api_base=cfg.app.publishing.repliz_api_base,
+                    access_key=cfg.env.repliz_access_key,
+                    secret_key=cfg.env.repliz_secret_key,
+                )
+                slot_plan.cover_public_url = image_url
+
+        target_utc = wib_slot_to_utc(plan_date, slot_plan.time_wib)
+        if target_utc <= now_utc + timedelta(seconds=45):
+            # Jika sudah melewati jam slot (mis. run siang/manual), jadwalkan bergiliran +1m, +3m, +5m
+            target_utc = now_utc + timedelta(minutes=past_slot_offset_min)
+            past_slot_offset_min += 2
+
+        results = publisher.publish_all(
+            platforms=active_platforms,
+            slot_plan=slot_plan,
+            image_public_url=image_url,
+            schedule_at_utc=target_utc,
+        )
+
+        if any(r.success for r in results):
+            db.record_article_post(
+                url=slot_plan.article.url,
+                title=slot_plan.article.title,
+                company=slot_plan.article.company,
+                category=slot_plan.article.category,
+                plan_date=plan_date,
+                slot=slot_plan.slot,
+                results=results,
+            )
+
+        if all(r.success for r in results):
+            slot_plan.status = "posted"
+        elif any(r.success for r in results):
+            slot_plan.status = "partial"
+        else:
+            slot_plan.status = "failed"
+            any_failed = True
+
+        notifier.notify_post_result(plan_date, slot_plan, results, dry_run=False)
+
+    plan_file.write_text(daily_plan.model_dump_json(indent=2), encoding="utf-8")
+    if any_failed:
         raise typer.Exit(code=1)
 
 

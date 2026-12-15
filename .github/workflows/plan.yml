@@ -1,9 +1,12 @@
-name: VRITIMES Daily Plan (08:30 WIB)
+name: VRITIMES Daily Plan & Schedule (08:17 WIB)
 
 on:
   schedule:
-    # 08:30 WIB (UTC+7) = 01:30 UTC, Senin-Jumat (1-5)
-    - cron: "30 1 * * 1-5"
+    # Menit off-peak (hindari :00/:30 yang padat di GitHub Actions) + 2 cadangan otomatis:
+    # 08:17 WIB (01:17 UTC), cadangan 08:43 WIB (01:43 UTC) & 09:17 WIB (02:17 UTC), Senin-Jumat
+    - cron: "17 1 * * 1-5"
+    - cron: "43 1 * * 1-5"
+    - cron: "17 2 * * 1-5"
   workflow_dispatch:
     inputs:
       date:
@@ -11,22 +14,30 @@ on:
         required: false
         default: ""
       dry_run:
-        description: "Override DRY_RUN (true/false)"
+        description: "Override DRY_RUN (true/false; kosongkan untuk ikut Variable DRY_RUN)"
         required: false
-        default: "true"
+        default: ""
+      force:
+        description: "Buat ulang plan meski file plan hari ini sudah ada (true/false)"
+        required: false
+        default: "false"
       use_fixture:
-        description: "Gunakan artikel contoh lokal untuk uji pipeline & gh-pages (true/false)"
+        description: "Gunakan artikel contoh lokal untuk uji pipeline (true/false)"
         required: false
         default: "false"
 
 permissions:
   contents: write
 
+concurrency:
+  group: vritimes-daily-plan
+  cancel-in-progress: false
+
 jobs:
-  plan:
+  plan-and-schedule:
     runs-on: ubuntu-latest
     env:
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run != '' && inputs.dry_run || vars.DRY_RUN || 'true' }}
       PAUSE: ${{ vars.PAUSE || 'false' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       REPLIZ_ACCESS_KEY: ${{ secrets.REPLIZ_ACCESS_KEY }}
@@ -40,22 +51,53 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Resolve target WIB date & check idempotency
+        id: check
+        run: |
+          PLAN_DATE="${{ inputs.date }}"
+          if [ -z "$PLAN_DATE" ]; then
+            if [ "${{ inputs.use_fixture }}" = "true" ]; then
+              PLAN_DATE="2026-12-14"
+            else
+              PLAN_DATE=$(TZ=Asia/Jakarta date +%Y-%m-%d)
+            fi
+          fi
+          echo "plan_date=$PLAN_DATE" >> "$GITHUB_OUTPUT"
+
+          NEED_PLAN="true"
+          if [ -f "data/plan-$PLAN_DATE.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+            NEED_PLAN="false"
+            echo "Plan data/plan-$PLAN_DATE.json sudah ada."
+          fi
+          echo "need_plan=$NEED_PLAN" >> "$GITHUB_OUTPUT"
+
+          ALL_POSTED="false"
+          if [ "$NEED_PLAN" = "false" ]; then
+            if python3 -c "import json; d=json.load(open('data/plan-$PLAN_DATE.json')); slots=d.get('slots',[]); raise SystemExit(0 if slots and all(s.get('status') in ('posted','skipped') for s in slots) else 1)"; then
+              ALL_POSTED="true"
+              echo "Semua slot untuk $PLAN_DATE sudah terjadwal/posted — tidak ada pekerjaan tersisa."
+            fi
+          fi
+          echo "all_posted=$ALL_POSTED" >> "$GITHUB_OUTPUT"
+
       - name: Install uv
+        if: steps.check.outputs.all_posted != 'true'
         uses: astral-sh/setup-uv@v5
 
       - name: Sync Python 3.11 dependencies
+        if: steps.check.outputs.all_posted != 'true'
         run: uv sync --python 3.11
 
       - name: Install Playwright Chromium
+        if: steps.check.outputs.need_plan == 'true'
         run: uv run playwright install chromium --with-deps
 
       - name: Run daily plan
+        if: steps.check.outputs.need_plan == 'true'
         run: |
-          ARGS=""
-          if [ -n "${{ inputs.date }}" ]; then
-            ARGS="$ARGS --date ${{ inputs.date }}"
-          elif [ "${{ inputs.use_fixture }}" = "true" ]; then
-            ARGS="$ARGS --date 2026-12-14"
+          ARGS="--date ${{ steps.check.outputs.plan_date }}"
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
           fi
           if [ "${{ inputs.use_fixture }}" = "true" ]; then
             ARGS="$ARGS --fixture tests/fixtures/sample_articles_2026_12_14.json"
@@ -63,20 +105,18 @@ jobs:
           uv run python -m src.main plan $ARGS
 
       - name: Commit plan & linkinbio state to main branch
+        if: steps.check.outputs.need_plan == 'true'
         run: |
           git config user.name "vritimes-bot"
           git config user.email "bot@vritimes.com"
           git add data/plan-*.json data/linkinbio.json
-          git diff --cached --quiet || git commit -m "chore: daily VRITIMES plan $(TZ=Asia/Jakarta date +%Y-%m-%d)"
+          git diff --cached --quiet || git commit -m "chore: daily VRITIMES plan ${{ steps.check.outputs.plan_date }}"
           git push
 
       - name: Publish rendered covers to gh-pages for public HTTPS URLs
-        if: env.PUBLIC_MEDIA_BASE_URL != ''
+        if: steps.check.outputs.need_plan == 'true' && env.PUBLIC_MEDIA_BASE_URL != ''
         run: |
-          PLAN_DATE="${{ inputs.date }}"
-          if [ -z "$PLAN_DATE" ]; then
-            PLAN_DATE=$(TZ=Asia/Jakarta date +%Y-%m-%d)
-          fi
+          PLAN_DATE="${{ steps.check.outputs.plan_date }}"
           if [ -d "output/$PLAN_DATE" ]; then
             mkdir -p /tmp/gh-pages-covers
             cp -r "output/$PLAN_DATE" "/tmp/gh-pages-covers/$PLAN_DATE"
@@ -87,4 +127,19 @@ jobs:
             git add "covers/$PLAN_DATE"
             git diff --cached --quiet || git commit -m "chore: publish covers $PLAN_DATE"
             git push origin gh-pages
+            git checkout main
           fi
+
+      - name: Schedule all 3 slots directly into Repliz (09:00, 13:00, 16:00 WIB)
+        if: steps.check.outputs.all_posted != 'true' && env.DRY_RUN != 'true'
+        run: |
+          uv run python -m src.main schedule-all --date ${{ steps.check.outputs.plan_date }} --wait-media-seconds 120
+
+      - name: Persist SQLite history & updated plan status
+        if: steps.check.outputs.all_posted != 'true' && env.DRY_RUN != 'true'
+        run: |
+          git config user.name "vritimes-bot"
+          git config user.email "bot@vritimes.com"
+          git add data/history.db data/plan-*.json
+          git diff --cached --quiet || git commit -m "chore: schedule all slots ${{ steps.check.outputs.plan_date }}"
+          git push

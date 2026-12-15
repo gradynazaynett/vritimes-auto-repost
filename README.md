@@ -12,14 +12,12 @@ Pipeline otomatis harian untuk sosial media **VRITIMES Indonesia** (`vritimes.co
 
 ## Jadwal Cron (WIB → UTC)
 
-GitHub Actions memakai zona waktu **UTC** (`WIB = UTC + 7`):
+GitHub Actions memakai zona waktu **UTC** (`WIB = UTC + 7`). Untuk menghindari antrean padat di menit `:00` dan `:30`, `plan.yml` berjalan di menit *off-peak* dengan **2 jadwal cadangan otomatis** (idempotent — langsung skip bila plan hari ini sudah jadi), lalu menjadwalkan ketiga slot langsung ke **Repliz (`scheduleAt`)** agar tayang tepat di **09:00, 13:00, dan 16:00 WIB**:
 
 | Workflow | Tugas | Jam WIB | Jam UTC | Ekspresi Cron |
 | :--- | :--- | :--- | :--- | :--- |
-| `.github/workflows/plan.yml` | Rencana harian + render 3 cover + pratinjau Telegram | 08:30 WIB | 01:30 UTC | `30 1 * * 1-5` |
-| `.github/workflows/post-slot-1.yml` | Publish Slot #1 (Berita terkuat) | 09:00 WIB | 02:00 UTC | `0 2 * * 1-5` |
-| `.github/workflows/post-slot-2.yml` | Publish Slot #2 (Human-interest / CSR / Komunitas) | 13:00 WIB | 06:00 UTC | `0 6 * * 1-5` |
-| `.github/workflows/post-slot-3.yml` | Publish Slot #3 (Tips / Teknologi / Edukatif) | 16:00 WIB | 09:00 UTC | `0 9 * * 1-5` |
+| `.github/workflows/plan.yml` | Plan harian + render 3 cover + `gh-pages` + jadwalkan 3 slot ke Repliz (utama + 2 cadangan) | 08:17, 08:43, 09:17 WIB | 01:17, 01:43, 02:17 UTC | `17 1 * * 1-5`, `43 1 * * 1-5`, `17 2 * * 1-5` |
+| `.github/workflows/post-slot-{1,2,3}.yml` | Manual / retry 1 slot tertentu | Manual (`workflow_dispatch`) | — | — |
 
 ---
 
