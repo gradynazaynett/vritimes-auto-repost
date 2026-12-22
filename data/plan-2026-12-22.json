@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:16:03.369218+07:00",
+  "window_start_wib": "2026-12-21T00:00:00+07:00",
+  "window_end_wib": "2026-12-22T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/b204b3d2-66bd-4969-84bc-4492f7cafda1/e0601566-9388-4abb-92e2-1f7a4d88ff14",
+        "title": "Domestik Tumbuh Solid, Trafik Kargo IPCC Naik 19,47% YoY hingga November 2026",
+        "company": "PT Indonesia Kendaraan Terminal Tbk",
+        "published_at": "2026-12-21T19:37:27+07:00",
+        "category": "Korporasi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/ab710a77-dd5e-497a-91d9-277363fae0c0/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/ab710a77-dd5e-497a-91d9-277363fae0c0/public",
+        "body": "Jakarta, 21 Desember 2026 – PT Indonesia Kendaraan Terminal Tbk (IDX: IPCC), anak usaha PT Pelindo Multi Terminal yang merupakan bagian dari Pelindo Group, mencatatkan pertumbuhan trafik kargo konsolidasi sebesar 19,47% secara tahunan (YoY) hingga November 2026, dari 1.445.103 unit menjadi 1.726.396 unit. Pertumbuhan tersebut ditopang oleh penguatan aktivitas layanan domestik, terutama pada segmen kendaraan roda dua serta truk dan bus, melalui Branch Jakarta dan lima Terminal Satelit IPCC. Peningkatan volume kargo tersebut turut diikuti pertumbuhan kunjungan kapal (ship call) sebesar 13,55% YoY menjadi 3.662 kunjungan.\n\nBerdasarkan jenis kargo, kendaraan roda dua mencatatkan pertumbuhan tertinggi dengan lonjakan sebesar 56,04% menjadi 530.875 unit, diikuti segmen truk dan bus yang tumbuh 41,51% menjadi 317.995 unit. Sementara itu, trafik alat berat meningkat 7,12% menjadi 31.551 unit dibandingkan periode yang sama tahun sebelumnya. Adapun trafik kendaraan Completely Built Up (CBU) tercatat sebanyak 845.975 unit, terkoreksi tipis sebesar 0,56% YoY di tengah dinamika industri otomotif dan perdagangan global. Kendati demikian, CBU tetap menjadi kontributor terbesar dengan menyumbang 49% dari total trafik kargo konsolidasi IPCC.\n\nKontribusi signifikan juga berasal dari jaringan Terminal Satelit IPCC yang tersebar di Belawan, Pontianak, Balikpapan, Banjarmasin, dan Makassar. Hingga November 2026, kelima terminal tersebut secara keseluruhan menangani 989.832 unit kargo atau tumbuh 35,55% YoY, sekaligus menyumbang 57,34% terhadap total trafik kargo konsolidasi IPCC. Pertumbuhan di jaringan Terminal Satelit tercatat pada seluruh segmen kargo, dengan kendaraan roda dua meningkat 47,57%, truk dan bus tumbuh 42,68%, CBU meningkat 20,12%, serta alat berat tumbuh 4,32% YoY. Capaian tersebut mencerminkan semakin besarnya peran jaringan Terminal Satelit dalam mendukung distribusi kendaraan antarpulau di Indonesia.\n\nSejalan dengan pertumbuhan kinerja operasional tersebut, IPCC terus mengimplementasikan strategi Integrated Auto Solutions melalui pengembangan layanan terminal kendaraan, Vehicle Processing Center (VPC), Equipment Processing Center (EPC), hingga Land Transportation. Integrasi layanan tersebut memungkinkan IPCC menjangkau kebutuhan pelanggan secara lebih luas dalam rantai logistik kendaraan, mulai dari proses penanganan di terminal hingga distribusi ke lokasi tujuan.\n\n“Penguatan layanan domestik dan diversifikasi kargo menjadi faktor penting dalam menjaga momentum pertumbuhan operasional IPCC. Kontribusi Terminal Satelit yang telah melampaui separuh dari total trafik Perseroan menunjukkan besarnya potensi pasar domestik. Melalui strategi Integrated Auto Solutions, kami terus memperkuat integrasi layanan untuk meningkatkan efisiensi logistik dan memberikan nilai tambah bagi pelanggan,” ujar Direktur Operasi dan Teknik IPCC, Donny Yuniarto.\n\nKe depan, IPCC akan terus mengoptimalkan kapasitas terminal, meningkatkan produktivitas bongkar muat, serta memperkuat digitalisasi layanan guna mengakomodasi pertumbuhan volume kargo sekaligus mendukung konektivitas dan daya saing industri otomotif nasional.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Pertumbuhan trafik kargo yang solid merupakan capaian bisnis yang kuat untuk slot pagi.",
+      "captions": {
+        "caption_default": "PT Indonesia Kendaraan Terminal Tbk mencatatkan kinerja positif dengan kenaikan trafik kargo konsolidasi sebesar 19,47% YoY hingga November 2026 menjadi 1.726.396 unit. Pertumbuhan ini didukung oleh kunjungan kapal yang naik menjadi 3.662 kunjungan serta lonjakan kargo kendaraan roda dua sebesar 56,04% menjadi 530.875 unit. Selain itu, jaringan Terminal Satelit menangani 989.832 unit kargo atau tumbuh 35,55% secara tahunan.\n\nPenguatan layanan domestik dan diversifikasi kargo menjadi faktor penting dalam menjaga momentum pertumbuhan operasional IPCC. Kontribusi Terminal Satelit yang telah melampaui separuh dari total trafik Perseroan menunjukkan besarnya potensi pasar domestik. Melalui strategi Integrated Auto Solutions, kami terus memperkuat integrasi layanan untuk meningkatkan efisiensi logistik dan memberikan nilai tambah bagi pelanggan\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/b204b3d2-66bd-4969-84bc-4492f7cafda1/e0601566-9388-4abb-92e2-1f7a4d88ff14\n\n#VRITIMES #IPCC #LogistikIndonesia #Saham #Bisnis #PTIndonesiaKendaraanTerminalTbk",
+        "caption_instagram": "PT Indonesia Kendaraan Terminal Tbk mencatatkan kinerja positif dengan kenaikan trafik kargo konsolidasi sebesar 19,47% YoY hingga November 2026 menjadi 1.726.396 unit. Pertumbuhan ini didukung oleh kunjungan kapal yang naik menjadi 3.662 kunjungan serta lonjakan kargo kendaraan roda dua sebesar 56,04% menjadi 530.875 unit. Selain itu, jaringan Terminal Satelit menangani 989.832 unit kargo atau tumbuh 35,55% secara tahunan.\n\nPenguatan layanan domestik dan diversifikasi kargo menjadi faktor penting dalam menjaga momentum pertumbuhan operasional IPCC. Kontribusi Terminal Satelit yang telah melampaui separuh dari total trafik Perseroan menunjukkan besarnya potensi pasar domestik. Melalui strategi Integrated Auto Solutions, kami terus memperkuat integrasi layanan untuk meningkatkan efisiensi logistik dan memberikan nilai tambah bagi pelanggan\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/b204b3d2-66bd-4969-84bc-4492f7cafda1/e0601566-9388-4abb-92e2-1f7a4d88ff14\nLink di bio untuk akses cepat.\n\n#VRITIMES #IPCC #LogistikIndonesia #Saham #Bisnis #PTIndonesiaKendaraanTerminalTbk",
+        "hashtags": [
+          "#VRITIMES",
+          "#IPCC",
+          "#LogistikIndonesia",
+          "#Saham",
+          "#Bisnis",
+          "#PTIndonesiaKendaraanTerminalTbk"
+        ],
+        "word_count": 109,
+        "facts": {
+          "key_facts": [
+            "Trafik kargo konsolidasi IPCC naik 19,47% YoY hingga November 2026 menjadi 1.726.396 unit.",
+            "Kunjungan kapal (ship call) tumbuh 13,55% YoY menjadi 3.662 kunjungan.",
+            "Kendaraan roda dua mencatatkan pertumbuhan tertinggi dengan lonjakan sebesar 56,04% menjadi 530.875 unit.",
+            "Jaringan Terminal Satelit IPCC menangani 989.832 unit kargo atau tumbuh 35,55% YoY.",
+            "IPCC mengimplementasikan strategi Integrated Auto Solutions untuk memperkuat integrasi layanan."
+          ],
+          "key_numbers": [
+            "19,47%",
+            "1.445.103",
+            "1.726.396",
+            "13,55%",
+            "3.662",
+            "56,04%",
+            "530.875",
+            "41,51%",
+            "317.995",
+            "7,12%",
+            "31.551",
+            "845.975",
+            "0,56%",
+            "49%",
+            "989.832",
+            "35,55%",
+            "57,34%",
+            "47,57%",
+            "42,68%",
+            "20,12%",
+            "4,32%"
+          ],
+          "direct_quote": {
+            "quote": "Penguatan layanan domestik dan diversifikasi kargo menjadi faktor penting dalam menjaga momentum pertumbuhan operasional IPCC. Kontribusi Terminal Satelit yang telah melampaui separuh dari total trafik Perseroan menunjukkan besarnya potensi pasar domestik. Melalui strategi Integrated Auto Solutions, kami terus memperkuat integrasi layanan untuk meningkatkan efisiensi logistik dan memberikan nilai tambah bagi pelanggan",
+            "speaker_name": "Donny Yuniarto",
+            "speaker_role": "Direktur Operasi dan Teknik IPCC"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "19,47%",
+            "1.445.103",
+            "1.726.396",
+            "13,55%",
+            "3.662",
+            "56,04%",
+            "530.875",
+            "41,51%",
+            "317.995",
+            "7,12%",
+            "31.551",
+            "845.975",
+            "0,56%",
+            "49%",
+            "989.832",
+            "35,55%",
+            "57,34%",
+            "47,57%",
+            "42,68%",
+            "20,12%",
+            "4,32%"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/15e063af-51c4-458e-b740-f509cd4ee134",
+        "title": "KUR BRI Jadi Penggerak Usaha Lokal, Keripik Singkong Bawor Perluas Jangkauan Pasar",
+        "company": "PT Bank Rakyat Indonesia",
+        "published_at": "2026-12-22T00:32:01+07:00",
+        "category": "UMKM",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/f56c9aa5-d681-4b54-845f-f52c435530a0/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/f56c9aa5-d681-4b54-845f-f52c435530a0/public",
+        "body": "Kebumen, Desember 2026 – PT Bank Rakyat Indonesia (Persero) Tbk melalui Branch Office (BO) Gombong terus memperkuat komitmennya dalam mendukung pertumbuhan Usaha Mikro, Kecil, dan Menengah (UMKM) melalui penyaluran Kredit Usaha Rakyat (KUR). Dukungan pembiayaan tersebut menjadi salah satu upaya BRI dalam memperluas akses permodalan bagi pelaku usaha produktif agar mampu mengembangkan kapasitas bisnis, meningkatkan daya saing, serta menciptakan peluang ekonomi bagi masyarakat.\n\nSalah satu kisah nyata pemanfaatan KUR BRI tercermin dari perjalanan usaha Ngatman, pelaku industri keripik singkong merek “Bawor” yang berlokasi di Desa Wonodadi, Kecamatan Buayan, Kabupaten Kebumen. Sejak memperoleh fasilitas KUR Mikro BRI pada 2022, Ngatman mampu mengembangkan usahanya secara bertahap, mulai dari peningkatan kapasitas produksi hingga perluasan jangkauan pemasaran.\n\nDalam mengembangkan usahanya, Ngatman memanfaatkan fasilitas KUR untuk memenuhi kebutuhan bahan baku singkong berkualitas secara rutin, menambah peralatan produksi, serta meningkatkan kualitas kemasan agar produknya semakin menarik dan higienis. Dukungan permodalan tersebut memberikan dampak positif terhadap keberlangsungan usaha, terutama dalam menjaga kualitas produk dan meningkatkan kapasitas produksi harian.\n\nSebelum memperoleh fasilitas KUR BRI, keterbatasan modal menjadi salah satu tantangan yang dihadapi Ngatman. Kondisi tersebut membuatnya kesulitan menyediakan bahan baku dalam jumlah besar serta memperbarui peralatan produksi sehingga kapasitas usaha belum dapat berkembang secara optimal.\n\n“Dulu sebelum mendapatkan KUR dari BRI, saya sering terkendala modal untuk membeli bahan baku dalam jumlah besar dan memperbarui alat penggorengan. Namun, proses pengajuan KUR di BRI BO Gombong ternyata mudah dan cepat, serta didampingi dengan ramah oleh petugas sampai dana cair. Setelah mendapatkan tambahan modal, usaha kami semakin berkembang dan omzet meningkat pesat,” ungkap Ngatman.\n\nSeiring dengan perkembangan usaha, keripik singkong Bawor kini mampu menjangkau lebih banyak konsumen melalui pemasaran ke berbagai toko oleh-oleh dan pasar di wilayah Kebumen serta sekitarnya. Peningkatan aktivitas produksi juga memberikan dampak positif terhadap lingkungan sekitar karena usaha tersebut kini mampu menyerap tenaga kerja dari masyarakat setempat.\n\nNgatman berharap semakin banyak pelaku UMKM yang dapat memanfaatkan fasilitas pembiayaan KUR untuk mengembangkan usaha mereka. “Bagi rekan-rekan pelaku UMKM yang ingin mengembangkan usahanya, jangan ragu memanfaatkan program KUR BRI. Bunganya ringan dan sangat membantu kelancaran usaha. Dengan tambahan modal, kita bisa meningkatkan produksi dan membuka kesempatan usaha yang lebih baik,” tambahnya.\n\nBranch Office Head BRI Gombong, Supriyatno, menyampaikan bahwa penyaluran KUR merupakan wujud nyata komitmen BRI dalam mendukung pelaku UMKM produktif melalui akses pembiayaan yang mudah dijangkau dan tepat sasaran. Menurutnya, pembiayaan KUR diharapkan dapat menjadi salah satu penggerak bagi pelaku usaha untuk meningkatkan skala bisnis sekaligus memberikan dampak ekonomi bagi masyarakat sekitar.\n\n“Penyaluran KUR ini merupakan wujud nyata komitmen kami untuk memastikan akses permodalan tersalurkan secara tepat sasaran kepada para pelaku UMKM produktif. Kami berharap pembiayaan yang diberikan dapat dimanfaatkan secara optimal untuk meningkatkan kapasitas usaha, memperluas pemasaran, serta membuka peluang penyerapan tenaga kerja. Kami juga mengajak masyarakat dan pelaku usaha di wilayah Gombong dan sekitarnya untuk memanfaatkan fasilitas pembiayaan BRI guna mengembangkan usaha dan naik kelas,” ujar Supriyatno.\n\nKomitmen tersebut tercermin dari realisasi penyaluran KUR BRI BO Gombong. Hingga November 2026, BRI BO Gombong telah menyalurkan KUR kepada 15.934 debitur dengan total penyaluran mencapai Rp799,74 miliar. Capaian ini menunjukkan peran BRI dalam memperluas akses pembiayaan bagi pelaku UMKM sekaligus mendukung aktivitas ekonomi produktif di wilayah Kabupaten Kebumen dan sekitarnya.\n\nMelalui penyaluran KUR, BRI terus berupaya menghadirkan akses permodalan yang inklusif bagi pelaku usaha, mulai dari penguatan modal kerja hingga pengembangan kapasitas bisnis. BRI berkomitmen untuk terus menjadi mitra strategis UMKM Indonesia dalam mendorong pertumbuhan usaha yang berkelanjutan, memperluas kesempatan kerja, serta memperkuat perekonomian kerakyatan.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Kisah sukses pemberdayaan UMKM melalui KUR sangat pas untuk slot human-interest dan komunitas.",
+      "captions": {
+        "caption_default": "PT Bank Rakyat Indonesia Tbk melalui Branch Office Gombong terus mendukung pertumbuhan UMKM lokal di Kebumen. Ngatman memanfaatkan fasilitas KUR Mikro BRI sejak 2022 untuk mengembangkan usaha keripik singkong Bawor miliknya. Hingga November 2026, BRI BO Gombong mencatat pencapaian gemilang dengan menyalurkan KUR kepada 15.934 debitur, dengan total penyaluran mencapai Rp799,74 miliar 🚀.\n\nDulu sebelum mendapatkan KUR dari BRI, saya sering terkendala modal untuk membeli bahan baku dalam jumlah besar dan memperbarui alat penggorengan. Namun, proses pengajuan KUR di BRI BO Gombong ternyata mudah dan cepat, serta didampingi dengan ramah oleh petugas sampai dana cair. Setelah mendapatkan tambahan modal, usaha kami semakin berkembang dan omzet meningkat pesat\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/15e063af-51c4-458e-b740-f509cd4ee134\n\n#VRITIMES #BRI #UMKM #KURBRI #KeripikSingkongBawor #PTBankRakyatIndonesia",
+        "caption_instagram": "PT Bank Rakyat Indonesia Tbk melalui Branch Office Gombong terus mendukung pertumbuhan UMKM lokal di Kebumen. Ngatman memanfaatkan fasilitas KUR Mikro BRI sejak 2022 untuk mengembangkan usaha keripik singkong Bawor miliknya. Hingga November 2026, BRI BO Gombong mencatat pencapaian gemilang dengan menyalurkan KUR kepada 15.934 debitur, dengan total penyaluran mencapai Rp799,74 miliar 🚀.\n\nDulu sebelum mendapatkan KUR dari BRI, saya sering terkendala modal untuk membeli bahan baku dalam jumlah besar dan memperbarui alat penggorengan. Namun, proses pengajuan KUR di BRI BO Gombong ternyata mudah dan cepat, serta didampingi dengan ramah oleh petugas sampai dana cair. Setelah mendapatkan tambahan modal, usaha kami semakin berkembang dan omzet meningkat pesat\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/15e063af-51c4-458e-b740-f509cd4ee134\nLink di bio untuk akses cepat.\n\n#VRITIMES #BRI #UMKM #KURBRI #KeripikSingkongBawor #PTBankRakyatIndonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#BRI",
+          "#UMKM",
+          "#KURBRI",
+          "#KeripikSingkongBawor",
+          "#PTBankRakyatIndonesia"
+        ],
+        "word_count": 107,
+        "facts": {
+          "key_facts": [
+            "PT Bank Rakyat Indonesia (Persero) Tbk melalui Branch Office Gombong terus berkomitmen mendukung pertumbuhan UMKM melalui penyaluran KUR.",
+            "Ngatman memanfaatkan fasilitas KUR Mikro BRI sejak 2022 untuk mengembangkan usaha keripik singkong Bawor di Kebumen.",
+            "Hingga November 2026, BRI BO Gombong telah menyalurkan KUR kepada 15.934 debitur dengan total mencapai Rp799,74 miliar."
+          ],
+          "key_numbers": [
+            "2022",
+            "15.934",
+            "Rp799,74 miliar"
+          ],
+          "direct_quote": {
+            "quote": "Dulu sebelum mendapatkan KUR dari BRI, saya sering terkendala modal untuk membeli bahan baku dalam jumlah besar dan memperbarui alat penggorengan. Namun, proses pengajuan KUR di BRI BO Gombong ternyata mudah dan cepat, serta didampingi dengan ramah oleh petugas sampai dana cair. Setelah mendapatkan tambahan modal, usaha kami semakin berkembang dan omzet meningkat pesat",
+            "speaker_name": "Ngatman",
+            "speaker_role": ""
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "2022",
+            "15.934",
+            "Rp799,74 miliar"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-2.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/753fa164-12ca-4935-92d6-a212d0c61cb1/99a9b8c3-d4eb-4c7f-b522-2ac50d5b06a9",
+        "title": "OJK Mulai Antisipasi Ancaman Quantum Computing, Ini yang Perlu Diketahui Investor!",
+        "company": "FLO",
+        "published_at": "2026-12-21T09:00:00+07:00",
+        "category": "Teknologi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/4dc59df7-ab79-4702-b6ec-aee4af5fd59e/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/4dc59df7-ab79-4702-b6ec-aee4af5fd59e/public",
+        "body": "Jakarta, 21 Desember 2026 - Perkembangan teknologi komputasi kuantum atau quantum computing mulai menjadi perhatian dalam industri aset kripto global. Teknologi yang menawarkan kemampuan komputasi jauh lebih besar dibandingkan komputer konvensional tersebut berpotensi membawa perubahan terhadap sistem keamanan digital, termasuk teknologi kriptografi yang menjadi fondasi aset kripto.\n\nMengantisipasi perkembangan tersebut, Otoritas Jasa Keuangan (OJK) memasukkan persiapan penerapan post-quantum cryptography (PQC) sebagai salah satu agenda dalam Peta Jalan Pengembangan dan Penguatan Inovasi Teknologi Sektor Keuangan, Aset Keuangan Digital, dan Aset Kripto (IAKD) 2027–2031.\n\nPeta jalan tersebut resmi diluncurkan pada Jumat (11/12/2026) dan menjadi bagian dari upaya regulator memperkuat ketahanan industri keuangan digital Indonesia dalam menghadapi perkembangan teknologi.\n\nFounder dan CEO FLOQ, Yudhono Rawis, menyambut positif langkah OJK tersebut. Menurutnya, industri kripto perlu melihat perkembangan quantum computing sebagai bagian dari evolusi teknologi yang harus diantisipasi sejak dini, bukan sekadar ancaman terhadap keberlangsungan aset digital.\n\n\"Industri kripto dibangun di atas inovasi teknologi. Karena itu, ketika teknologi berkembang, standar keamanan juga harus ikut berkembang. Kami melihat langkah OJK mulai mempersiapkan post-quantum cryptography sebagai inisiatif yang positif untuk memastikan industri Indonesia tidak tertinggal dalam mengantisipasi perubahan teknologi global,\" ujar Yudho.\n\nSelama ini, sistem keamanan aset kripto mengandalkan berbagai metode kriptografi untuk melindungi transaksi, mengamankan komunikasi jaringan, serta memastikan kepemilikan aset melalui mekanisme kunci publik dan kunci privat.\n\nNamun, perkembangan komputer kuantum berpotensi mengubah lanskap keamanan tersebut. Dalam kondisi tertentu, komputer kuantum berskala besar yang telah mencapai kemampuan memadai secara teoritis dapat memecahkan sejumlah algoritma kriptografi yang saat ini digunakan secara luas.\n\nSalah satu perhatian utama adalah algoritma tanda tangan digital yang menjadi bagian penting dalam proses otorisasi transaksi aset kripto.\n\nMeski demikian, ancaman tersebut tidak berarti sistem keamanan Bitcoin maupun aset kripto lainnya sudah dapat ditembus oleh komputer kuantum yang tersedia saat ini. Kemampuan komputasi yang dibutuhkan untuk memecahkan algoritma kriptografi modern masih menjadi tantangan teknologi.\n\nYudho menilai, industri tidak perlu bersikap reaktif, tetapi perlu mulai mempersiapkan langkah mitigasi dengan mengikuti perkembangan riset dan standar keamanan terbaru.\n\n\" Quantum computing memang menjadi salah satu perkembangan teknologi yang perlu diperhatikan. Namun, penting untuk membedakan antara potensi risiko di masa depan dan ancaman yang sudah benar-benar terjadi saat ini. Industri perlu melakukan persiapan secara bertahap, termasuk mengevaluasi sistem keamanan dan mengikuti perkembangan standar kriptografi yang lebih tahan terhadap komputasi kuantum,\" jelasnya.\n\nMenurutnya, kesiapan menghadapi perubahan teknologi akan menjadi salah satu faktor yang menentukan daya tahan industri aset digital dalam jangka panjang.\n\nSelain ancaman quantum computing , keamanan siber juga menjadi perhatian penting seiring meningkatnya aktivitas perdagangan dan penyimpanan aset digital.\n\nBerbagai insiden peretasan yang terjadi di industri kripto global dalam beberapa waktu terakhir menjadi pengingat bahwa risiko keamanan dapat muncul dari berbagai sisi, mulai dari kelemahan infrastruktur, pengelolaan akses, hingga sistem penyimpanan aset.\n\nKondisi tersebut memperlihatkan bahwa pertumbuhan industri tidak cukup hanya ditopang oleh inovasi produk dan peningkatan jumlah pengguna. Keandalan sistem keamanan serta tata kelola operasional juga harus menjadi prioritas.\n\nYudho mengatakan, insiden keamanan yang terjadi di industri global seharusnya menjadi bahan evaluasi bersama bagi seluruh pelaku usaha.\n\n\"Kasus peretasan yang terjadi dalam industri kripto memberikan pelajaran bahwa keamanan harus menjadi prioritas sejak awal pengembangan produk dan infrastruktur. Pelaku industri perlu terus meningkatkan standar keamanan, melakukan evaluasi sistem secara berkala, serta memastikan pengelolaan risiko berjalan dengan baik,\" ungkapnya.\n\nIa menambahkan bahwa perlindungan konsumen juga membutuhkan kolaborasi antara regulator dan pelaku industri. Dengan demikian, upaya pengamanan tidak hanya dilakukan melalui teknologi, tetapi juga didukung oleh tata kelola dan mekanisme pengawasan yang memadai.\n\nPersiapan menghadapi quantum computing menjadi salah satu dari enam agenda prioritas atau quick wins yang disiapkan OJK dalam peta jalan IAKD 2027–2031.\n\nMelalui penerapan post-quantum cryptography, regulator mendorong kesiapan industri terhadap metode kriptografi yang dirancang untuk menghadapi potensi serangan menggunakan komputer kuantum.\n\nPQC menjadi salah satu pendekatan yang tengah dikembangkan secara global untuk memperkuat keamanan sistem digital. Berbeda dengan metode kriptografi konvensional yang berpotensi rentan terhadap kemampuan komputer kuantum di masa depan, algoritma post-quantum dirancang agar tetap aman terhadap ancaman tersebut.\n\nSelain PQC, OJK juga akan memperkuat pengawasan melalui supervisory technology (SupTech), mengoptimalkan regulatory sandbox, serta mendorong pengembangan inovasi aset keuangan digital.\n\nSecara keseluruhan, peta jalan tersebut mencakup 121 rencana aksi hingga 2031. Pelaksanaannya dibagi menjadi tiga fase, yaitu penguatan ekosistem pada 2027–2028, akselerasi pengembangan industri pada 2029–2030, serta pendalaman ekosistem dan pertumbuhan berkelanjutan pada 2031.\n\nBagi Yudho, langkah regulator tersebut menunjukkan bahwa pengembangan industri aset kripto tidak hanya berorientasi pada pertumbuhan pasar, tetapi juga kesiapan menghadapi perubahan teknologi.\n\n\"Kami melihat perkembangan teknologi seperti artificial intelligence dan quantum computing akan terus memengaruhi industri keuangan digital. Karena itu, Indonesia perlu terus mengikuti inovasi global dan memastikan kesiapan infrastruktur serta sumber daya manusianya. Tujuannya bukan hanya untuk memitigasi risiko, tetapi juga agar industri nasional dapat mengambil peluang dari perkembangan teknologi tersebut,\" pungkasnya.\n\nKe depan, kesiapan pelaku industri, termasuk platform FLOQ dalam menghadapi quantum computing akan menjadi salah satu aspek penting dalam menjaga kepercayaan terhadap ekosistem aset digital. Dengan kolaborasi regulator, pelaku industri, dan pengembang teknologi, Indonesia memiliki peluang untuk membangun industri kripto yang lebih tangguh, adaptif, dan berkelanjutan.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Edukasi riset antisipasi quantum computing relevan untuk wawasan teknologi dan publik luas.",
+      "captions": {
+        "caption_default": "Otoritas Jasa Keuangan (OJK) resmi meluncurkan Peta Jalan IAKD pada Jumat (11/12/2026). Agenda ini mencakup 121 rencana aksi hingga 2031 yang dibagi menjadi tiga fase, di mana persiapan penerapan post-quantum cryptography masuk dalam enam agenda prioritas atau quick wins untuk periode 2027–2031.\n\n\"Industri kripto dibangun di atas inovasi teknologi. Karena itu, ketika teknologi berkembang, standar keamanan juga harus ikut berkembang. Kami melihat langkah OJK mulai mempersiapkan post-quantum cryptography sebagai inisiatif yang positif untuk memastikan industri Indonesia tidak tertinggal dalam mengantisipasi perubahan teknologi global,\" — Yudhono Rawis (Founder dan CEO FLOQ).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/753fa164-12ca-4935-92d6-a212d0c61cb1/99a9b8c3-d4eb-4c7f-b522-2ac50d5b06a9\n\n#VRITIMES #FLO #Kripto #OJK #Teknologi",
+        "caption_instagram": "Otoritas Jasa Keuangan (OJK) resmi meluncurkan Peta Jalan IAKD pada Jumat (11/12/2026). Agenda ini mencakup 121 rencana aksi hingga 2031 yang dibagi menjadi tiga fase, di mana persiapan penerapan post-quantum cryptography masuk dalam enam agenda prioritas atau quick wins untuk periode 2027–2031.\n\n\"Industri kripto dibangun di atas inovasi teknologi. Karena itu, ketika teknologi berkembang, standar keamanan juga harus ikut berkembang. Kami melihat langkah OJK mulai mempersiapkan post-quantum cryptography sebagai inisiatif yang positif untuk memastikan industri Indonesia tidak tertinggal dalam mengantisipasi perubahan teknologi global,\" — Yudhono Rawis (Founder dan CEO FLOQ).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/753fa164-12ca-4935-92d6-a212d0c61cb1/99a9b8c3-d4eb-4c7f-b522-2ac50d5b06a9\nLink di bio untuk akses cepat.\n\n#VRITIMES #FLO #Kripto #OJK #Teknologi",
+        "hashtags": [
+          "#VRITIMES",
+          "#FLO",
+          "#Kripto",
+          "#OJK",
+          "#Teknologi"
+        ],
+        "word_count": 90,
+        "facts": {
+          "key_facts": [
+            "OJK memasukkan persiapan penerapan post-quantum cryptography (PQC) sebagai agenda dalam Peta Jalan IAKD 2027–2031.",
+            "Peta jalan tersebut resmi diluncurkan pada Jumat (11/12/2026).",
+            "Persiapan menghadapi quantum computing merupakan salah satu dari enam agenda prioritas atau quick wins OJK.",
+            "Peta jalan IAKD mencakup 121 rencana aksi hingga 2031 yang dibagi menjadi tiga fase."
+          ],
+          "key_numbers": [
+            "2027–2031",
+            "11/12/2026",
+            "2027–2028",
+            "2029–2030",
+            "2031",
+            "enam",
+            "121",
+            "tiga"
+          ],
+          "direct_quote": {
+            "quote": "Industri kripto dibangun di atas inovasi teknologi. Karena itu, ketika teknologi berkembang, standar keamanan juga harus ikut berkembang. Kami melihat langkah OJK mulai mempersiapkan post-quantum cryptography sebagai inisiatif yang positif untuk memastikan industri Indonesia tidak tertinggal dalam mengantisipasi perubahan teknologi global,",
+            "speaker_name": "Yudhono Rawis",
+            "speaker_role": "Founder dan CEO FLOQ"
+          },
+          "external_sources": [
+            "Otoritas Jasa Keuangan (OJK)"
+          ],
+          "verified_numbers": [
+            "2027–2031",
+            "11/12/2026",
+            "2027–2028",
+            "2029–2030",
+            "2031",
+            "enam",
+            "121",
+            "tiga"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/0839dbfd-3340-4201-aa1c-96e4a39f5607",
+      "title": "DUKUNG KESIAPAN RANTAI PASOK GLOBAL, SUCOFINDO LUNCURKAN LAYANAN PEMENUHAN PERSYARATAN EUDR",
+      "company": "PT SUCOFINDO",
+      "category": "Umum",
+      "reason": "Peluncuran layanan pemenuhan EUDR sangat kuat untuk korporasi."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/9fae2e35-922f-456b-b996-02d206132b72/9d96064a-fa14-4115-a807-941f0e29c80e",
+      "title": "Dari Aktivitas Harian hingga Touring, NMAX \"TURBO\" Hadir untuk Berbagai Kebutuhan Berkendara",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Tips dan informasi kendaraan populer yang baik untuk pembaca umum."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/6ec92a0c-6546-4dbb-84b5-04a1b3d3be20/aa3c4823-474b-4416-b6aa-36070927432f",
+      "title": "TradingPRO Perbarui Nama Tiga Jenis Akun Trading Mulai Desember 2026",
+      "company": "VRITIMES",
+      "reason": "Promosi aplikasi trading/perbankan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/e74bf6da-5a0e-47b1-ac6f-3b5d9f8e4a90",
+      "title": "Prediksi Harga WTI Hari Ini: Dupoin Futures Proyeksikan Potensi Kenaikan Menuju US$91,14",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/a79219a4-f5a7-4274-89c8-e9a4a239aad1",
+      "title": "Dupoin Futures Pantau Risiko Harga Emas Melemah ke US$3.502",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8f23d5a3-dc2e-11ee-a262-0a58a9feac02/b668e048-2a8f-4d34-bfb9-8445cf695e38",
+      "title": "Hisense Raih Berbagai Pengakuan Industri, Perkuat Status sebagai Pemimpin Pasar \"Laser Projection\"",
+      "company": "Hisense",
+      "reason": "Sudah pernah dipost sebelumnya"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/4faebf28-9166-48ae-939a-758a7e93b63f",
+      "title": "Bangun Follow Up Automation dengan Barantum CRM",
+      "company": "VRITIMES",
+      "reason": "Sudah pernah dipost sebelumnya"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/607afe18-d449-4d83-9611-bccf5ad21a2f",
+      "title": "Uang Jajan Akhir Tahun, Beli Pulsa di neobank Berkesempatan Menangkan Saldo Total Rp5 Juta",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Promosi kuis berhadiah komersial"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fbf4f5cf-820d-4383-8d0f-f6aec8ac924f/c01fe604-fe62-4629-8345-e8d89d35f990",
+      "title": "BP Tapera Akan Gelar Akad Massal 71.000 Unit KPR Subsidi di 150 Titik di 37 Provinsi #RumahSubsidiMenyala",
+      "company": "PT Syahid Property Indonesia",
+      "reason": "Duplikasi tema perumahan subsidi"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/86c81b5f-ee87-4360-881a-ae5488ff151a",
+      "title": "BRI Finance Perkuat Literasi Finansial untuk Pengelolaan Pembiayaan yang Sehat",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Artikel edukasi finansial umum"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/d1562441-971c-4378-94cd-14fa7933f77b",
+      "title": "BRI Finance Optimalkan Jaringan Bisnis, Bidik Pertumbuhan Selektif pada 2027",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Strategi internal perusahaan pembiayaan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/cb3cc56e-9b40-4af9-923c-750cea1f403e",
+      "title": "BRIFLEXY, Strategi BRI Finance Hadirkan Skema Pembiayaan Kendaraan yang Fleksibel",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Pengenalan produk pembiayaan spesifik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/deb678fc-cbd8-4612-ab48-ccf5c52b1904",
+      "title": "Drone Cleaning: Cara Baru Membersihkan Gedung Tinggi Tanpa Gondola dan Tali",
+      "company": "VRITIMES",
+      "reason": "Teknologi pembersihan gedung niche"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/04453e9b-5603-11ef-a7a8-0a58a9feac02/1a4adf56-d3d6-421c-aae6-e78437d68942",
+      "title": "Outlook Customer Experience 2027: transcosmos Indonesia Prediksi Perubahan Industri dari Adopsi AI Menuju Integrasi dan Dampak Bisnis",
+      "company": "VRITIMES",
+      "reason": "Outlook industri CX terlalu teknis"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/14936883-ebe9-11ee-875b-0a58a9feac02/ea841b10-9169-4f6f-b22a-a1bfb552c0cf",
+      "title": "MALL @ ALAM SUTERA SIAP HADIRKAN PENGALAMAN SERU SEPANJANG LIBURAN NATARU",
+      "company": "VRITIMES",
+      "reason": "Agenda event mal komersial"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/3c8c6988-7189-4317-a6a7-4bec69438bf2/c16db4ef-d78b-40e1-abe8-fe10ff6bd4fd",
+      "title": "Perayaan HUT ke-19 Shuyi Tea Bar di Indonesia Resmi Berakhir, Berbagi Kebahagiaan Minuman Teh Bersama Para Penggemar",
+      "company": "VRITIMES",
+      "reason": "Laporan perayaan ulang tahun brand"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/5106d236-5315-4a8d-b6b0-f194d25e5130/530a0424-8313-4294-a179-35234fd52738",
+      "title": "Investor Melonjak, Rasa Aman Jadi Kunci: BRIDS Sabet Dua Penghargaan TOP DIGITAL Awards 2026",
+      "company": "PT BRI Danareksa Sekuritas",
+      "reason": "Penghargaan digital korporasi sekuritas"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/1b61c0fc-c22a-4c7d-ad68-711e01ffc1bf",
+      "title": "Antisipasi Kepadatan Perjalanan Nataru, Marclan International Tawarkan Alternatif Liburan di Tengah Kota",
+      "company": "VRITIMES",
+      "reason": "Promosi hotel liburan akhir tahun"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/ee88e44a-1b12-4b92-b1aa-a471ad36c8d2/9784db63-aed4-435f-b9ab-f471fb22e9ed",
+      "title": "Kapasitas Trafo Gedung: Cara Menghitung Kebutuhannya dari Beban",
+      "company": "PT Galleon Cahaya Investama",
+      "reason": "Panduan teknis komponen kelistrikan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/13924cab-57f1-41cb-ac86-c535eb610f0b/a155cd1d-767b-4416-8889-971870c7d502",
+      "title": "SLO Instalasi Listrik Gedung Jakarta: Alur Pengurusannya",
+      "company": "PT Mikmar Gracindo",
+      "reason": "Panduan teknis perizinan gedung"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/dd1a6876-b59e-4b9e-8b66-007d5fb8ec10",
+      "title": "Jelang Libur Panjang, BRI Region 6 Ajak Nasabah Nikmati Kemudahan Transaksi Digital melalui Qita by BRI dan QRIS",
+      "company": "VRITIMES",
+      "reason": "Imbauan transaksi digital liburan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/2291a0ad-5b48-47f8-8584-5b3048adbdbd",
+      "title": "Menikmati Liburan Akhir Tahun Tanpa Terburu-buru, Marclan International Ajak Wisatawan Mengenal Konsep Slow Travel",
+      "company": "VRITIMES",
+      "reason": "Promosi konsep wisata komersial"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/35e59551-dea1-4914-b488-6da25de3d14d/4d4924c5-94db-4f82-990a-d952bbd6e929",
+      "title": "Keunggulan Pembalut Cooling Fresh",
+      "company": "PT Uni-Charm Indonesia",
+      "reason": "Promosi produk pembalut wanita"
+    }
+  ]
+}
