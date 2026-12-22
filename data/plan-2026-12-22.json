@@ -103,7 +103,7 @@
       "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-1.jpg",
       "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-1.jpg",
       "low_res_image": false,
-      "status": "planned"
+      "status": "posted"
     },
     {
       "slot": 2,
@@ -164,7 +164,7 @@
       "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-2.jpg",
       "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-2.jpg",
       "low_res_image": false,
-      "status": "planned"
+      "status": "posted"
     },
     {
       "slot": 3,
@@ -237,7 +237,7 @@
       "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-22/slot-3.jpg",
       "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-22/slot-3.jpg",
       "low_res_image": false,
-      "status": "planned"
+      "status": "posted"
     }
   ],
   "backups": [
