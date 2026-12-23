@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T08:16:00.486901+07:00",
+  "window_start_wib": "2026-12-22T00:00:00+07:00",
+  "window_end_wib": "2026-12-23T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/6fd6adaf-9fa2-4c18-8bd6-1e2f0b385d04/fdfa0242-a62f-4cc3-b9ad-2395b988595b",
+        "title": "Inovasi Produk, Kontribusi Nyata Tempo Scan untuk Indonesia",
+        "company": "PT Tempo Scan Pacific Tbk",
+        "published_at": "2026-12-23T07:20:43+07:00",
+        "category": "Penghargaan Korporasi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/5cbe6edc-6517-4ecd-856c-0d208c5ef9e0/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/5cbe6edc-6517-4ecd-856c-0d208c5ef9e0/public",
+        "body": "Tempo Scan meraih predikat The Best Company & Institution in Innovation 2026 atas inovasi \"Transformasi Farmasi Menuju Biofarmasi Modern\"\n\nJakarta, Desember 2026 – Konsistensi dalam menghadirkan inovasi dan mengembangkan industri dalam negeri mengantarkan PT Tempo Scan Pacific Tbk (Tempo Scan) meraih penghargaan The Best Company & Institution in Innovation 2026 dalam ajang 77th Jawa Pos Innovation & Over 100 Years Brand Award 2026 yang diselenggarakan oleh harian Jawa Pos.\n\nDalam ajang tersebut, Tempo Scan mendapatkan apresiasi atas inovasi bertajuk “Transformasi Farmasi Menuju Biofarmasi Modern” dalam kategori Kesehatan & Farmasi. Inovasi ini dinilai memiliki potensi dalam menghadirkan solusi layanan yang cerdas, aman, dan inovatif, sekaligus menjadi langkah strategis dalam mendorong kemajuan dan keunggulan perusahaan di industri farmasi. Pencapaian ini menjadi pengakuan atas perjalanan panjang Tempo Scan dalam membangun kapabilitas industri nasional serta menghadirkan produk-produk berkualitas yang telah menjadi bagian dari kehidupan masyarakat Indonesia.\n\nBagi Tempo Scan, inovasi bukan sekadar tentang menciptakan produk baru, melainkan bagian dari upaya berkelanjutan untuk memenuhi kebutuhan masyarakat yang terus berkembang. Inisiatif ini merupakan wujud nyata komitmen Tempo Scan Group dalam mendampingi keluarga Indonesia. Di bawah kepemimpinan dan visi strategis Bapak Handojo S. Mulyadi selaku Executive Chairman dan Co-Founder Tempo Scan Group, perusahaan senantiasa berdedikasi untuk melahirkan inovasi produk berkualitas tinggi yang lahir dari dalam negeri, sekaligus terus menghadirkan produk dan inovasi yang mendukung kebutuhan serta kesejahteraan masyarakat.\n\nPresiden Direktur PT Tempo Scan Pacific Tbk., I Made Dharma Wijaya , menyampaikan bahwa inovasi merupakan bagian penting dari perjalanan Tempo Scan dalam mengembangkan industri farmasi dan produk kesehatan di Indonesia.\n\n“Pencapaian ini menjadi motivasi bagi kami untuk terus mengembangkan kapabilitas dan menghadirkan inovasi yang tidak hanya menjawab kebutuhan masyarakat saat ini, tetapi juga memiliki relevansi dengan perkembangan industri di masa depan. Kami percaya bahwa melalui penguatan riset, teknologi, dan sumber daya manusia, industri nasional memiliki peluang besar untuk terus berkembang dan memberikan kontribusi yang lebih luas bagi masyarakat,” ujar Made.\n\nKomitmen tersebut didukung oleh kekuatan infrastruktur dan kapabilitas industri yang dibangun Tempo Scan Group selama lebih dari tujuh dekade. Berdiri sejak 3 November 1953, Tempo Scan Group kini mengoperasikan 16 fasilitas produksi yang tersebar di berbagai wilayah Indonesia. Melalui fasilitas tersebut, perusahaan mampu memproduksi ratusan jenis produk di dalam negeri, sekaligus berkontribusi dalam menghemat devisa dan mengurangi ketergantungan terhadap produk impor.\n\nKekuatan industri dalam negeri tersebut didukung oleh kemampuan distribusi yang menjangkau berbagai wilayah Indonesia. Tempo Scan Group memiliki dan mengoperasikan 238 jaringan distribusi dan logistik, yang terdiri dari 4 Distribution Centers, 46 cabang dan gudang, 13 kantor penjualan, 173 sales points, serta 2 E-commerce Fulfillment Services. Melalui infrastruktur tersebut, sepanjang tahun 2025 Tempo Scan Group telah melayani sekitar 2 juta pengiriman penjualan secara offline dan 3,5 juta pengiriman penjualan secara online kepada pelanggan di berbagai pelosok Indonesia.\n\nPencapaian ini menjadi penyemangat bagi Tempo Scan untuk terus melanjutkan perjalanan inovasinya. Berbekal pengalaman lebih dari tujuh dekade, kekuatan industri dalam negeri, serta dedikasi seluruh insan perusahaan, Tempo Scan akan terus berupaya menghadirkan produk dan layanan berkualitas yang memberikan nilai tambah bagi keluarga Indonesia dan masyarakat luas.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Berita pencapaian dan penghargaan inovasi farmasi nasional yang sangat kuat untuk slot pagi.",
+      "captions": {
+        "caption_default": "PT Tempo Scan Pacific Tbk berhasil meraih penghargaan The Best Company & Institution in Innovation 2026 dalam ajang 77th Jawa Pos Innovation & Over 100 Years Brand Award 2026 yang diumumkan pada 3 November 1953 menurut data harian Jawa Pos. Prestasi ini didukung oleh operasional sebanyak 16 fasilitas produksi serta 238 jaringan distribusi dan logistik di seluruh wilayah Indonesia.\n\nPencapaian ini menjadi motivasi bagi kami untuk terus mengembangkan kapabilitas dan menghadirkan inovasi yang tidak hanya menjawab kebutuhan masyarakat saat ini, tetapi juga memiliki relevansi dengan perkembangan industri di masa depan. Kami percaya bahwa melalui penguatan riset, teknologi, dan sumber daya manusia, industri nasional memiliki peluang besar untuk terus berkembang dan memberikan kontribusi yang lebih luas bagi masyarakat, — Made ().\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/6fd6adaf-9fa2-4c18-8bd6-1e2f0b385d04/fdfa0242-a62f-4cc3-b9ad-2395b988595b\n\n#VRITIMES #TempoScanPacific #PenghargaanKorporasi #InovasiIndonesia #PTTempoScanPacificTbk",
+        "caption_instagram": "PT Tempo Scan Pacific Tbk berhasil meraih penghargaan The Best Company & Institution in Innovation 2026 dalam ajang 77th Jawa Pos Innovation & Over 100 Years Brand Award 2026 yang diumumkan pada 3 November 1953 menurut data harian Jawa Pos. Prestasi ini didukung oleh operasional sebanyak 16 fasilitas produksi serta 238 jaringan distribusi dan logistik di seluruh wilayah Indonesia.\n\nPencapaian ini menjadi motivasi bagi kami untuk terus mengembangkan kapabilitas dan menghadirkan inovasi yang tidak hanya menjawab kebutuhan masyarakat saat ini, tetapi juga memiliki relevansi dengan perkembangan industri di masa depan. Kami percaya bahwa melalui penguatan riset, teknologi, dan sumber daya manusia, industri nasional memiliki peluang besar untuk terus berkembang dan memberikan kontribusi yang lebih luas bagi masyarakat, — Made ().\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/6fd6adaf-9fa2-4c18-8bd6-1e2f0b385d04/fdfa0242-a62f-4cc3-b9ad-2395b988595b\nLink di bio untuk akses cepat.\n\n#VRITIMES #TempoScanPacific #PenghargaanKorporasi #InovasiIndonesia #PTTempoScanPacificTbk",
+        "hashtags": [
+          "#VRITIMES",
+          "#TempoScanPacific",
+          "#PenghargaanKorporasi",
+          "#InovasiIndonesia",
+          "#PTTempoScanPacificTbk"
+        ],
+        "word_count": 120,
+        "facts": {
+          "key_facts": [
+            "PT Tempo Scan Pacific Tbk meraih penghargaan The Best Company & Institution in Innovation 2026.",
+            "Penghargaan diberikan dalam ajang 77th Jawa Pos Innovation & Over 100 Years Brand Award 2026.",
+            "Tempo Scan mengoperasikan 16 fasilitas produksi yang tersebar di berbagai wilayah Indonesia.",
+            "Tempo Scan Group memiliki dan mengoperasikan 238 jaringan distribusi dan logistik."
+          ],
+          "key_numbers": [
+            "2026",
+            "77th",
+            "100",
+            "3 November 1953",
+            "16",
+            "238",
+            "4",
+            "46",
+            "13",
+            "173",
+            "2",
+            "2025",
+            "2 juta",
+            "3,5 juta"
+          ],
+          "direct_quote": {
+            "quote": "Pencapaian ini menjadi motivasi bagi kami untuk terus mengembangkan kapabilitas dan menghadirkan inovasi yang tidak hanya menjawab kebutuhan masyarakat saat ini, tetapi juga memiliki relevansi dengan perkembangan industri di masa depan. Kami percaya bahwa melalui penguatan riset, teknologi, dan sumber daya manusia, industri nasional memiliki peluang besar untuk terus berkembang dan memberikan kontribusi yang lebih luas bagi masyarakat,",
+            "speaker_name": "Made",
+            "speaker_role": ""
+          },
+          "external_sources": [
+            "harian Jawa Pos"
+          ],
+          "verified_numbers": [
+            "2026",
+            "77th",
+            "100",
+            "3 November 1953",
+            "16",
+            "238",
+            "4",
+            "46",
+            "13",
+            "173",
+            "2",
+            "2025",
+            "2 juta",
+            "3,5 juta"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-23/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-23/slot-1.jpg",
+      "low_res_image": true,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/eb59c3bc-325a-46b1-a461-513944f3d595/b47f72e9-3fb7-4fef-9f10-a84f3e1f1cbe",
+        "title": "LRT Jabodebek Ajak Pengguna Sampaikan Pesan untuk Ibu, Hadirkan Momen Hangat di Stasiun dan Kereta",
+        "company": "LRT Jabodebek",
+        "published_at": "2026-12-22T18:36:10+07:00",
+        "category": "Human Interest",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/40fa3a93-ecd0-40c8-b51a-b9d8b63a6541/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/40fa3a93-ecd0-40c8-b51a-b9d8b63a6541/public",
+        "body": "LRT Jabodebek memperingati Hari Ibu Nasional pada 22 Desember dengan menggelar kegiatan interaktif bertema From Child to Mom dan From Mom to Mom di Stasiun LRT Dukuh Atas BSI serta di dalam rangkaian kereta. Kegiatan ini mengajak pengguna menyampaikan ungkapan kasih sayang dan apresiasi kepada ibu maupun berbagi pesan dengan sesama ibu. Manager of Public Relation LRT Jabodebek, Radhitya Mardika, menyampaikan bahwa kegiatan ini bertujuan mengajak masyarakat memanfaatkan momentum Hari Ibu untuk mengungkapkan rasa terima kasih dan kasih sayang kepada sosok ibu secara langsung. Selain itu, kegiatan ini merupakan bagian dari upaya LRT Jabodebek menghadirkan pengalaman perjalanan yang lebih interaktif dan bermakna bagi pengguna.\n\nMemperingati Hari Ibu Nasional pada 22 Desember, LRT Jabodebek mengajak pengguna menyampaikan ungkapan kasih sayang dan apresiasi kepada sosok ibu melalui kegiatan interaktif di Stasiun LRT Dukuh Atas BSI dan di dalam rangkaian kereta (trainset), Selasa (22/12).\n\nKegiatan yang mengusung tema From Child to Mom dan From Mom to Mom ini memberikan kesempatan kepada pengguna untuk menyampaikan pesan kepada ibu maupun berbagi ungkapan dengan sesama ibu. Sejumlah pengguna turut berpartisipasi dengan menyampaikan pesan mereka secara langsung di stasiun dan di dalam kereta.\n\nManager of Public Relation LRT Jabodebek, Radhitya Mardika, mengatakan kegiatan tersebut menjadi salah satu cara untuk mengajak masyarakat memanfaatkan momentum Hari Ibu dengan menyampaikan perhatian dan kasih sayang kepada orang-orang terdekat.\n\n\"Sering kali kita merasa sudah menunjukkan kasih sayang kepada ibu melalui berbagai hal sehari-hari, tetapi lupa menyampaikannya secara langsung. Padahal, ucapan sederhana seperti terima kasih atau ungkapan sayang bisa sangat berarti. Kami ingin mengajak pengguna memanfaatkan Hari Ibu sebagai kesempatan untuk menyampaikan hal-hal tersebut,\" ujar Radhitya.\n\nKegiatan ini juga menjadi bagian dari upaya LRT Jabodebek menghadirkan aktivitas yang melibatkan pengguna di luar layanan perjalanan sehari-hari.\n\n\"LRT Jabodebek berharap kegiatan seperti ini dapat memberikan pengalaman berbeda bagi pengguna saat menggunakan LRT Jabodebek. Di tengah aktivitas dan perjalanan mereka, ada kesempatan untuk berbagi pesan, mengingat keluarga, dan menyampaikan apresiasi kepada sosok ibu,\" tutup Radhitya.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Kegiatan interaktif bertema Hari Ibu yang hangat dan dekat dengan pengguna transportasi publik.",
+      "captions": {
+        "caption_default": "LRT Jabodebek memperingati Hari Ibu Nasional pada 22 Desember dengan mengadakan kegiatan interaktif bertema From Child to Mom dan From Mom to Mom yang berlokasi di Stasiun LRT Dukuh Atas BSI serta di dalam rangkaian kereta.\n\n\"Sering kali kita merasa sudah menunjukkan kasih sayang kepada ibu melalui berbagai hal sehari-hari, tetapi lupa menyampaikannya secara langsung. Padahal, ucapan sederhana seperti terima kasih atau ungkapan sayang bisa sangat berarti. Kami ingin mengajak pengguna memanfaatkan Hari Ibu sebagai kesempatan untuk menyampaikan hal-hal tersebut\" — Radhitya Mardika (Manager of Public Relation LRT Jabodebek).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/eb59c3bc-325a-46b1-a461-513944f3d595/b47f72e9-3fb7-4fef-9f10-a84f3e1f1cbe\n\n#VRITIMES #LRTJabodebek #HariIbu #HumanInterest #Indonesia",
+        "caption_instagram": "LRT Jabodebek memperingati Hari Ibu Nasional pada 22 Desember dengan mengadakan kegiatan interaktif bertema From Child to Mom dan From Mom to Mom yang berlokasi di Stasiun LRT Dukuh Atas BSI serta di dalam rangkaian kereta.\n\n\"Sering kali kita merasa sudah menunjukkan kasih sayang kepada ibu melalui berbagai hal sehari-hari, tetapi lupa menyampaikannya secara langsung. Padahal, ucapan sederhana seperti terima kasih atau ungkapan sayang bisa sangat berarti. Kami ingin mengajak pengguna memanfaatkan Hari Ibu sebagai kesempatan untuk menyampaikan hal-hal tersebut\" — Radhitya Mardika (Manager of Public Relation LRT Jabodebek).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/eb59c3bc-325a-46b1-a461-513944f3d595/b47f72e9-3fb7-4fef-9f10-a84f3e1f1cbe\nLink di bio untuk akses cepat.\n\n#VRITIMES #LRTJabodebek #HariIbu #HumanInterest #Indonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#LRTJabodebek",
+          "#HariIbu",
+          "#HumanInterest",
+          "#Indonesia"
+        ],
+        "word_count": 89,
+        "facts": {
+          "key_facts": [
+            "LRT Jabodebek memperingati Hari Ibu Nasional pada 22 Desember dengan kegiatan interaktif bertema From Child to Mom dan From Mom to Mom.",
+            "Kegiatan diadakan di Stasiun LRT Dukuh Atas BSI dan di dalam rangkaian kereta.",
+            "Manager of Public Relation LRT Jabodebek adalah Radhitya Mardika.",
+            "Kegiatan bertujuan mengajak masyarakat memanfaatkan momentum Hari Ibu untuk mengungkapkan rasa terima kasih dan kasih sayang secara langsung."
+          ],
+          "key_numbers": [
+            "22"
+          ],
+          "direct_quote": {
+            "quote": "Sering kali kita merasa sudah menunjukkan kasih sayang kepada ibu melalui berbagai hal sehari-hari, tetapi lupa menyampaikannya secara langsung. Padahal, ucapan sederhana seperti terima kasih atau ungkapan sayang bisa sangat berarti. Kami ingin mengajak pengguna memanfaatkan Hari Ibu sebagai kesempatan untuk menyampaikan hal-hal tersebut",
+            "speaker_name": "Radhitya Mardika",
+            "speaker_role": "Manager of Public Relation LRT Jabodebek"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "22"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-23/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-23/slot-2.jpg",
+      "low_res_image": true,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/ce37be28-8016-42fa-b0ee-be85f9e7a0e3/d1bba8c6-c6d7-4c1c-acc4-31c49964721c",
+        "title": "Liburan Seru, Dompet Tetap Aman? Ini Jurus Siapkan Dana Darurat dan Proteksi USD",
+        "company": "PT Prudential Sharia Life Assurance",
+        "published_at": "2026-12-22T16:59:20+07:00",
+        "category": "Tips Finansial",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/af850e92-b454-4eb4-bbbc-4aa79acd4a36/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/af850e92-b454-4eb4-bbbc-4aa79acd4a36/public",
+        "body": "Jakarta, 22 Desember 2026 – Menjelang liburan akhir tahun, persiapan perjalanan ke luar negeri, mulai dari tiket pesawat, hotel, hingga agenda wisata, biasanya sudah tersusun jauh-jauh hari. Namun, sudahkah keuangan keluarga di masa depan mendapat perhatian yang sama?\n\nPerjalanan ke luar negeri masih menjadi pilihan masyarakat Indonesia. Data terbaru Kementerian Pariwisata mencatat 713,58 ribu perjalanan wisatawan nasional ke luar negeri pada Oktober 2026, meningkat 18,81% dibandingkan bulan sebelumnya. Pada momentum liburan akhir tahun lalu, Badan Pusat Statistik (BPS) juga mencatat jumlah perjalanan wisatawan nasional mencapai 823,77 ribu perjalanan sepanjang Desember 2025. Angka-angka ini menunjukkan bahwa minat bepergian tetap tinggi, sehingga persiapan finansial yang menyertainya layak mendapat perhatian yang sama.\n\nDi tengah fluktuasi nilai tukar mata uang, kesiapan finansial menjadi semakin penting, terlebih bagi keluarga yang memiliki berbagai rencana yang melibatkan mata uang asing, mulai dari berlibur, menunaikan ibadah umrah, hingga mempersiapkan pendidikan anak di luar negeri.\n\nMemanfaatkan momentum pergantian tahun, PT Prudential Sharia Life Assurance (Prudential Syariah) mengajak keluarga Indonesia untuk meninjau kembali kesiapan finansial sekaligus melengkapi perencanaan jangka panjang dengan perlindungan jiwa berbasis syariah. Salah satu pilihannya adalah PRUHeritage Syariah Essential Plan USD, solusi perlindungan jiwa jangka panjang dalam dolar Amerika Serikat (USD). Melalui manfaat Booster Proteksi, nilai Santunan Asuransi dapat meningkat hingga 50%.\n\nVivin Arbianti Gautama, Chief Customer Marketing Officer Prudential Syariah, mengatakan, “Sebagaimana kita mempersiapkan liburan jauh-jauh hari, berbagai impian keluarga di masa depan juga membutuhkan perencanaan yang matang. Seiring dengan semakin beragamnya kebutuhan finansial keluarga, termasuk dalam mata uang asing, Prudential Syariah menghadirkan PRUHeritage Syariah Essential Plan USD untuk memberikan fleksibilitas dalam merencanakan perlindungan jangka panjang. Berlandaskan prinsip ta’awun atau saling tolong-menolong, kami ingin mendampingi keluarga Indonesia dalam menjaga keberlangsungan rencana keuangan sekaligus mempersiapkan warisan bagi generasi mendatang.”\n\nAgar dapat menikmati liburan sekaligus menyambut tahun baru dengan kondisi keuangan yang lebih siap, berikut tiga tips dari Prudential Syariah.\n\n1. Pisahkan anggaran liburan dari dana darurat\n\nBerburu oleh-oleh, mencoba kuliner lokal, hingga perubahan agenda perjalanan kerap membuat pengeluaran membengkak. Untuk mengantisipasinya, susun anggaran liburan secara menyeluruh dan siapkan dana cadangan khusus perjalanan.\n\nPastikan dana darurat keluarga tetap terjaga untuk menghadapi kebutuhan mendesak, seperti biaya pengobatan atau kehilangan sumber penghasilan. Dengan begitu, kondisi keuangan tetap sehat sepulang liburan.\n\n2. Diversifikasi mata uang sesuai tujuan keuangan\n\nJika memantau nilai tukar mata uang sudah menjadi kebiasaan sebelum bepergian ke luar negeri, mengapa tidak menerapkannya juga dalam perencanaan keuangan jangka panjang?\n\nBagi keluarga yang berencana menunaikan ibadah umrah atau menyekolahkan anak di luar negeri dengan biaya yang mengacu pada USD, mengalokasikan sebagian dana dalam mata uang tersebut secara bertahap dapat membantu mengelola risiko fluktuasi nilai tukar. Tentunya, alokasi ini perlu disesuaikan dengan tujuan dan kemampuan finansial masing-masing keluarga. Selain pengalokasian dana, perlindungan jiwa dalam mata uang yang sama juga dapat menjadi bagian dari strategi ini, sebagaimana dibahas pada tips berikutnya.\n\n3. Lindungi impian keluarga melalui asuransi jiwa syariah\n\nLayaknya menyiapkan rencana cadangan saat bepergian, keluarga juga perlu mengantisipasi risiko kehidupan yang dapat mempengaruhi keberlangsungan rencana keuangan, termasuk kehilangan pencari nafkah utama.\n\nMelalui asuransi jiwa syariah, keluarga dapat mempersiapkan perlindungan finansial sekaligus berpartisipasi dalam kebaikan bersama. Berlandaskan prinsip ta’awun atau saling tolong-menolong, sebagian kontribusi peserta dialokasikan ke dalam Dana Tabarru’ untuk membantu sesama peserta yang mengalami musibah sesuai ketentuan polis.\n\nBagi keluarga yang memiliki tujuan finansial dalam mata uang asing, PRUHeritage Syariah Essential Plan USD melengkapi pilihan perlindungan dalam rupiah yang telah tersedia sebelumnya, dengan sejumlah keunggulan utama, di antaranya:\n\nPerlindungan jangka panjang hingga Peserta Yang Diasuransikan berusia 100 tahun.\n\nPeningkatan Santunan Meninggal Dunia hingga 50% melalui Booster Proteksi pada awal Tahun Polis ke-6 dan ke-11, masing-masing sebesar 25% dari Santunan Asuransi awal, selama Polis aktif.\n\nKontribusi tetap dalam USD selama Masa Pembayaran Kontribusi.\n\nFleksibilitas pembayaran dengan lima pilihan Masa Pembayaran Kontribusi sesuai kebutuhan dan kemampuan Peserta.\n\nSeluruh manfaat mengikuti syarat dan ketentuan Polis.\n\nMenjelang tahun baru, selain menambahkan destinasi impian ke dalam travel bucket list, yuk, jadikan kesiapan finansial sebagai bagian dari resolusi keluarga. Melalui perencanaan keuangan yang matang dan perlindungan berbasis syariah, setiap keluarga dapat menikmati kebahagiaan hari ini, mempersiapkan masa depan, sekaligus menebar manfaat bagi sesama.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Tips praktis dan insight edukatif mengenai persiapan dana darurat dan liburan akhir tahun.",
+      "captions": {
+        "caption_default": "Kementerian Pariwisata mencatat sebanyak 713,58 ribu perjalanan wisatawan nasional ke luar negeri terjadi pada Oktober 2026, yang menunjukkan peningkatan sebesar 18,81% dibandingkan bulan sebelumnya. Kenaikan aktivitas perjalanan internasional ini menuntut kesiapan finansial yang matang bagi keluarga Indonesia agar dompet tetap aman saat berlibur.\n\nSebagaimana kita mempersiapkan liburan jauh-jauh hari, berbagai impian keluarga di masa depan juga membutuhkan perencanaan yang matang. Seiring dengan semakin beragamnya kebutuhan finansial keluarga, termasuk dalam mata uang asing, Prudential Syariah menghadirkan PRUHeritage Syariah Essential Plan USD untuk memberikan fleksibilitas dalam merencanakan perlindungan jangka panjang. Berlandaskan prinsip ta’awun atau saling tolong-menolong, kami ingin mendampingi keluarga Indonesia dalam menjaga keberlangsungan rencana keuangan sekaligus mempersiapkan warisan bagi generasi mendatang. — Vivin Arbianti Gautama (Chief Customer Marketing Officer Prudential Syariah)\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/ce37be28-8016-42fa-b0ee-be85f9e7a0e3/d1bba8c6-c6d7-4c1c-acc4-31c49964721c\n\n#VRITIMES #PrudentialSyariah #TipsFinansial #PerencanaanKeuangan #PTPrudentialShariaLifeAssurance",
+        "caption_instagram": "Kementerian Pariwisata mencatat sebanyak 713,58 ribu perjalanan wisatawan nasional ke luar negeri terjadi pada Oktober 2026, yang menunjukkan peningkatan sebesar 18,81% dibandingkan bulan sebelumnya. Kenaikan aktivitas perjalanan internasional ini menuntut kesiapan finansial yang matang bagi keluarga Indonesia agar dompet tetap aman saat berlibur.\n\nSebagaimana kita mempersiapkan liburan jauh-jauh hari, berbagai impian keluarga di masa depan juga membutuhkan perencanaan yang matang. Seiring dengan semakin beragamnya kebutuhan finansial keluarga, termasuk dalam mata uang asing, Prudential Syariah menghadirkan PRUHeritage Syariah Essential Plan USD untuk memberikan fleksibilitas dalam merencanakan perlindungan jangka panjang. Berlandaskan prinsip ta’awun atau saling tolong-menolong, kami ingin mendampingi keluarga Indonesia dalam menjaga keberlangsungan rencana keuangan sekaligus mempersiapkan warisan bagi generasi mendatang. — Vivin Arbianti Gautama (Chief Customer Marketing Officer Prudential Syariah)\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/ce37be28-8016-42fa-b0ee-be85f9e7a0e3/d1bba8c6-c6d7-4c1c-acc4-31c49964721c\nLink di bio untuk akses cepat.\n\n#VRITIMES #PrudentialSyariah #TipsFinansial #PerencanaanKeuangan #PTPrudentialShariaLifeAssurance",
+        "hashtags": [
+          "#VRITIMES",
+          "#PrudentialSyariah",
+          "#TipsFinansial",
+          "#PerencanaanKeuangan",
+          "#PTPrudentialShariaLifeAssurance"
+        ],
+        "word_count": 120,
+        "facts": {
+          "key_facts": [
+            "Kementerian Pariwisata mencatat 713,58 ribu perjalanan wisatawan nasional ke luar negeri pada Oktober 2026, meningkat 18,81% dibanding bulan sebelumnya.",
+            "BPS mencatat jumlah perjalanan wisatawan nasional mencapai 823,77 ribu perjalanan sepanjang Desember 2025.",
+            "Prudential Syariah menghadirkan PRUHeritage Syariah Essential Plan USD untuk perlindungan jiwa jangka panjang dalam dolar Amerika Serikat (USD).",
+            "Melalui manfaat Booster Proteksi, nilai Santunan Asuransi dapat meningkat hingga 50%."
+          ],
+          "key_numbers": [
+            "713,58 ribu",
+            "18,81%",
+            "823,77 ribu",
+            "50%",
+            "100",
+            "6",
+            "11",
+            "25%"
+          ],
+          "direct_quote": {
+            "quote": "Sebagaimana kita mempersiapkan liburan jauh-jauh hari, berbagai impian keluarga di masa depan juga membutuhkan perencanaan yang matang. Seiring dengan semakin beragamnya kebutuhan finansial keluarga, termasuk dalam mata uang asing, Prudential Syariah menghadirkan PRUHeritage Syariah Essential Plan USD untuk memberikan fleksibilitas dalam merencanakan perlindungan jangka panjang. Berlandaskan prinsip ta’awun atau saling tolong-menolong, kami ingin mendampingi keluarga Indonesia dalam menjaga keberlangsungan rencana keuangan sekaligus mempersiapkan warisan bagi generasi mendatang.",
+            "speaker_name": "Vivin Arbianti Gautama",
+            "speaker_role": "Chief Customer Marketing Officer Prudential Syariah"
+          },
+          "external_sources": [
+            "Kementerian Pariwisata",
+            "Badan Pusat Statistik (BPS)"
+          ],
+          "verified_numbers": [
+            "713,58 ribu",
+            "18,81%",
+            "823,77 ribu",
+            "50%",
+            "100",
+            "6",
+            "11",
+            "25%"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-23/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-23/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/1e32e21d-908c-43e6-b335-72b347d9a35d/4202873c-3977-4216-a023-d3d14b5468a2",
+      "title": "Campaign Raya Active Bank Raya Raih Marketeers Digital Marketing Heroes 2026",
+      "company": "PT Bank Raya Indonesia Tbk",
+      "category": "Umum",
+      "reason": "Penghargaan digital marketing yang kuat sebagai alternatif slot korporasi."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/20b22e80-39b0-41f6-9024-f63d4b1d2a9c/8d432d10-a6b1-4e2a-9211-85661e0476f3",
+      "title": "Hampir 91ribu Pengguna Jasa KA Jarak Jauh Berlibur ke Bumi Parahyangan selama Lima Hari Angkutan Nataru 2026/2027",
+      "company": "PT Kereta Api Indonesia",
+      "category": "Umum",
+      "reason": "Data mobilitas liburan Nataru yang menarik sebagai cadangan human interest atau laporan."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/85895795-0b3f-45a3-8e51-a2bfe4dd950c/7defd69b-a6d5-489f-b6e9-cd35e0129531",
+      "title": "Pendaftaran Sudah Buka di Kampus Pertama dan Terbaik Penyelenggara Kuliah Online di Indonesia",
+      "company": "VRITIMES",
+      "reason": "Promo diskon atau harga murni"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/4263b555-d10d-4abc-b432-16450716f0d0",
+      "title": "Dolar AS Menguat, XAUUSD Masih Tertekan",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/753fa164-12ca-4935-92d6-a212d0c61cb1/5b9e4b09-b900-449a-bc00-42363e939b77",
+      "title": "Bitcoin, IHSG, hingga Emas Sama-sama Merah, FLOQ Ungkap Biang Keroknya",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/15e063af-51c4-458e-b740-f509cd4ee134",
+      "title": "KUR BRI Jadi Penggerak Usaha Lokal, Keripik Singkong Bawor Perluas Jangkauan Pasar",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Sudah pernah dipost sebelumnya"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/e8a065cd-984a-4d6d-9ea9-9b596190a682",
+      "title": "Marketing Automation via WA dan Email dengan Barantum",
+      "company": "VRITIMES",
+      "reason": "Promosi produk CRM komersial"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/b26bd32e-e923-409a-a43d-a9a211e0d9c1/458512a0-6b91-423f-b0f3-af4e3b3dc2fd",
+      "title": "Hari Ibu Bersama FUGUKU: Mengapresiasi Perempuan, Keterampilan, dan Cerita di Balik Sebuah Karya",
+      "company": "VRITIMES",
+      "reason": "Lebih fokus promosi brand fashion"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8512b509-583a-4980-a724-408187e6723e/681578c9-57f3-4837-ac06-167a5ea31ee2",
+      "title": "Indonesia Open Network Mulai Pilot Phase, Hubungkan Ekosistem Perbankan, Telekomunikasi, dan UMKM",
+      "company": "VRITIMES",
+      "reason": "Artikel terlalu panjang dan teknis"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/118a53e8-f1db-4eb2-97c0-7f32da970ccf",
+      "title": "Cara Main Warung Life Simulator Tanpa Iklan Pakai neobank",
+      "company": "PT Bank Neo Commerce",
+      "reason": "Promo kolaborasi aplikasi game"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/ee88e44a-1b12-4b92-b1aa-a471ad36c8d2/b10e4b52-0b48-478d-86c2-1c4117cecc02",
+      "title": "Satu Kontraktor atau Banyak Vendor untuk Bangun Kelistrikan Gedung?",
+      "company": "PT Galleon Cahaya Investama",
+      "reason": "Edukasi teknis kelistrikan niche"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/210117e2-4747-426e-b191-d6c56d5fb77a",
+      "title": "Jelang Libur Akhir Tahun, BRI Finance Imbau Pengendara Motor Utamakan Keselamatan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Imbauan keselamatan berkendara umum"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/13924cab-57f1-41cb-ac86-c535eb610f0b/c2732923-6e73-454e-a10b-44a2ceb42821",
+      "title": "Kelistrikan Rumah Sakit di Jakarta: Panel dan Instalasi yang Perlu Direncanakan",
+      "company": "PT Mikmar Gracindo",
+      "reason": "Pembahasan teknis panel rumah sakit"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/40b4a511-93cc-47af-bea3-bd980cfbe443/a3422f29-b3b4-4419-9eec-e897eb7e187f",
+      "title": "Glowing Tanpa Drama, Tips Tampil Percaya Diri Saat Natal dan Tahun Baru",
+      "company": "VRITIMES",
+      "reason": "Promo klinik kecantikan langsung"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/16e42bee-0a66-405c-aa49-958c40378b95",
+      "title": "Hadapi Suku Bunga Tinggi, BRI Finance Optimalkan Strategi Pendanaan dan Jaga Kualitas Pembiayaan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Berita keuangan korporasi serupa"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0cfed614-af5b-400c-9afb-bc789439b908/93b82167-3c44-4463-904f-e8d5eeb43dfb",
+      "title": "Dua Penghargaan di Desember 2026, QIN Group Perkuat Komitmen Sosial dan Lingkungan",
+      "company": "VRITIMES",
+      "reason": "Penghargaan CSR hotel lokal"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/1d219c2b-3171-46bd-bd3d-717df6efcdf8",
+      "title": "Apresiasi Peran Ibu dalam Keluarga, BRI Finance Hadirkan Solusi Dana untuk Dukung Berbagai Impian",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Artikel kampanye pembiayaan berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/85895795-0b3f-45a3-8e51-a2bfe4dd950c/f80e9f30-018a-4cf6-8593-fb1854d54363",
+      "title": "Inovasi Pembelajaran Fleksibel Bawa Universitas Terbuka Sabet Penghargaan DIA 2026",
+      "company": "VRITIMES",
+      "reason": "Penghargaan pendidikan universitas"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0a8b6f83-4277-11ef-8132-0a58a9feac02/bfc699b9-13da-4eed-8fc8-86d8e05506b8",
+      "title": "MLV Teknologi: Integrator AV Korporat, Meeting Room & Command Center Nomor 1 di Indonesia",
+      "company": "PT MLV Teknologi",
+      "reason": "Promosi jasa integrator AV"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/49b9db0d-d54a-412e-8ddc-35d66ece0313/c58a7023-6fe6-45d4-b2ce-b9670a1087af",
+      "title": "Ekosistem Baterai Nasional Topang Kedaulatan Energi, Jamah Ceruk Baru di Industri Maritim Nasional",
+      "company": "VRITIMES",
+      "reason": "Opini ekonomi hilirisasi baterai"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/fb446947-0a6c-4019-b249-43123293d84e",
+      "title": "Peringati Hari Ibu, BRI Region 6 Dorong Pengusaha Perempuan Naik Kelas dan Berdaya Saing",
+      "company": "VRITIMES",
+      "reason": "Kegiatan pemberdayaan UMKM wanita"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/7aa63fb7-2523-406d-bc4f-ee26fc4e7c4b",
+      "title": "Coinbase Klaim 92% Bitcoin dalam Penyimpanannya Kini Lebih Tahan terhadap Ancaman Kuantum",
+      "company": "VRITIMES",
+      "reason": "Berita keamanan aset kripto"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/3b13753e-cfbc-418d-a11f-5288cff97172/2e7edc4b-b3d3-49fd-871b-0bfe9fa0da37",
+      "title": "Mengenal PDRN, Ingredients yang Jadi Sorotan Tren Skincare 2026",
+      "company": "VRITIMES",
+      "reason": "Edukasi skincare ingredients spesifik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/a4c0a57d-3a86-490a-9ad3-ee3342454206",
+      "title": "BRI Finance Catat Kontribusi Pembiayaan Konsumer Sebesar 35,4% hingga November 2026",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Laporan keuangan pembiayaan rutin"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/946cad7e-8942-4614-b35d-30cee118d7d3",
+      "title": "DJI Matrice 5T: Drone Thermal untuk Inspeksi, Patroli, dan Survei dalam Satu Unit",
+      "company": "VRITIMES",
+      "reason": "Spesifikasi produk drone spesifik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/35e59551-dea1-4914-b488-6da25de3d14d/d07b4e32-a2df-4353-b6df-d7f3e27da779",
+      "title": "Olahraga Rutin sebagai Salah Satu Cara agar Cepat Haid",
+      "company": "PT Uni-Charm Indonesia",
+      "reason": "Tips kesehatan reproduksi umum"
+    }
+  ]
+}
