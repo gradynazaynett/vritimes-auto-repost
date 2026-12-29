@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:16:33.729392+07:00",
+  "window_start_wib": "2026-12-28T00:00:00+07:00",
+  "window_end_wib": "2026-12-29T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/a64a843e-6b80-4e38-a051-a1df2930e9d5/10770a7d-b858-4187-91da-7465e0743414",
+        "title": "Perkuat Pengamanan Aset, Holding Perkebunan Nusantara Luncurkan Aplikasi SIAGA sebagai Sistem Pelaporan Terpadu",
+        "company": "PT Sinergi Gula Nusantara",
+        "published_at": "2026-12-28T14:50:41+07:00",
+        "category": "Korporasi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/4b89c565-baac-4c69-a12e-797d68dcaf90/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/4b89c565-baac-4c69-a12e-797d68dcaf90/public",
+        "body": "JAKARTA — Holding Perkebunan Nusantara PTPN III (Persero) meluncurkan Sistem Informasi Pengamanan Aset (SIAGA) untuk mengintegrasikan pelaporan dan pemantauan insiden sekaligus memperkuat koordinasi penanganan dari unit operasional hingga Holding. Peluncuran aplikasi tersebut dilaksanakan di Kantor Pusat PTPN III (Persero), Gedung Agro Plaza Jakarta, Senin (28/12/2026).\n\nPeluncuran aplikasi tersebut dihadiri Direktur Utama PTPN III (Persero), Denaldy Mulino Mauna, Direktur Aset PTPN III (Persero), Agung Setya Imam Effendi, serta jajaran Direksi dan pejabat terkait dari PTPN I, PTPN IV, PT Sinergi Gula Nusantara, dan sejumlah entitas di lingkungan PTPN Group.\n\nAgung Setya Imam Effendi, menyampaikan bahwa SIAGA dikembangkan untuk memperjelas alur pelaporan dan tindak lanjut insiden pengamanan aset di lingkungan perusahaan. “Melalui SIAGA, laporan dari lapangan dapat dihimpun dan diverifikasi dalam satu sistem. Informasi itu menjadi dasar bagi manajemen untuk memantau penanganan serta memberikan arahan sesuai kewenangannya,” ujarnya.\n\nSejalan dengan hal tersebut, Denaldy Mulino Mauna, menyampaikan bahwa luasnya wilayah operasional PTPN Group, dengan karakteristik dan tingkat kerawanan yang beragam, membutuhkan sistem pengamanan yang mampu menghimpun informasi secara menyeluruh. Maka dari itu sistem ini dibuat sebagai jembatan komunikasi tanpa sekat antara garis terdepan dan pusat kendali.\n\n“Kita ingin memastikan bahwa segala permasalahan maupun potensi gangguan di lapangan dapat diketahui secara cepat baik oleh tim di unit kerja maupun oleh manajemen di pusat sehingga langkah penanganan dan pengambilan keputusan juga dapat dilakukan secara cepat dan tepat,”ujar Denaldy.\n\nMelalui SIAGA, informasi kejadian dari berbagai wilayah operasional dapat dihimpun dalam satu platform. Sistem tersebut dirancang untuk membantu manajemen memantau perkembangan situasi, mengidentifikasi potensi kerawanan, dan menentukan langkah penanganan.\n\nDenaldy menekankan bahwa pemanfaatan SIAGA perlu melampaui fungsi pencatatan laporan. Informasi yang terkumpul harus mendukung pengendalian manajemen, termasuk pemberian arahan strategis oleh Holding terhadap laporan dari unit kerja.\n\nDisiplin Pelaporan dan Tindak Lanjut\n\nDalam arahannya, Denaldy meminta seluruh entitas PTPN Group mendukung penggunaan SIAGA pada unit kerja terkait. Komitmen diperlukan dari jajaran Direksi hingga pelaksana di lapangan agar aplikasi menjadi bagian dari proses kerja pengamanan aset.\n\nIa juga menekankan pentingnya ketepatan waktu dan akurasi pelaporan. Setiap insiden harus dilaporkan dengan informasi yang dapat dipertanggungjawabkan serta ditindaklanjuti sesuai kewenangan masing-masing. “Kualitas informasi yang disampaikan akan sangat menentukan efektivitas pemantauan dan pengambilan keputusan,” ujar Denaldy.\n\nPengawasan dan evaluasi berkelanjutan juga diperlukan untuk memastikan pemanfaatan SIAGA berjalan optimal sekaligus mengidentifikasi kebutuhan pengembangan sistem. “Keberhasilan SIAGA tidak hanya menjadi tanggung jawab pengelola aplikasi, tetapi merupakan tanggung jawab bersama seluruh jajaran manajemen dan insan PTPN Group,” katanya.\n\nAplikasi SIAGA di dalamnya mencakup pelaporan, respons, pemantauan, penyimpanan data, dan penyajian informasi analitis. Petugas satuan pengamanan dapat melaporkan insiden melalui aplikasi mobile, sementara masyarakat dan lembaga dapat menyampaikan laporan melalui portal berbasis web.\n\nSetiap laporan diproses melalui mekanisme verifikasi dan disimpan dalam basis data terpusat. Pemantauan dilakukan sesuai kewenangan pada tingkat unit atau kebun, distrik atau cluster, regional, kantor pusat anak perusahaan, serta Holding.\n\nSIAGA juga menyediakan dashboard yang memuat tren kejadian, kepatuhan terhadap standar waktu layanan atau Service Level Agreement (SLA), Security Index, serta Loss Analytics. Informasi tersebut mendukung pemantauan kondisi keamanan aset, evaluasi penanganan insiden, dan pengambilan keputusan berbasis data. Dalam peluncuran tersebut sekaligus dilakukan pengenalan aplikasi, simulasi dan praktik penggunaan, serta penandatanganan komitmen bersama.\n\nDenaldy menegaskan bahwa peluncuran merupakan awal implementasi dan pemanfaatan SIAGA secara menyeluruh di lingkungan PTPN Group. “Mari kita jadikan SIAGA bukan hanya sebagai sebuah aplikasi, tetapi sebagai komitmen dan budaya bersama dalam menjaga aset perusahaan,” tuturnya.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Peluncuran aplikasi SIAGA untuk pengamanan aset perusahaan.",
+      "captions": {
+        "caption_default": "Holding Perkebunan Nusantara PTPN III (Persero) resmi meluncurkan Sistem Informasi Pengamanan Aset atau aplikasi SIAGA di Kantor Pusat PTPN III (Persero), Gedung Agro Plaza Jakarta, untuk mengintegrasikan pelaporan serta pemantauan insiden pengamanan dari unit operasional hingga tingkat Holding yang berlaku efektif sejak 28/12/2026.\n\nMelalui SIAGA, laporan dari lapangan dapat dihimpun dan diverifikasi dalam satu sistem. Informasi itu menjadi dasar bagi manajemen untuk memantau penanganan serta memberikan arahan sesuai kewenangannya, — Agung Setya Imam Effendi (Direktur Aset PTPN III (Persero)).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/a64a843e-6b80-4e38-a051-a1df2930e9d5/10770a7d-b858-4187-91da-7465e0743414\n\n#VRITIMES #PTSinergiGulaNusantara #PTPNIII #SIAGA #Korporasi",
+        "caption_instagram": "Holding Perkebunan Nusantara PTPN III (Persero) resmi meluncurkan Sistem Informasi Pengamanan Aset atau aplikasi SIAGA di Kantor Pusat PTPN III (Persero), Gedung Agro Plaza Jakarta, untuk mengintegrasikan pelaporan serta pemantauan insiden pengamanan dari unit operasional hingga tingkat Holding yang berlaku efektif sejak 28/12/2026.\n\nMelalui SIAGA, laporan dari lapangan dapat dihimpun dan diverifikasi dalam satu sistem. Informasi itu menjadi dasar bagi manajemen untuk memantau penanganan serta memberikan arahan sesuai kewenangannya, — Agung Setya Imam Effendi (Direktur Aset PTPN III (Persero)).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/a64a843e-6b80-4e38-a051-a1df2930e9d5/10770a7d-b858-4187-91da-7465e0743414\nLink di bio untuk akses cepat.\n\n#VRITIMES #PTSinergiGulaNusantara #PTPNIII #SIAGA #Korporasi",
+        "hashtags": [
+          "#VRITIMES",
+          "#PTSinergiGulaNusantara",
+          "#PTPNIII",
+          "#SIAGA",
+          "#Korporasi"
+        ],
+        "word_count": 79,
+        "facts": {
+          "key_facts": [
+            "Holding Perkebunan Nusantara PTPN III (Persero) meluncurkan Sistem Informasi Pengamanan Aset (SIAGA).",
+            "Peluncuran aplikasi SIAGA dilaksanakan di Kantor Pusat PTPN III (Persero), Gedung Agro Plaza Jakarta.",
+            "Aplikasi SIAGA dirancang untuk mengintegrasikan pelaporan dan pemantauan insiden pengamanan aset dari unit operasional hingga Holding."
+          ],
+          "key_numbers": [
+            "28/12/2026"
+          ],
+          "direct_quote": {
+            "quote": "Melalui SIAGA, laporan dari lapangan dapat dihimpun dan diverifikasi dalam satu sistem. Informasi itu menjadi dasar bagi manajemen untuk memantau penanganan serta memberikan arahan sesuai kewenangannya,",
+            "speaker_name": "Agung Setya Imam Effendi",
+            "speaker_role": "Direktur Aset PTPN III (Persero)"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "28/12/2026"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-29/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-29/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/f154d103-28f0-4be3-b217-0231c6291449",
+        "title": "Urban Railway Lifestyle Festival di Stasiun Medan KAI Bandara Sukses Hadirkan Ratusan Pengunjung dan Dukung UMKM Lokal",
+        "company": "PT Railink",
+        "published_at": "2026-12-28T16:33:32+07:00",
+        "category": "Komunitas",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/53af43b1-588c-4286-b4ff-d83e93378c49/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/53af43b1-588c-4286-b4ff-d83e93378c49/public",
+        "body": "PT Railink (KAI Bandara) berkolaborasi dengan PT Bank Rakyat Indonesia (Persero) Tbk (BRI) sukses menyelenggarakan Urban Railway Lifestyle Festival pada 18–20 Desember 2026 di Stasiun Medan KAI Bandara Lantai 2. Kegiatan yang berlangsung selama tiga hari ini berhasil menarik antusiasme ratusan pengunjung, baik pelanggan KAI Bandara maupun masyarakat umum.\n\nFestival ini merupakan bagian dari kolaborasi BRI sekaligus menghadirkan pengalaman berbeda bagi pelanggan selama masa Posko Angkutan Natal 2026 dan Tahun Baru 2027 di operasional KAI Bandara.\n\nKegiatan tersebut dihadiri oleh Direktur Teknik dan Operasi PT Railink beserta jajaran manajemen, serta perwakilan BRI, yakni Kepala Bidang (Kabid) BRI beserta jajaran. Festival secara resmi dibuka oleh Direktur Teknik dan Operasi PT Railink.\n\nDalam sambutannya, Direktur Teknik dan Operasi PT Railink menyampaikan bahwa penyelenggaraan Urban Railway Lifestyle Festival merupakan salah satu upaya perusahaan untuk menghadirkan nilai tambah dan pengalaman yang lebih beragam bagi pelanggan, tidak hanya melalui layanan transportasi, tetapi juga dengan menghadirkan aktivitas menarik di lingkungan stasiun.\n\n“Melalui kegiatan ini, kami ingin menjadikan stasiun tidak hanya sebagai tempat keberangkatan dan kedatangan penumpang, tetapi juga sebagai ruang publik yang mampu menghadirkan pengalaman positif bagi masyarakat. Kami berharap festival ini dapat memberikan kesempatan bagi pelaku UMKM lokal untuk memperkenalkan produk unggulannya sekaligus memperluas jangkauan pasar. Kolaborasi bersama BRI ini juga menjadi bentuk sinergi dalam menghadirkan manfaat yang lebih luas bagi pelanggan dan masyarakat,” ujarnya.\n\nSelama pelaksanaannya, pengunjung dapat menikmati beragam pilihan produk dari para pelaku UMKM, mulai dari kuliner, makanan dan minuman, fashion, parfum, hingga berbagai produk kreatif lainnya. Kehadiran berbagai tenant tersebut menjadi daya tarik tersendiri dan memberikan alternatif aktivitas bagi pelanggan yang sedang menunggu jadwal keberangkatan kereta api.\n\nAntusiasme ratusan pengunjung selama tiga hari penyelenggaraan menunjukkan bahwa area stasiun memiliki potensi untuk dikembangkan tidak hanya sebagai pusat mobilitas masyarakat, tetapi juga sebagai ruang interaksi, aktivitas ekonomi, dan gaya hidup perkotaan.\n\nMelalui penyelenggaraan Urban Railway Lifestyle Festival, PT Railink berkomitmen untuk terus menghadirkan inovasi pelayanan serta memperkuat sinergi dengan berbagai mitra strategis dan pelaku UMKM. Ke depannya, PT Railink berharap berbagai kegiatan kolaboratif serupa dapat terus memberikan nilai tambah bagi pelanggan, mendukung pertumbuhan UMKM lokal, serta menciptakan pengalaman perjalanan yang semakin nyaman dan menyenangkan, khususnya selama periode Angkutan Natal 2026 dan Tahun Baru 2027.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Festival komunitas dan dukungan terhadap UMKM lokal.",
+      "captions": {
+        "caption_default": "PT Railink berkolaborasi dengan PT Bank Rakyat Indonesia (Persero) Tbk (BRI) sukses menyelenggarakan Urban Railway Lifestyle Festival di Stasiun Medan KAI Bandara Lantai 2 pada 18–20 Desember 2026. Acara ini diselenggarakan untuk mendukung pelaku usaha lokal sekaligus memberikan nilai tambah bagi para pelanggan selama masa Posko Angkutan Natal 2026 dan Tahun Baru 2027.\n\n\"Melalui kegiatan ini, kami ingin menjadikan stasiun tidak hanya sebagai tempat keberangkatan dan kedatangan penumpang, tetapi juga sebagai ruang publik yang mampu menghadirkan pengalaman positif bagi masyarakat. Kami berharap festival ini dapat memberikan kesempatan bagi pelaku UMKM lokal untuk memperkenalkan produk unggulannya sekaligus memperluas jangkauan pasar. Kolaborasi bersama BRI ini juga menjadi bentuk sinergi dalam menghadirkan manfaat yang lebih luas bagi pelanggan dan masyarakat,\" — Direktur Teknik dan Operasi PT Railink.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/f154d103-28f0-4be3-b217-0231c6291449\n\n#VRITIMES #PTRailink #BRI #UrbanRailwayLifestyleFestival #UMKMLokal #Komunitas",
+        "caption_instagram": "PT Railink berkolaborasi dengan PT Bank Rakyat Indonesia (Persero) Tbk (BRI) sukses menyelenggarakan Urban Railway Lifestyle Festival di Stasiun Medan KAI Bandara Lantai 2 pada 18–20 Desember 2026. Acara ini diselenggarakan untuk mendukung pelaku usaha lokal sekaligus memberikan nilai tambah bagi para pelanggan selama masa Posko Angkutan Natal 2026 dan Tahun Baru 2027.\n\n\"Melalui kegiatan ini, kami ingin menjadikan stasiun tidak hanya sebagai tempat keberangkatan dan kedatangan penumpang, tetapi juga sebagai ruang publik yang mampu menghadirkan pengalaman positif bagi masyarakat. Kami berharap festival ini dapat memberikan kesempatan bagi pelaku UMKM lokal untuk memperkenalkan produk unggulannya sekaligus memperluas jangkauan pasar. Kolaborasi bersama BRI ini juga menjadi bentuk sinergi dalam menghadirkan manfaat yang lebih luas bagi pelanggan dan masyarakat,\" — Direktur Teknik dan Operasi PT Railink.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/f154d103-28f0-4be3-b217-0231c6291449\nLink di bio untuk akses cepat.\n\n#VRITIMES #PTRailink #BRI #UrbanRailwayLifestyleFestival #UMKMLokal #Komunitas",
+        "hashtags": [
+          "#VRITIMES",
+          "#PTRailink",
+          "#BRI",
+          "#UrbanRailwayLifestyleFestival",
+          "#UMKMLokal",
+          "#Komunitas"
+        ],
+        "word_count": 124,
+        "facts": {
+          "key_facts": [
+            "PT Railink berkolaborasi dengan PT Bank Rakyat Indonesia (Persero) Tbk menyelenggarakan Urban Railway Lifestyle Festival.",
+            "Acara berlangsung pada 18–20 Desember 2026 di Stasiun Medan KAI Bandara Lantai 2.",
+            "Festival ini diselenggarakan untuk mendukung UMKM lokal dan memberikan nilai tambah bagi pelanggan selama masa Posko Angkutan Natal 2026 dan Tahun Baru 2027."
+          ],
+          "key_numbers": [
+            "18–20 Desember 2026",
+            "2",
+            "2026",
+            "2027"
+          ],
+          "direct_quote": {
+            "quote": "Melalui kegiatan ini, kami ingin menjadikan stasiun tidak hanya sebagai tempat keberangkatan dan kedatangan penumpang, tetapi juga sebagai ruang publik yang mampu menghadirkan pengalaman positif bagi masyarakat. Kami berharap festival ini dapat memberikan kesempatan bagi pelaku UMKM lokal untuk memperkenalkan produk unggulannya sekaligus memperluas jangkauan pasar. Kolaborasi bersama BRI ini juga menjadi bentuk sinergi dalam menghadirkan manfaat yang lebih luas bagi pelanggan dan masyarakat,",
+            "speaker_name": "Direktur Teknik dan Operasi PT Railink",
+            "speaker_role": "Direktur Teknik dan Operasi PT Railink"
+          },
+          "external_sources": [
+            "PT Bank Rakyat Indonesia (Persero) Tbk (BRI)"
+          ],
+          "verified_numbers": [
+            "18–20 Desember 2026",
+            "2",
+            "2026",
+            "2027"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-29/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-29/slot-2.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/80aae0f5-bfd1-463b-8c9e-a60be0148060",
+        "title": "Libur Nataru Pakai Mobil Listrik? Simak Daftar Lokasi SPKLU di Travoy Rest Jasa Marga",
+        "company": "PT Jasamarga Related Business",
+        "published_at": "2026-12-28T10:08:17+07:00",
+        "category": "Tips Perjalanan",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/d8b8f6f9-2b6b-4602-a8ba-33f3d2f70d17/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/d8b8f6f9-2b6b-4602-a8ba-33f3d2f70d17/public",
+        "body": "Jakarta (19/12), Bagi masyarakat yang berencana melakukan perjalanan menggunakan kendaraan listrik selama periode libur Natal 2026 dan Tahun Baru 2027 (Nataru), PT Jasamarga Related Business (JMRB), anak usaha PT Jasa Marga (Persero) Tbk, menghadirkan fasilitas Stasiun Pengisian Kendaraan Listrik Umum (SPKLU) di sejumlah Travoy Rest yang tersebar di berbagai ruas jalan tol.\n\nSaat ini, sebanyak 147 unit dispenser SPKLU dengan 258 nozzle pengisian daya telah terpasang di 25 Travoy Rest yang dikelola langsung oleh JMRB, tersebar di 10 ruas jalan tol di Pulau Jawa, Sumatra, hingga Kalimantan. Fasilitas tersebut terdiri atas 34 unit normal charging, 32 unit fast charging, dan 81 unit ultra fast charging.\n\nDalam rangka meningkatkan kapasitas layanan pengisian daya kendaraan listrik, JMRB bersama PT PLN (Persero) juga menyiapkan penambahan 7 unit dispenser SPKLU dengan 14 nozzle pengisian daya yang tersebar di Travoy Rest KM 207A Ruas Palimanan–Kanci serta KM 379A dan KM 389B Ruas Batang–Semarang. Penambahan fasilitas yang disediakan oleh PLN tersebut saat ini tengah dalam proses integrasi sistem dan aktivasi sebelum dapat dimanfaatkan oleh pengguna jalan.\n\nDirektur Utama PT Jasamarga Related Business Netty Renova menyampaikan bahwa ketersediaan SPKLU merupakan bagian dari komitmen JMRB dalam menghadirkan layanan rest area yang semakin relevan dengan perkembangan kebutuhan masyarakat.\n\n“Seiring dengan meningkatnya penggunaan kendaraan listrik, kami memahami bahwa ketersediaan fasilitas pengisian daya menjadi salah satu pertimbangan penting masyarakat dalam merencanakan perjalanan jarak jauh. Melalui ketersediaan SPKLU di Travoy Rest, kami ingin memberikan kemudahan dan ketenangan bagi pengguna jalan agar dapat menikmati perjalanan dengan lebih nyaman,” ujar Netty.\n\nAdapun sebaran lokasi SPKLU di Travoy Rest meliputi:\n\n* Ruas Cipularang: KM 88A dan 88B.\n\n* Ruas Palimanan–Kanci: KM 207A.\n\n* Ruas Batang–Semarang: KM 360B, 379A, 389B, dan 391A.\n\n* Ruas Solo–Ngawi: KM 519A, 519B, 538A, 538B, 575A, dan 575B.\n\n* Ruas Ngawi–Kertosono: KM 597A dan 597B.\n\n* Ruas Surabaya–Mojokerto: KM 725A.\n\n* Ruas Gempol–Pasuruan: KM 792A dan 792B.\n\n* Ruas Pandaan–Malang: KM 66A, 66B, 84A, dan 84B.\n\n* Ruas Medan–Kualanamu–Tebing Tinggi: KM 65A dan 65B.\n\nPulau Kalimantan\n\n* Ruas Balikpapan–Samarinda: KM 36B.\n\nPengguna jalan juga dapat memanfaatkan waktu pengisian daya kendaraan untuk beristirahat, menikmati beragam pilihan kuliner, berbelanja produk UMKM, hingga menikmati berbagai fasilitas yang tersedia di Travoy Rest sebelum melanjutkan perjalanan.\n\nUntuk mendukung kelancaran perjalanan selama periode libur Nataru, JMRB mengimbau pengguna kendaraan listrik agar mempersiapkan perjalanan dengan baik melalui beberapa langkah berikut:\n\n* Memastikan kondisi kendaraan dalam keadaan prima dan daya baterai mencukupi sebelum memulai perjalanan.\n\n* Mengidentifikasi lokasi SPKLU di sepanjang rute perjalanan serta menyiapkan alternatif lokasi pengisian daya.\n\n* Memastikan kesesuaian jenis konektor dan kapasitas pengisian daya dengan spesifikasi kendaraan.\n\n* Memanfaatkan aplikasi penyedia layanan SPKLU untuk mengetahui informasi ketersediaan dan status pengisian daya.\n\n* Segera memindahkan kendaraan setelah proses pengisian daya selesai guna memberikan kesempatan kepada pengguna lainnya.\n\n“Kami mengajak pengguna kendaraan listrik untuk merencanakan titik pengisian daya sekaligus menjadikannya sebagai bagian dari agenda beristirahat selama perjalanan. Dengan perencanaan yang baik, waktu pengisian daya dapat dimanfaatkan secara optimal untuk memulihkan kondisi fisik pengemudi maupun menikmati waktu bersama keluarga di Travoy Rest,” tambah Netty.\n\nKehadiran SPKLU di Travoy Rest juga menjadi bagian dari dukungan JMRB terhadap pengembangan ekosistem kendaraan listrik di Indonesia serta upaya Jasa Marga Group dalam mendorong terwujudnya mobilitas yang lebih ramah lingkungan dan berkelanjutan.\n\nJMRB berkomitmen untuk terus meningkatkan kualitas layanan dan fasilitas Travoy Rest guna menghadirkan pengalaman beristirahat yang aman, nyaman, dan menyenangkan bagi seluruh pengguna jalan tol.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Informasi lokasi SPKLU praktis untuk liburan Nataru.",
+      "captions": {
+        "caption_default": "PT Jasamarga Related Business menyiapkan fasilitas SPKLU di Travoy Rest untuk libur Nataru guna mendukung perjalanan pengguna mobil listrik di jalur tol. Berdasarkan data PT PLN (Persero), sebanyak 147 unit dispenser SPKLU dengan 258 nozzle pengisian daya telah terpasang di 25 Travoy Rest yang tersebar di Pulau Jawa, Sumatra, hingga Kalimantan. JMRB juga menyiapkan penambahan 7 unit dispenser SPKLU dengan 14 nozzle pengisian daya.\n\n\"Seiring dengan meningkatnya penggunaan kendaraan listrik, kami memahami bahwa ketersediaan fasilitas pengisian daya menjadi salah satu pertimbangan penting masyarakat dalam merencanakan perjalanan jarak jauh. Melalui ketersediaan SPKLU di Travoy Rest, kami ingin memberikan kemudahan dan ketenangan bagi pengguna jalan agar dapat menikmati perjalanan dengan lebih nyaman,\" ujar Netty selaku Direktur Utama PT Jasamarga Related Business.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/80aae0f5-bfd1-463b-8c9e-a60be0148060\n\n#VRITIMES #JasaMarga #TravoyRest #SPKLU #TipsPerjalanan #PTJasamargaRelatedBusiness",
+        "caption_instagram": "PT Jasamarga Related Business menyiapkan fasilitas SPKLU di Travoy Rest untuk libur Nataru guna mendukung perjalanan pengguna mobil listrik di jalur tol. Berdasarkan data PT PLN (Persero), sebanyak 147 unit dispenser SPKLU dengan 258 nozzle pengisian daya telah terpasang di 25 Travoy Rest yang tersebar di Pulau Jawa, Sumatra, hingga Kalimantan. JMRB juga menyiapkan penambahan 7 unit dispenser SPKLU dengan 14 nozzle pengisian daya.\n\n\"Seiring dengan meningkatnya penggunaan kendaraan listrik, kami memahami bahwa ketersediaan fasilitas pengisian daya menjadi salah satu pertimbangan penting masyarakat dalam merencanakan perjalanan jarak jauh. Melalui ketersediaan SPKLU di Travoy Rest, kami ingin memberikan kemudahan dan ketenangan bagi pengguna jalan agar dapat menikmati perjalanan dengan lebih nyaman,\" ujar Netty selaku Direktur Utama PT Jasamarga Related Business.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/80aae0f5-bfd1-463b-8c9e-a60be0148060\nLink di bio untuk akses cepat.\n\n#VRITIMES #JasaMarga #TravoyRest #SPKLU #TipsPerjalanan #PTJasamargaRelatedBusiness",
+        "hashtags": [
+          "#VRITIMES",
+          "#JasaMarga",
+          "#TravoyRest",
+          "#SPKLU",
+          "#TipsPerjalanan",
+          "#PTJasamargaRelatedBusiness"
+        ],
+        "word_count": 119,
+        "facts": {
+          "key_facts": [
+            "PT Jasamarga Related Business (JMRB) menyediakan fasilitas SPKLU di sejumlah Travoy Rest untuk libur Nataru.",
+            "Sebanyak 147 unit dispenser SPKLU dengan 258 nozzle pengisian daya telah terpasang di 25 Travoy Rest.",
+            "JMRB bersama PT PLN (Persero) menyiapkan penambahan 7 unit dispenser SPKLU dengan 14 nozzle pengisian daya.",
+            "Penyebaran SPKLU mencakup ruas jalan tol di Pulau Jawa, Sumatra, hingga Kalimantan."
+          ],
+          "key_numbers": [
+            "2026",
+            "2027",
+            "147",
+            "258",
+            "25",
+            "10",
+            "34",
+            "32",
+            "81",
+            "7",
+            "14",
+            "207",
+            "379",
+            "389",
+            "88",
+            "360",
+            "391",
+            "519",
+            "538",
+            "575",
+            "597",
+            "725",
+            "792",
+            "66",
+            "84",
+            "65",
+            "36"
+          ],
+          "direct_quote": {
+            "quote": "Seiring dengan meningkatnya penggunaan kendaraan listrik, kami memahami bahwa ketersediaan fasilitas pengisian daya menjadi salah satu pertimbangan penting masyarakat dalam merencanakan perjalanan jarak jauh. Melalui ketersediaan SPKLU di Travoy Rest, kami ingin memberikan kemudahan dan ketenangan bagi pengguna jalan agar dapat menikmati perjalanan dengan lebih nyaman,",
+            "speaker_name": "Netty",
+            "speaker_role": "Direktur Utama PT Jasamarga Related Business"
+          },
+          "external_sources": [
+            "PT PLN (Persero)"
+          ],
+          "verified_numbers": [
+            "2026",
+            "2027",
+            "147",
+            "258",
+            "25",
+            "10",
+            "34",
+            "32",
+            "81",
+            "7",
+            "14",
+            "207",
+            "379",
+            "389",
+            "88",
+            "360",
+            "391",
+            "519",
+            "538",
+            "575",
+            "597",
+            "725",
+            "792",
+            "66",
+            "84",
+            "65",
+            "36"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-29/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-29/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/2c00c379-11c1-426a-8bc5-13c89fa2f76a",
+      "title": "Pastikan Pemenuhan Standar Perhotelan, SUCOFINDO Serahkan Sertifikat Hotel Bintang Empat di Kawasan Sanur",
+      "company": "PT SUCOFINDO",
+      "category": "Umum",
+      "reason": "Penyerahan sertifikasi hotel bintang empat."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/748608fd-8087-43aa-9352-bda0da941dcd",
+      "title": "Workflow Studio Barantum, Follow Up Otomatis Gak Ribet Lagi",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Solusi otomatisasi CRM untuk bisnis."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/48cd91ed-a1d7-4b7e-ac3d-448e5c277de8",
+      "title": "Jelang Tahun Baru, BRI Region 6 Pastikan Kesiapan Kantor dan Jaringan Layanan",
+      "company": "VRITIMES",
+      "reason": "Isi rilis terlalu pendek"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/1c3e80bc-3899-4e83-a9ac-9d254391385f",
+      "title": "Portofolio Saham Donald Trump Naik 10% pada 2026, Investasi DJT dan WLFI Justru Rugi Miliaran Dolar",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/b87dcfab-95c7-4887-8ef2-1c4079067434",
+      "title": "Dari Kreativitas Menjadi Reward, Dupoin Creator Challenge Tawarkan Insentif Berbasis Views dan Registrasi",
+      "company": "PT Dupoin Futures Indonesia",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/c7f2c4e9-783b-433b-8ebc-c1cf0f4a062d",
+      "title": "Kesempatan Mendapatkan iPhone hingga Emas lewat Campaign neobank, Ini Caranya",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Promosi program berhadiah akhir tahun."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/5602b852-24ba-4e59-928f-f50b7995fa18",
+      "title": "Akhir Tahun Makin Seru, Ada Kesempatan Menangkan Saldo Rp5 Juta dari neobank",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Promosi program undian berhadiah."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/1a0ac5e6-dec2-422e-ac6d-515db548da64",
+      "title": "BRI Finance Jaga Keseimbangan Pendanaan melalui Diversifikasi Selektif",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Analisis pendanaan dan keuangan korporasi."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/4d27262d-f5b6-43c0-a0b2-2263c855a8e9",
+      "title": "SUCOFINDO Dukung Penguatan Jaminan Produk Halal di Sektor Layanan Kesehatan melalui Sertifikasi Halal RSUI",
+      "company": "PT SUCOFINDO",
+      "reason": "Penyerahan sertifikasi halal rumah sakit."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/e41728df-2842-4034-89c2-cdbf7988e855",
+      "title": "KAI Bandara Sosialisasikan Keselamatan Perlintasan Sebidang di Wilayah Medan–Binjai",
+      "company": "PT Railink",
+      "reason": "Sosialisasi keselamatan perlintasan sebidang."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e3275c76-568e-4833-ab1a-3d94d64ca86f/6c7e4447-6647-4d6d-8b26-5a3030e6435b",
+      "title": "Atasi Varises Tanpa Operasi Terbuka? Kini Bisa dengan Laser",
+      "company": "PT SMC Global Distribusi",
+      "reason": "Edukasi kesehatan penanganan varises medis."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7ac7f1d2-a0b0-4b9c-8649-144d33a686a4",
+      "title": "BRI Finance Akselerasi Kinerja Bisnis, Targetkan Pembiayaan Tumbuh 91,88% pada 2027",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Target kinerja keuangan perusahaan pembiayaan."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/daa822ac-ce46-4578-bc4b-d2f80b87e7b8",
+      "title": "Hilton Garden Inn Bali Ngurah Rai Airport Raih Sertifikasi Hotel Bintang Empat dari SUCOFINDO",
+      "company": "PT SUCOFINDO",
+      "reason": "Penyerahan sertifikasi hotel bintang empat."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/fad79863-953a-44c7-9f94-fa0652f2e13c",
+      "title": "BRI Finance Susun Strategi Pendanaan Terukur, Jaga Daya Saing pada 2027",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Strategi pendanaan korporasi pembiayaan."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/49b9db0d-d54a-412e-8ddc-35d66ece0313/3f563a52-bece-4a3e-a3ef-8b1244ad9a67",
+      "title": "Ekosistem Baterai Mulai Terbentuk, Penyerapan Produk Jadi Tantangan",
+      "company": "PT Aneka Tambang Tbk",
+      "reason": "Analisis industri ekosistem baterai EV."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/c96d2b16-51ce-4dea-8548-318a3d365570/ad5764a2-c0fd-4a42-978a-89698412bd6f",
+      "title": "Zenius Gelar UTBK Fest 2027, Rangkaian Persiapan UTBK-SNBT Gratis Selama Januari",
+      "company": "VRITIMES",
+      "reason": "Informasi pendaftaran tryout ujian online."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/87d89451-3fb8-47c7-bab1-948e4b41e9eb",
+      "title": "BRI Finance Seimbangkan Pertumbuhan Bisnis dan Kualitas Pembiayaan Dana Tunai",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Laporan kualitas pembiayaan dana tunai."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/ab4e5347-768b-4af4-86f7-ab494d224f0e",
+      "title": "Hadapi Suku Bunga Tinggi, BRI Finance Optimalkan Strategi Pendanaan dan Jaga Kualitas Pembiayaan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Manajemen strategi suku bunga pembiayaan."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/dac0b0de-bba1-46ba-a795-508c56839a98",
+      "title": "Jensen Huang Tegaskan Nvidia Siap Jadi Perusahaan Model AI Frontier, SpaceX Kini Jadi Pesaing Baru",
+      "company": "VRITIMES",
+      "reason": "Berita tren teknologi kecerdasan buatan global."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0a8b6f83-4277-11ef-8132-0a58a9feac02/4b74bfba-4553-40ff-88a2-dd04ac904b60",
+      "title": "Arsitektur Visual Ruang Kendali Multi-Shift: Mengurangi Kelelahan Operator di Command Center Modern",
+      "company": "PT MLV Teknologi",
+      "reason": "Artikel teknis desain ruang kendali industri."
+    }
+  ]
+}
