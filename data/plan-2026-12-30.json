@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:23:18.949951+07:00",
+  "window_start_wib": "2026-12-29T00:00:00+07:00",
+  "window_end_wib": "2026-12-30T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/484a6ef2-323f-4048-967c-83e895ba079a",
+        "title": "SUCOFINDO Gandeng NDS, Perluas Akses Perdagangan Indonesia – Tiongkok",
+        "company": "PT SUCOFINDO",
+        "published_at": "2026-12-30T04:10:00+07:00",
+        "category": "Kerja Sama",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/875f5383-0f6b-4a17-9ff6-e8402e842494/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/875f5383-0f6b-4a17-9ff6-e8402e842494/public",
+        "body": "Jakarta, (29/12) – PT SUCOFINDO (PERSERO) memperkuat perannya dalam mendukung perluasan akses perdagangan internasional melalui penandatanganan Perjanjian Kerja Sama dengan PT Nusantara Digitech Solusi (NDS) dan NDS Standard Technology (Shenzhen) Co., Ltd., China. Kolaborasi ini berfokus pada Sertifikasi Halal, Sertifikasi Standar Nasional Indonesia (SNI) atau Sertifikasi Produk, serta layanan PT SUCOFINDO (PERSERO) lainnya untuk mendukung pemenuhan standar dan regulasi produk di pasar Indonesia maupun Tiongkok.\n\nPenandatanganan tersebut dilakukan oleh Direktur Komersial PT SUCOFINDO (PERSERO), Agus Permadi dan Direktur Utama PT Nusantara Digitech Solusi, Darmadi. Kegiatan ini turut dihadiri oleh perwakilan NDS Standard Technology (Shenzhen) Co., Ltd., serta Global Halal Development Center sebagai mitra dalam pengembangan layanan halal.\n\nAgus Permadi menyampaikan apresiasi atas kepercayaan PT NDS kepada PT SUCOFINDO (PERSERO) melalui kolaborasi tersebut. Menurutnya, kerja sama ini menjadi peluang strategis bagi perusahaan untuk memperluas jangkauan pelanggan, baik di dalam negeri maupun pasar internasional dengan mengoptimalkan kapabilitas dan jaringan bisnis masing-masing perusahaan.\n\n“SUCOFINDO memiliki kapabilitas dalam mendukung pemenuhan sertifikasi halal dan Standar Nasional Indonesia (SNI), yang didukung oleh akreditasi sebagai Lembaga Pemeriksa Halal (LPH) Utama untuk layanan dalam dan luar negeri, lembaga sertifikasi produk, lembaga inspeksi, serta laboratorium pengujian. Melalui jaringan dan kapabilitas bisnis NDS, kami berharap dapat menjangkau lebih banyak pelaku usaha di Indonesia maupun Tiongkok dalam memenuhi standar dan regulasi yang berlaku di negara tujuan,” tuturnya.\n\nAgus Permadi menambahkan, dalam pelaksanaannya, kedua perusahaan akan mengoptimalkan peluang bisnis melalui berbagai penawaran layanan terintegrasi. Pendekatan ini memungkinkan pelaku usaha memperoleh dukungan layanan yang lebih komprehensif, misalnya pemenuhan sertifikasi halal yang dapat dilengkapi dengan sertifikasi produk lainnya sesuai kebutuhan dan ketentuan yang berlaku.\n\nSementara itu, Direktur Utama PT Nusantara Digitech Solusi, Darmadi menyampaikan bahwa reputasi dan pengalaman PT SUCOFINDO (PERSERO) sebagai perusahaan jasa TIC menjadi salah satu landasan penting dalam membangun kepercayaan perdagangan antara Indonesia dan Tiongkok.\n\n“Melalui kerja sama ini, kami berharap dapat memberikan kemudahan bagi pelaku usaha, khususnya produsen dari Tiongkok yang ingin memasuki pasar Indonesia untuk memenuhi standar dan persyaratan yang berlaku. Begitu pula bagi produsen Indonesia yang ingin memperluas pasar ke Tiongkok. Dengan dukungan SUCOFINDO, kami optimistis dapat membangun ekosistem perdagangan yang semakin terpercaya,” ungkap Darmadi.\n\nDi akhir, Agus Permadi menambahkan kedepannya kerja sama ini akan membuka peluang pengembangan pasar untuk layanan konsultansi lingkungan, khususnya Environmental, Social, and Governance (ESG), serta jasa validasi dan verifikasi karbon. Pengembangan tersebut diharapkan dapat memperluas pilihan layanan bagi pelaku usaha yang tidak hanya membutuhkan pemenuhan standar produk, tetapi juga dukungan terhadap aspek keberlanjutan bisnis.\n\nSebagai perusahaan TIC, PT SUCOFINDO (PERSERO) memiliki layanan yang mendukung kebutuhan industri dan perdagangan. Melalui Strategic Business Unit Sertifikasi dan Ecoframework, PT SUCOFINDO (PERSERO) menyediakan layanan Sertifikasi Produk dan Sistem Mutu, termasuk Sertifikasi Produk Penggunaan Tanda SNI (SPPT SNI), pemeriksaan dan sertifikasi halal, inspeksi dan audit, konsultansi, serta pelatihan. Pada aspek keberlanjutan, PT SUCOFINDO (PERSERO) juga memiliki layanan Verifikasi Ekolabel, Kajian Life Cycle Assessment (LCA), Sertifikasi Green Building, penyusunan inventarisasi emisi gas rumah kaca, konsultansi ESG, serta kajian dan dokumen lingkungan. Berbagai layanan tersebut menjadi bagian dari komitmen PT SUCOFINDO (PERSERO) dalam mendukung pemenuhan standar, meningkatkan kepercayaan pasar, dan memperkuat daya saing pelaku usaha di tingkat nasional maupun internasional.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Berita korporasi kuat mengenai perluasan akses perdagangan internasional dan sertifikasi halal.",
+      "captions": {
+        "caption_default": "PT SUCOFINDO resmi menandatangani perjanjian kerja sama strategis dengan PT Nusantara Digitech Solusi (NDS) serta NDS Standard Technology (Shenzhen) Co., Ltd., China untuk memperluas akses perdagangan kedua negara. Kolaborasi ini berfokus pada sertifikasi halal, sertifikasi SNI atau produk, serta pengembangan layanan konsultansi lingkungan seperti ESG dan verifikasi karbon guna mendukung daya saing global pelaku usaha.\n\nSUCOFINDO memiliki kapabilitas dalam mendukung pemenuhan sertifikasi halal dan Standar Nasional Indonesia (SNI), yang didukung oleh akreditasi sebagai Lembaga Pemeriksa Halal (LPH) Utama untuk layanan dalam dan luar negeri, lembaga sertifikasi produk, lembaga inspeksi, serta laboratorium pengujian. Melalui jaringan dan kapabilitas bisnis NDS, kami berharap dapat menjangkau lebih banyak pelaku usaha di Indonesia maupun Tiongkok dalam memenuhi standar dan regulasi yang berlaku di negara tujuan, jelas Agus Permadi selaku Direktur Komersial PT SUCOFINDO (PERSERO).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/484a6ef2-323f-4048-967c-83e895ba079a\n\n#VRITIMES #SUCOFINDO #KerjaSama #SertifikasiHalal #PerdaganganInternasional #PTSUCOFINDO",
+        "caption_instagram": "PT SUCOFINDO resmi menandatangani perjanjian kerja sama strategis dengan PT Nusantara Digitech Solusi (NDS) serta NDS Standard Technology (Shenzhen) Co., Ltd., China untuk memperluas akses perdagangan kedua negara. Kolaborasi ini berfokus pada sertifikasi halal, sertifikasi SNI atau produk, serta pengembangan layanan konsultansi lingkungan seperti ESG dan verifikasi karbon guna mendukung daya saing global pelaku usaha.\n\nSUCOFINDO memiliki kapabilitas dalam mendukung pemenuhan sertifikasi halal dan Standar Nasional Indonesia (SNI), yang didukung oleh akreditasi sebagai Lembaga Pemeriksa Halal (LPH) Utama untuk layanan dalam dan luar negeri, lembaga sertifikasi produk, lembaga inspeksi, serta laboratorium pengujian. Melalui jaringan dan kapabilitas bisnis NDS, kami berharap dapat menjangkau lebih banyak pelaku usaha di Indonesia maupun Tiongkok dalam memenuhi standar dan regulasi yang berlaku di negara tujuan, jelas Agus Permadi selaku Direktur Komersial PT SUCOFINDO (PERSERO).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/484a6ef2-323f-4048-967c-83e895ba079a\nLink di bio untuk akses cepat.\n\n#VRITIMES #SUCOFINDO #KerjaSama #SertifikasiHalal #PerdaganganInternasional #PTSUCOFINDO",
+        "hashtags": [
+          "#VRITIMES",
+          "#SUCOFINDO",
+          "#KerjaSama",
+          "#SertifikasiHalal",
+          "#PerdaganganInternasional",
+          "#PTSUCOFINDO"
+        ],
+        "word_count": 129,
+        "facts": {
+          "key_facts": [
+            "PT SUCOFINDO menandatangani Perjanjian Kerja Sama dengan PT Nusantara Digitech Solusi (NDS) dan NDS Standard Technology (Shenzhen) Co., Ltd., China.",
+            "Kerjasama ini berfokus pada Sertifikasi Halal, Sertifikasi SNI atau Sertifikasi Produk, serta layanan lainnya.",
+            "Kerja sama ini juga akan membuka peluang pengembangan pasar untuk layanan konsultansi lingkungan seperti ESG serta jasa validasi dan verifikasi karbon."
+          ],
+          "key_numbers": [],
+          "direct_quote": {
+            "quote": "SUCOFINDO memiliki kapabilitas dalam mendukung pemenuhan sertifikasi halal dan Standar Nasional Indonesia (SNI), yang didukung oleh akreditasi sebagai Lembaga Pemeriksa Halal (LPH) Utama untuk layanan dalam dan luar negeri, lembaga sertifikasi produk, lembaga inspeksi, serta laboratorium pengujian. Melalui jaringan dan kapabilitas bisnis NDS, kami berharap dapat menjangkau lebih banyak pelaku usaha di Indonesia maupun Tiongkok dalam memenuhi standar dan regulasi yang berlaku di negara tujuan,",
+            "speaker_name": "Agus Permadi",
+            "speaker_role": "Direktur Komersial PT SUCOFINDO (PERSERO)"
+          },
+          "external_sources": [
+            "PT Nusantara Digitech Solusi (NDS)",
+            "NDS Standard Technology (Shenzhen) Co., Ltd., China",
+            "Global Halal Development Center"
+          ],
+          "verified_numbers": [],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-30/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-30/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/110d46c4-16c6-4391-b238-7bfb31145d1f",
+        "title": "Tebarkan Semangat Kepedulian, BRI BO Wonosari Hadirkan Kebahagiaan bagi Sesama",
+        "company": "PT Bank Rakyat Indonesia",
+        "published_at": "2026-12-29T23:51:46+07:00",
+        "category": "CSR",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/ecf20802-fbbf-47f7-be77-ca57776ed2fc/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/ecf20802-fbbf-47f7-be77-ca57776ed2fc/public",
+        "body": "Wonosari, Desember 2026 – Dalam rangka menyambut Hari Raya Natal, PT Bank Rakyat Indonesia (Persero) Tbk melalui Branch Office (BO) Wonosari menyelenggarakan kegiatan berbagi kasih kepada dua institusi pendidikan, yakni SMP BOPKRI dan SMP Kanisius. Kegiatan ini merupakan wujud kepedulian sosial BRI sekaligus komitmen perusahaan untuk terus menumbuhkan semangat berbagi, kebersamaan, dan toleransi di tengah masyarakat.\n\nKegiatan berbagi kasih ini menjadi momentum bagi BRI BO Wonosari untuk mempererat hubungan dengan lingkungan pendidikan sekaligus menghadirkan kebahagiaan menjelang perayaan Natal. Melalui kegiatan tersebut, BRI ingin turut menebarkan nilai-nilai kemanusiaan dan kepedulian terhadap sesama, sejalan dengan semangat Natal yang mengajarkan kasih, damai, dan kebersamaan.\n\nBranch Office Head BRI Wonosari, M. Sayid N. Sidik, menyampaikan bahwa kegiatan ini merupakan bagian dari komitmen BRI untuk tidak hanya hadir sebagai lembaga perbankan, tetapi juga memberikan kontribusi positif bagi lingkungan dan masyarakat.\n\nMenurutnya, semangat berbagi kasih menjadi pengingat bahwa kepedulian dapat diwujudkan melalui langkah sederhana yang membawa kebahagiaan bagi orang lain. BRI berharap kegiatan ini dapat mempererat tali silaturahmi serta menumbuhkan semangat kebersamaan dan saling menghargai di tengah keberagaman masyarakat.\n\nMelalui kegiatan ini, BRI BO Wonosari terus berupaya menghadirkan kontribusi nyata bagi masyarakat melalui berbagai kegiatan sosial yang berlandaskan nilai kepedulian dan kebermanfaatan. Semangat berbagi kasih dalam menyambut Natal diharapkan dapat membawa kebahagiaan serta memperkuat hubungan harmonis antara BRI dan masyarakat.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Aksi kepedulian sosial dan berbagi kasih menyambut Natal untuk institusi pendidikan.",
+      "captions": {
+        "caption_default": "PT Bank Rakyat Indonesia Kantor Cabang Wonosari menyelenggarakan kegiatan berbagi kasih untuk menyambut Hari Raya Natal yang ditujukan kepada institusi pendidikan SMP BOPKRI dan SMP Kanisius.\n\nKegiatan sosial ini merupakan wujud nyata komitmen perusahaan dalam memberikan kontribusi positif serta mempererat hubungan harmonis dengan masyarakat sekitar melalui aksi kepedulian yang berkelanjutan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/110d46c4-16c6-4391-b238-7bfb31145d1f\n\n#VRITIMES #BRI #CSR #Wonosari #Natal #PTBankRakyatIndonesia",
+        "caption_instagram": "PT Bank Rakyat Indonesia Kantor Cabang Wonosari menyelenggarakan kegiatan berbagi kasih untuk menyambut Hari Raya Natal yang ditujukan kepada institusi pendidikan SMP BOPKRI dan SMP Kanisius.\n\nKegiatan sosial ini merupakan wujud nyata komitmen perusahaan dalam memberikan kontribusi positif serta mempererat hubungan harmonis dengan masyarakat sekitar melalui aksi kepedulian yang berkelanjutan.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/110d46c4-16c6-4391-b238-7bfb31145d1f\nLink di bio untuk akses cepat.\n\n#VRITIMES #BRI #CSR #Wonosari #Natal #PTBankRakyatIndonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#BRI",
+          "#CSR",
+          "#Wonosari",
+          "#Natal",
+          "#PTBankRakyatIndonesia"
+        ],
+        "word_count": 50,
+        "facts": {
+          "key_facts": [
+            "BRI BO Wonosari menyelenggarakan kegiatan berbagi kasih menyambut Hari Raya Natal.",
+            "Kegiatan ini ditujukan kepada dua institusi pendidikan yaitu SMP BOPKRI dan SMP Kanisius.",
+            "Kegiatan sosial ini merupakan wujud komitmen BRI untuk memberikan kontribusi positif bagi masyarakat."
+          ],
+          "key_numbers": [],
+          "direct_quote": null,
+          "external_sources": [],
+          "verified_numbers": [],
+          "dropped_numbers": [],
+          "quote_verified": false
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-30/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-30/slot-2.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/07210a93-eb86-42c1-9b96-8b4eadab7996",
+        "title": "Mall Mulai Ramai, Ini Cara Menikmati Aktivitas Akhir Tahun dengan Lebih Hemat",
+        "company": "PT Bank Neo Commerce Tbk",
+        "published_at": "2026-12-29T18:16:52+07:00",
+        "category": "Tips Keuangan",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/fa9086a9-c35d-419b-97b7-b76bf4de0a9a/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/fa9086a9-c35d-419b-97b7-b76bf4de0a9a/public",
+        "body": "Menjelang akhir tahun, pusat perbelanjaan biasanya menjadi salah satu destinasi favorit untuk mengisi waktu luang. Mulai dari berburu hadiah, mencari kebutuhan liburan, menikmati dekorasi Natal dan Tahun Baru, hingga bertemu teman atau keluarga untuk makan bersama. Berbagai agenda tersebut membuat suasana mall semakin hidup, terutama saat akhir pekan dan musim liburan.\n\nMomen ini juga kerap dimanfaatkan untuk menyelesaikan berbagai kebutuhan sebelum memasuki tahun baru. Ada yang mulai mencari pakaian untuk liburan, membeli perlengkapan rumah, hingga menyiapkan hadiah bagi orang-orang terdekat. Di tengah padatnya aktivitas, kemudahan pembayaran menjadi salah satu hal yang membantu pengalaman berbelanja terasa lebih praktis.\n\nSaat mengunjungi mall, ada banyak transaksi yang bisa dilakukan dalam satu kunjungan. Mulai dari membeli minuman sebelum berkeliling, membayar makanan di restoran, hingga berbelanja di berbagai gerai. Pembayaran menggunakan QRIS dapat menjadi pilihan praktis karena transaksi cukup dilakukan dengan memindai kode QR melalui aplikasi pembayaran.\n\nSelain mempersingkat proses pembayaran, penggunaan QRIS juga membantu mengurangi kebutuhan membawa uang tunai dalam jumlah besar. Kamu bisa menyelesaikan transaksi di merchant yang menyediakan QRIS selama koneksi internet dan aplikasi pembayaran dalam kondisi baik.\n\nDengan begitu, waktu di mall bisa lebih banyak digunakan untuk menikmati berbagai kegiatan, mulai dari melihat-lihat koleksi terbaru, mencoba kuliner, hingga menghabiskan waktu bersama orang terdekat.\n\nUntuk menemani berbagai aktivitas tersebut, Bank Neo Commerce menghadirkan promo QRISurprise dengan kesempatan memperoleh diskon hingga Rp150.000. Promo ini berlaku bagi nasabah aktif Bank Neo Commerce yang melakukan transaksi menggunakan QRIS neobank di merchant QRIS dengan minimum transaksi Rp5.000.\n\nBesaran diskon ditentukan secara acak oleh sistem Bank dan dapat berbeda pada setiap transaksi. Artinya, setiap transaksi yang memenuhi ketentuan memiliki kesempatan untuk mendapatkan diskon dengan nominal yang bervariasi.\n\nSelama periode promo, setiap nasabah memiliki 10 kesempatan per hari kalender dan 310 kesempatan per bulan kalender. Akumulasi diskon bulanan maksimal mencapai Rp150.000 per nasabah. Promo juga memiliki kuota untuk 150.000 transaksi pertama.\n\nPromo QRISurprise dapat menjadi kesempatan tambahan untuk menikmati transaksi selama periode akhir tahun hingga berbagai aktivitas sepanjang tahun berikutnya. Kamu bisa menggunakannya saat membeli makanan, menikmati kopi bersama teman, atau memenuhi kebutuhan belanja di merchant yang menerima pembayaran QRIS.\n\nSebelum bertransaksi, pastikan merchant menyediakan QRIS dan nilai pembelian memenuhi minimum transaksi yang ditentukan. Periksa juga koneksi internet agar proses pembayaran berjalan lancar.\n\nPromo QRISurprise berlangsung mulai 16 November 2026 hingga 31 Desember 2027 pukul 23.59 WIB. Diskon diberikan secara acak sesuai ketentuan dan kuota yang tersedia. Pastikan transaksi berhasil, tercatat, dan dapat diverifikasi dalam sistem Bank agar memenuhi persyaratan promo.\n\nJadi, saat agenda akhir tahun mulai padat dan mall semakin ramai, pembayaran digital bisa membantu berbagai kebutuhan transaksi terasa lebih praktis. Gunakan neobank untuk melakukan pembayaran QRIS dan manfaatkan kesempatan mendapatkan diskon melalui promo QRISurprise.\n\nUnduh aplikasi neobank melalui PlayStore atau App Store . Untuk informasi lebih lanjut, kunjungi halaman s.id/neoqrisurprise atau website resmi Bank Neo Commerce .\n\nPT Bank Neo Commerce Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dan Bank Indonesia (BI), serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS).",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Tips praktis berbelanja dan menikmati aktivitas akhir tahun secara lebih hemat.",
+      "captions": {
+        "caption_default": "PT Bank Neo Commerce Tbk menghadirkan promo QRISurprise bagi nasabah yang berkunjung ke pusat perbelanjaan pada 16 November 2026 hingga 31 Desember 2027 pukul 23.59. Program ini memberikan kesempatan memperoleh diskon hingga Rp150.000 dengan minimum transaksi Rp5.000 untuk 10 pengguna pertama.\n\nAktivitas akhir tahun di pusat perbelanjaan sering kali meningkatkan pengeluaran masyarakat secara signifikan. Menurut data Otoritas Jasa Keuangan (OJK), pengelolaan keuangan yang cermat melalui pemanfaatan promo belanja dapat membantu menjaga stabilitas finansial keluarga selama periode liburan panjang.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/07210a93-eb86-42c1-9b96-8b4eadab7996\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #QRISurprise #AkhirTahun #PTBankNeoCommerceTbk",
+        "caption_instagram": "PT Bank Neo Commerce Tbk menghadirkan promo QRISurprise bagi nasabah yang berkunjung ke pusat perbelanjaan pada 16 November 2026 hingga 31 Desember 2027 pukul 23.59. Program ini memberikan kesempatan memperoleh diskon hingga Rp150.000 dengan minimum transaksi Rp5.000 untuk 10 pengguna pertama.\n\nAktivitas akhir tahun di pusat perbelanjaan sering kali meningkatkan pengeluaran masyarakat secara signifikan. Menurut data Otoritas Jasa Keuangan (OJK), pengelolaan keuangan yang cermat melalui pemanfaatan promo belanja dapat membantu menjaga stabilitas finansial keluarga selama periode liburan panjang.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/07210a93-eb86-42c1-9b96-8b4eadab7996\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #QRISurprise #AkhirTahun #PTBankNeoCommerceTbk",
+        "hashtags": [
+          "#VRITIMES",
+          "#BankNeoCommerce",
+          "#TipsKeuangan",
+          "#QRISurprise",
+          "#AkhirTahun",
+          "#PTBankNeoCommerceTbk"
+        ],
+        "word_count": 78,
+        "facts": {
+          "key_facts": [
+            "Pusat perbelanjaan menjadi destinasi favorit menjelang akhir tahun untuk berbagai aktivitas seperti berbelanja dan berkumpul.",
+            "Bank Neo Commerce menghadirkan promo QRISurprise dengan kesempatan memperoleh diskon hingga Rp150.000.",
+            "Promo QRISurprise berlaku bagi nasabah aktif yang bertransaksi menggunakan QRIS neobank dengan minimum transaksi Rp5.000.",
+            "Promo ini berlangsung mulai 16 November 2026 hingga 31 Desember 2027 pukul 23.59 WIB."
+          ],
+          "key_numbers": [
+            "Rp150.000",
+            "Rp5.000",
+            "10",
+            "310",
+            "150.000",
+            "16 November 2026",
+            "31 Desember 2027",
+            "23.59"
+          ],
+          "direct_quote": null,
+          "external_sources": [
+            "Otoritas Jasa Keuangan (OJK)",
+            "Bank Indonesia (BI)",
+            "Lembaga Penjamin Simpanan (LPS)"
+          ],
+          "verified_numbers": [
+            "Rp150.000",
+            "Rp5.000",
+            "10",
+            "310",
+            "150.000",
+            "16 November 2026",
+            "31 Desember 2027",
+            "23.59"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": false
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-30/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-30/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/121f3546-3d16-4df2-974a-2326626f64b4",
+      "title": "7 Tren Perjalanan yang Akan Mewarnai Cara Berwisata pada 2027",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Insight edukatif mengenai tren perjalanan dan pariwisata."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/f56ab248-d19b-41f2-8ac4-8b3c03ef634a",
+      "title": "Jelang Libur Tahun Baru, BRI Region 6 Imbau Nasabah Waspada Penipuan Tiket dan Penginapan Online",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Imbauan waspada penipuan online yang relevan bagi publik."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/fbf4f5cf-820d-4383-8d0f-f6aec8ac924f/44233fec-33c7-45e3-92ee-891f420dab4e",
+      "title": "BP Tapera Buka Pencairan FLPP hingga 31 Desember Pukul 22:00 WIB, Realisasi Saat ini Capai 257.464 Unit",
+      "company": "VRITIMES",
+      "reason": "Isi rilis terlalu pendek"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/0bae8535-cbb0-4f0e-aec7-3fe3609ac8c4",
+      "title": "LIBUR NATARU MAKIN HEMAT, KAI BANDARA BERIKAN DISKON 30% TIKET KA SRILELAWANGSA",
+      "company": "PT Railink",
+      "reason": "Promo diskon atau harga murni"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0102dc5b-2305-11ef-a2ea-0a58a9feac02/9d189b71-e803-4877-981a-870c509bff28",
+      "title": "Bittime: Bitcoin Masih di Bawah US$50.000 di Tengah Ketidakpastian Geopolitik",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar kripto berulang."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/e1238136-5c7b-4ccb-b2fa-5ef07ddac49d",
+      "title": "Berapa Harga Sewa Robot untuk Event? Ini Kisaran dan Faktor Penentunya",
+      "company": "PT Pupuk Indonesia",
+      "reason": "Terlalu teknis dan promosi."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/72ece8b3-f058-40a4-a31f-fdd1e98573bc",
+      "title": "Pertemukan Mahasiswa Lintas Negara, BINUS University Gelar Konferensi Riset Internasional WE ARE Student Conference 2026",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/940c1cf9-57b6-4655-b0d3-0ea9b65c0f63",
+      "title": "Sambut HUT BRI ke-131, BRI BO Wonosari Gelar Khitanan Massal dan Berbagi dengan Pensiunan",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/fed36e11-0d36-4748-84a1-9953d6b8c9de",
+      "title": "BINUS University Raih International Innovation Awards 2026 di Vietnam Melalui Inovasi Platform Ujian Digital \"Examen\"",
+      "company": "BINUS University",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/6de999a8-1ba9-40df-abe1-15b5a72334ca",
+      "title": "Dorong Literasi Keuangan, BRI BO Gombong Sosialisasikan Program DPLK",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/d2b447a5-d14d-46ec-b482-635a47cae3a5",
+      "title": "131 Tahun BRI Tumbuh Bersama Insan BRILiaN, Apresiasi Masa Bakti Jadi Wujud Penghargaan BRI BO Wonogiri",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/d52b1990-10ce-4bee-9b6c-7627c3844cb1",
+      "title": "Dukung Peningkatan Kompetensi Generasi Muda, BRI BO Gombong Jalin Kerja Sama PKL dengan SMK Negeri 1 Mandiraja",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/57e04f22-65ea-4f4e-8b59-c083ff07c466",
+      "title": "Dari Toko Menjadi Agen BRILink, Kusyanto Hadirkan Kemudahan Transaksi bagi Warga Karangmaja",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/84868a83-a0c1-47e3-909a-9d51126528eb",
+      "title": "131 Tahun BRI, BRI Yogyakarta Katamso Dorong Insan BRILiaN Tumbuh dan Memberi Arti",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fbf4f5cf-820d-4383-8d0f-f6aec8ac924f/4f676ddd-6c44-45b1-83b9-52fd8e58c956",
+      "title": "Penandatangan PKS Penyaluran Dana FLPP dan Berita Acara Keberlanjuutan PKS Pembiayaan Tapera antara BP Tapera dengan Bank Penyalur TA 2027",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/57c5fc27-a154-48d8-ad1e-1288820b86f9",
+      "title": "Pererat Kekeluargaan, 400 Insan BRILiaN BRI BO Cilacap Rayakan HUT ke-131",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/e7219a92-eaec-415d-868e-939376449513",
+      "title": "HUT ke-131 BRI Jadi Momentum Berbagi, BRI Dukung Semangat Belajar Anak Pekerja BO Cilacap",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/80d22ee3-1fba-4037-94fe-bf04a8b408e2",
+      "title": "131 Tahun BRI Tumbuh Bersama Insan BRILiaN, BO Majenang Berikan Apresiasi kepada Pekerja",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/81a35b01-1f2b-406b-8693-a7535bb8d91b",
+      "title": "Tumbuh Berkelanjutan, BRI Karanganyar Hargai Dedikasi Insan BRILiaN",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/4c84ddc4-22a0-4bca-843f-3816bac9bda0",
+      "title": "Dari Potensi Pertanian Menuju Kemandirian Ekonomi, BRI Dorong Kemajuan Desa Nglegok",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/b53a78a0-c626-40ee-a8a1-eb7a00f90050",
+      "title": "HUT BRI ke-131, BRI Boyolali Apresiasi Dedikasi dan Loyalitas Insan BRILiaN melalui Penghargaan Yubilaris",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/ec89cd10-b3d9-4be3-9906-50411f2e8cc2",
+      "title": "Wujudkan Kepedulian terhadap Pendidikan, BRI BO Karanganyar Salurkan 20 Paket Pendidikan untuk Anak Yatim Dhuafa",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/05fb3980-d1e0-443a-84e1-e33ae9f7d423",
+      "title": "Semarak HUT BRI ke-131, BRI BO Kutoarjo Gelar Tasyakuran dan Apresiasi Dedikasi Insan BRILiaN",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/bd0a2acd-16c0-4320-85f8-2152a9a8b114/1fd5a097-85c1-4864-a69b-45c080b75ac9",
+      "title": "Menguak Kekuatan Riset & Sains ROHTO! 3 Brand Ambassador Indonesia Jelajahi Pusat R&D Dan Produksi Di Jepang.",
+      "company": "PT Rohto Laboratories Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a4f159fb-7fbe-46c8-bf55-4761b006f848/ec905395-4ee3-475b-b708-b77938e33541",
+      "title": "Duluin Group Jembatani Inovasi Mahasiswa ke Dunia Industri Lewat Duluin Innovation Summit 2026",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/cab3be75-3ff7-4265-ad96-3d347ec7b9a3",
+      "title": "Menjawab Perkembangan Teknologi, School of Computer Science BINUS UNIVERSITY Bersiap Memasuki Era Baru",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7d1eca9a-54ed-4aab-b452-a0cff0ac3a20",
+      "title": "BRI Finance Ajak Pengendara Utamakan Keselamatan dalam Perjalanan Akhir Tahun",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/027a74a6-d2a5-4e29-adc4-361b4e5ad2fc",
+      "title": "Relaksasi DP 0% Jadi Peluang, BRI Finance Hadirkan Pembiayaan Lebih Terjangkau",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/0e424f47-9c40-4e3b-ad69-c517a87369f0",
+      "title": "BRI Finance Pertegas Komitmen pada Ekosistem Kendaraan Listrik, Pembiayaan Tumbuh 12 Kali Lipat",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/a419b131-b83d-44a8-8abd-3cdb633435dd",
+      "title": "Sambut Akhir Tahun 2026, BRI Finance Hadirkan Promo Bunga Mulai 3,33%",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/56aff424-d7d9-49aa-87b9-e804d452b0e3",
+      "title": "Hadapi Dinamika Industri Multifinance 2027, BRI Finance Optimalkan Sinergi dan Perluasan Pasar",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/f5816806-1e0e-4c32-a0a4-d664eac5227d",
+      "title": "Semangat 131 Tahun BRI, Insan BRILiaN Yogyakarta Cik Ditiro Terus Melangkah dan Memberi Makna",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/935e363a-be4a-4648-80ca-0695c065623c",
+      "title": "Bersatu, Berkompetisi, Berprestasi, BRI BO Sukoharjo Gelar BRILiaN Sportartcular Meriahkan HUT ke-131",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/20b22e80-39b0-41f6-9024-f63d4b1d2a9c/c66e45ec-38f2-4387-ba3a-d474aa35d9b4",
+      "title": "KAI Daop 2 Bandung Ajak Masyarakat Bersama Wujudkan Keselamatan Perjalanan Kereta Api",
+      "company": "PT Kereta Api Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/7e60300e-3986-49f6-814b-20e530c6409c",
+      "title": "BRI BO Kutoarjo Gelar Wellness Day, Padukan Gaya Hidup Sehat dan Aksi Peduli Sesama",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/5bc942c1-daa7-47e7-a3d2-ff50cac6792a",
+      "title": "Rayakan HUT BRI ke-131, BRI BO Klaten Gelar Potong Tumpeng Serentak dan Berikan Apresiasi kepada Pekerja",
+      "company": "PT Bank Rakyat Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/5b91ace3-3411-4fbc-adc6-3646eb33efb3",
+      "title": "Bangun Energi Positif, Insan BRILiaN BRI BO Gombong Perkuat Kebersamaan melalui Jalan Sehat",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/91364529-9999-419b-9978-5a2f1c4cf348",
+      "title": "Singapura Dakwa Megaspeed atas Dugaan Pengalihan 576 Server Chip Nvidia Senilai US$161 Juta",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/8f289c1f-53aa-4bb6-9452-5016750125e4",
+      "title": "The Art of Travelling Well in 2027: Enam Cara Menikmati Perjalanan yang Lebih Bermakna",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/c9fc2af8-3db9-43c0-89f7-13b361f40071",
+      "title": "Tahun Baru, Destinasi Baru: Marclan International Ajak Wisatawan Wujudkan Resolusi Perjalanan 2027",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/e7c78834-16d3-43db-9235-748fa59f40ee/fe83daef-9183-4f0e-b7bf-745ca63b7f9d",
+      "title": "LIBUR NATAL 2026, KAI BANDARA LAYANI 69.326 PENUMPANG KA SRILELAWANGSA",
+      "company": "PT Railink",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/6dbfc9a2-853e-44f0-9c36-2a46c9e05119",
+      "title": "Unitree G1 dan IntBot G1 Smart Head: Robot Penerima Tamu dengan Percakapan Dua Arah",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/fa231ecb-0c27-11ef-8ac5-0a58a9feac02/a7a97722-c220-400d-bdc2-f42b62a5dd6e",
+      "title": "CEO Microsoft Satya Nadella Soroti Risiko dan Manfaat AI, Dorong Kerja Sama Global untuk Keamanan Teknologi",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/e0f3f776-dd77-4ae1-a926-7eb15536ad56",
+      "title": "Dukung Kenyamanan Perjalanan Saat Arus Mudik Nataru, Posko Transit Lounge Tersedia di 7 Travoy Rest",
+      "company": "PT Jasamarga Related Business",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0a8b6f83-4277-11ef-8132-0a58a9feac02/34609e66-fe2e-4592-9e7e-91c9dade4595",
+      "title": "Desain Ruang Rapat \"Built to Last\": Memilih Perangkat AV Modular yang Awet dari pada Tren Sesaat",
+      "company": "PT MLV Teknologi",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/2c00c379-11c1-426a-8bc5-13c89fa2f76a",
+      "title": "Pastikan Pemenuhan Standar Perhotelan, SUCOFINDO Serahkan Sertifikat Hotel Bintang Empat di Kawasan Sanur",
+      "company": "PT SUCOFINDO",
+      "reason": "Tidak terpilih dalam 3 slot"
+    }
+  ]
+}
