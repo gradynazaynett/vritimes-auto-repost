@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:15:54.504048+07:00",
+  "window_start_wib": "2026-12-30T00:00:00+07:00",
+  "window_end_wib": "2026-12-31T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/ffe8df94-93d8-44e2-9ebd-c5d213ff9639",
+        "title": "BRI Finance Pacu Ekspansi Bisnis, Targetkan Pertumbuhan Pembiayaan 91,88% pada 2027",
+        "company": "BRI Finance",
+        "published_at": "2026-12-30T17:09:03+07:00",
+        "category": "Keuangan",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/d0694bbf-b7fb-4c3e-81d8-76a50b4f40f7/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/d0694bbf-b7fb-4c3e-81d8-76a50b4f40f7/public",
+        "body": "Jakarta, 31 Desember 2026 – PT BRI Multifinance Indonesia (“BRI Finance”) bersiap mengakselerasi ekspansi bisnis pada 2027 dengan membidik pertumbuhan realisasi pembiayaan sebesar 91,88%. Optimisme tersebut didukung kinerja positif perusahaan yang hingga Oktober 2026 mencatat pertumbuhan realisasi pembiayaan sebesar 104,8% secara tahunan (year-on-year/YoY). Untuk mencapai target tersebut, perusahaan akan tetap mengandalkan segmen kendaraan bermotor sebagai fokus utama penyaluran pembiayaan.\n\nDirektur Utama BRI Finance, Ignatius Susatyo Wijoyo (Susatyo), mengatakan bahwa capaian sepanjang 2026 memberikan momentum bagi perusahaan untuk memperbesar skala bisnis pada tahun berikutnya. Perseroan akan memanfaatkan peluang pasar dengan memperkuat penetrasi di segmen kendaraan bermotor, sekaligus memastikan ekspansi berjalan dengan memperhatikan profil risiko dan kualitas aset.\n\n“Capaian pertumbuhan pembiayaan hingga Oktober 2026 menjadi modal penting bagi kami untuk melangkah lebih agresif pada 2027. Kami menargetkan pertumbuhan pembiayaan sebesar 91,88%, dengan segmen kendaraan bermotor tetap menjadi fokus utama. Kami melihat masih terdapat peluang untuk mengembangkan bisnis di segmen ini melalui strategi penyaluran yang tepat dan terukur,” ujar Susatyo.\n\nDi tengah agenda ekspansi tersebut, BRI Finance juga mencatatkan kualitas pembiayaan yang terjaga. Per September 2026, rasio kredit bermasalah atau non-performing financing (NPF) berada di level 0,95%, membaik dibandingkan periode yang sama tahun sebelumnya. Perbaikan tersebut tercermin dari penurunan sebesar 1,31% dibandingkan September 2025.\n\nUntuk mempertahankan kualitas aset di tengah peningkatan penyaluran pembiayaan, perusahaan akan memperkuat kapabilitas pengelolaan risiko dan efektivitas penagihan. Strategi ini mencakup pengembangan Collection Management System, optimalisasi proses penagihan, serta penerapan pendekatan selective growth melalui Risk Acceptance Criteria (RAC) yang prudent. Dengan demikian, ekspansi bisnis dapat diarahkan pada pembiayaan yang memiliki profil risiko sesuai dengan standar perusahaan.\n\n“Ekspansi tidak hanya diukur dari besarnya pembiayaan yang disalurkan, tetapi juga dari kemampuan perusahaan menjaga kualitas portofolio. Karena itu, kami terus meningkatkan efektivitas sistem penagihan dan memperketat seleksi pembiayaan melalui penerapan prinsip kehati-hatian. Kami ingin memastikan bahwa akselerasi bisnis tetap menghasilkan kualitas aset yang sehat,” jelas Susatyo.\n\nSelain kualitas aset, efisiensi biaya pendanaan menjadi salah satu prioritas BRI Finance untuk menjaga daya saing dan profitabilitas pada 2027. Perusahaan akan mengoptimalkan struktur pendanaan melalui skema joint financing bersama perusahaan induk, serta meningkatkan pemanfaatan komposisi pendanaan jangka pendek dengan suku bunga yang lebih rendah.\n\nBRI Finance juga akan memperluas dan memperkuat kemitraan dengan perbankan guna memperoleh sumber pendanaan yang lebih kompetitif. Langkah tersebut ditempuh melalui negosiasi suku bunga dan optimalisasi fasilitas pinjaman yang tersedia, sehingga biaya dana dapat dikelola secara lebih efisien.\n\n“Strategi pendanaan menjadi faktor penting dalam mendukung ekspansi bisnis. Kami akan terus mengoptimalkan kolaborasi dengan perusahaan induk dan mitra perbankan, termasuk melalui negosiasi suku bunga serta pemanfaatan fasilitas pinjaman secara lebih efektif. Dengan struktur pendanaan yang kompetitif dan pengelolaan risiko yang disiplin, kami optimistis dapat menjaga profitabilitas sekaligus mendukung pencapaian target bisnis 2027,” tutup Susatyo.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Pengumuman target ekspansi bisnis dan capaian pembiayaan yang sangat kuat untuk berita korporasi pagi.",
+      "captions": {
+        "caption_default": "BRI Finance mencatat pertumbuhan realisasi pembiayaan sebesar 104,8% secara tahunan hingga Oktober 2026. Di tengah ekspansi ini, kualitas pembiayaan tetap terjaga dengan rasio NPF di level 0,95% per September 2026. Perusahaan optimis untuk terus memperkuat posisi di industri pembiayaan nasional.\n\n\"Capaian pertumbuhan pembiayaan hingga Oktober 2026 menjadi modal penting bagi kami untuk melangkah lebih agresif pada 2027. Kami menargetkan pertumbuhan pembiayaan sebesar 91,88%, dengan segmen kendaraan bermotor tetap menjadi fokus utama. Kami melihat masih terdapat peluang untuk mengembangkan bisnis di segmen ini melalui strategi penyaluran yang tepat dan terukur,\" ujar Susatyo, Direktur Utama BRI Finance.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/ffe8df94-93d8-44e2-9ebd-c5d213ff9639\n\n#VRITIMES #BRIFinance #Keuangan #Pembiayaan #EkspansiBisnis",
+        "caption_instagram": "BRI Finance mencatat pertumbuhan realisasi pembiayaan sebesar 104,8% secara tahunan hingga Oktober 2026. Di tengah ekspansi ini, kualitas pembiayaan tetap terjaga dengan rasio NPF di level 0,95% per September 2026. Perusahaan optimis untuk terus memperkuat posisi di industri pembiayaan nasional.\n\n\"Capaian pertumbuhan pembiayaan hingga Oktober 2026 menjadi modal penting bagi kami untuk melangkah lebih agresif pada 2027. Kami menargetkan pertumbuhan pembiayaan sebesar 91,88%, dengan segmen kendaraan bermotor tetap menjadi fokus utama. Kami melihat masih terdapat peluang untuk mengembangkan bisnis di segmen ini melalui strategi penyaluran yang tepat dan terukur,\" ujar Susatyo, Direktur Utama BRI Finance.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/ffe8df94-93d8-44e2-9ebd-c5d213ff9639\nLink di bio untuk akses cepat.\n\n#VRITIMES #BRIFinance #Keuangan #Pembiayaan #EkspansiBisnis",
+        "hashtags": [
+          "#VRITIMES",
+          "#BRIFinance",
+          "#Keuangan",
+          "#Pembiayaan",
+          "#EkspansiBisnis"
+        ],
+        "word_count": 95,
+        "facts": {
+          "key_facts": [
+            "BRI Finance menargetkan pertumbuhan realisasi pembiayaan sebesar 91,88% pada 2027.",
+            "Perusahaan mencatat pertumbuhan realisasi pembiayaan sebesar 104,8% secara tahunan hingga Oktober 2026.",
+            "Segmen kendaraan bermotor tetap menjadi fokus utama penyaluran pembiayaan.",
+            "Rasio kredit bermasalah atau NPF berada di level 0,95% per September 2026."
+          ],
+          "key_numbers": [
+            "91,88%",
+            "104,8%",
+            "0,95%",
+            "1,31%"
+          ],
+          "direct_quote": {
+            "quote": "Capaian pertumbuhan pembiayaan hingga Oktober 2026 menjadi modal penting bagi kami untuk melangkah lebih agresif pada 2027. Kami menargetkan pertumbuhan pembiayaan sebesar 91,88%, dengan segmen kendaraan bermotor tetap menjadi fokus utama. Kami melihat masih terdapat peluang untuk mengembangkan bisnis di segmen ini melalui strategi penyaluran yang tepat dan terukur,",
+            "speaker_name": "Susatyo",
+            "speaker_role": "Direktur Utama BRI Finance"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "91,88%",
+            "104,8%",
+            "0,95%",
+            "1,31%"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-31/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-31/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/f84b75a0-2ee8-11ef-8b80-0a58a9feac02/cc3c5aa2-d5e0-47aa-9ccd-6687c8a9c6f5",
+        "title": "Elnusa Petrofin Realisasikan 1.019 Kegiatan CSR di Penjuru Negeri untuk Indonesia",
+        "company": "Elnusa Petrofin",
+        "published_at": "2026-12-30T21:42:10+07:00",
+        "category": "CSR & Lingkungan",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/64d12284-764a-4460-a291-738b1b44aa2e/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/64d12284-764a-4460-a291-738b1b44aa2e/public",
+        "body": "PT Elnusa Petrofin (EPN) memanfaatkan kembali 2.090 ban bekas mobil tangki menjadi struktur penahan abrasi pantai, mengedukasi 1.789 peserta mengenai keselamatan berkendara, serta menyalurkan bantuan tanggap darurat di 23 lokasi bencana sepanjang 2026.\n\nJAKARTA – PT Elnusa Petrofin (EPN) memanfaatkan kembali 2.090 ban bekas mobil tangki menjadi struktur penahan abrasi pantai, mengedukasi 1.789 peserta mengenai keselamatan berkendara, serta menyalurkan bantuan tanggap darurat di 23 lokasi bencana sepanjang 2026. Ketiganya menjadi bagian dari 1.019 kegiatan tanggung jawab sosial perusahaan atau Corporate Social Responsibility (CSR) yang direalisasikan anak usaha PT Elnusa Tbk tersebut.\n\nMengusung semangat Connecting Energy, Elnusa Petrofin memadukan program sosial dan lingkungan dengan lini bisnis utamanya, mulai dari Fuel Fleet Management, jasa logistik, pengelolaan terminal dan ritel energi, produk petrokimia untuk kebutuhan industri, layanan bahan kimia, hingga perdagangan bahan bakar minyak (BBM) dan pelumas. Program yang bernaung di bawah payung Petrofin Peduli ini menjangkau wilayah operasional di Sumatera, Jawa, Kalimantan, Sulawesi, Bali, Nusa Tenggara, Maluku, hingga Papua melalui lima pilar, yakni Petrofin Pintar, Petrofin Sehat, Petrofin Resik, Petrofin Tanggap, dan Petrofin Aman.\n\n“Sebagai perusahaan yang hadir di berbagai penjuru Indonesia, kami memiliki tanggung jawab untuk memastikan kehadiran Elnusa Petrofin tidak hanya mendukung keandalan distribusi energi, tetapi juga memberikan manfaat bagi masyarakat di sekitar wilayah operasional kami. Melalui Petrofin Peduli, kami mengoptimalkan kekuatan jaringan, kompetensi, dan sumber daya perusahaan untuk mendorong kemandirian masyarakat serta menjaga kelestarian lingkungan,” kata Manager Corporate Communication & Relations Elnusa Petrofin Putiarsa Bagus Wibowo.\n\nDi pilar Petrofin Resik, Elnusa Petrofin menerapkan prinsip ekonomi sirkular dengan mengolah 2.090 ban bekas mobil tangki menjadi material Appostraps, yakni struktur peredam gelombang dan penangkap sedimen untuk membantu mitigasi abrasi pantai. Ban bekas tersebut juga dipakai sebagai material pendukung infrastruktur sarana latihan bersama pemangku kepentingan TNI dan Polri.\n\nSelain pemanfaatan ban bekas, perusahaan menanam 2.250 bibit pohon di 23 desa dengan potensi penyerapan emisi karbon sebesar 23,6 ton CO₂e. Di Banjarmasin, Elnusa Petrofin juga mengembangkan program Sustainable Waste Solution.\n\nKompetensi keselamatan transportasi dan distribusi energi kemudian dibawa ke lingkungan masyarakat lewat pilar Petrofin Aman. Sepanjang 2026, sebanyak 1.789 peserta di 44 sekolah dan desa mengikuti edukasi Safety Awareness, pengenalan titik buta (blind spot) kendaraan besar, dan keselamatan berkendara (safety riding).\n\nSementara itu, jaringan operasional dan kolaborasi bersama pemangku kepentingan setempat dikerahkan melalui pilar Petrofin Tanggap untuk mengirim bantuan tanggap darurat ke 23 lokasi terdampak bencana sepanjang 2026. Di pilar yang sama, perusahaan merevitalisasi 25 rumah ibadah serta menyalurkan santunan kepada lebih dari 2.400 anak yatim dan dhuafa.\n\nUntuk penguatan ekonomi warga, pilar Petrofin Pintar menjalankan program Teman Akselerasi Naik Kelas UMKM Petrofin (TANGKI). Sepanjang 2026, sebanyak 114 usaha mikro, kecil, dan menengah (UMKM) menerima dukungan pengembangan usaha, terdiri atas 29 UMKM binaan dan 85 UMKM penerima dukungan peningkatan modal. Secara keseluruhan, program ini telah menjangkau 367 pelaku UMKM di 58 lokasi di seluruh Indonesia.\n\nSalah satu pelaku UMKM binaan Petrofin Peduli, Asniah Marika (Pelaku UMKM MAPAFIN di Gunungsitoli), merasakan langsung manfaat pendampingan tersebut. “Pendampingan dan tambahan modal dari program TANGKI membantu usaha kami lebih tertata dan bisa menjangkau lebih banyak pembeli,” ujarnya.\n\nDi bidang pendidikan, Elnusa Petrofin melibatkan pekerjanya melalui program Employee Volunteering in Social Action (EMPOC). Sebanyak 328 Perwira Elnusa Petrofin dari 98 unit operasi turut berbagi pengetahuan serta membantu peningkatan fasilitas pendidikan di 53 sekolah, termasuk lewat pengembangan 22 Pojok Baca Petrofin.\n\nUntuk layanan kesehatan, pilar Petrofin Sehat mengoperasikan 274 layanan ambulans gratis yang menjangkau Jabodetabek, Banten, Jawa Barat, dan Jawa Tengah sepanjang 2026. Perusahaan juga mendukung pengembangan 24 posyandu di 21 kota dan kabupaten serta mengadakan pemeriksaan kesehatan gratis bagi warga di 13 desa.\n\n“Keunggulan operasional bagi kami tidak hanya tecermin dari kemampuan perusahaan dalam memberikan layanan yang aman, andal, dan efisien, tetapi juga dari bagaimana kompetensi dan sumber daya yang kami miliki mampu memberikan nilai tambah bagi masyarakat. Semangat Connecting Energy inilah yang terus kami perkuat untuk mendukung keberlanjutan bisnis dan pembangunan di berbagai daerah Indonesia,” tutur Putiarsa.\n\nMerujuk kerangka Tujuan Pembangunan Berkelanjutan (TPB/SDGs), seluruh kegiatan Petrofin Peduli sepanjang 2026 mendukung delapan tujuan yang tersebar pada tiga pilar pembangunan. Pilar Pembangunan Sosial mencakup empat tujuan, yakni Tanpa Kemiskinan (Tujuan 1), Tanpa Kelaparan (Tujuan 2), Kehidupan Sehat dan Sejahtera (Tujuan 3), serta Pendidikan Berkualitas (Tujuan 4).\n\nAdapun di Pilar Pembangunan Ekonomi, kegiatan perusahaan mendukung Pekerjaan Layak dan Pertumbuhan Ekonomi (Tujuan 8). Tiga tujuan lainnya masuk dalam Pilar Pembangunan Lingkungan, yaitu Kota dan Permukiman yang Berkelanjutan (Tujuan 11), Konsumsi dan Produksi yang Bertanggung Jawab (Tujuan 12), serta Penanganan Perubahan Iklim (Tujuan 13).\n\nMenyambut 2027, Elnusa Petrofin berkomitmen memperkuat integrasi antara Operational Excellence, strategi bisnis, dan prinsip Environmental, Social, and Governance (ESG). Langkah itu diarahkan untuk menjaga kesinambungan distribusi energi nasional sekaligus mendorong pertumbuhan ekonomi, ketangguhan masyarakat, dan kelestarian lingkungan di berbagai wilayah Indonesia.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Realisasi ribuan kegiatan CSR dan pelestarian lingkungan sangat pas untuk slot human-interest siang hari.",
+      "captions": {
+        "caption_default": "PT Elnusa Petrofin sukses merealisasikan 1.019 kegiatan Corporate Social Responsibility melalui program Petrofin Peduli sepanjang tahun 2026. Berbagai inisiatif strategis ini mencakup pengolahan 2.090 ban bekas mobil tangki untuk penahan abrasi pantai, edukasi keselamatan berkendara bagi 1.789 peserta di 44 sekolah dan desa, serta penyaluran bantuan tanggap darurat di 23 lokasi bencana seluruh Indonesia.\n\nSebagai perusahaan yang hadir di berbagai penjuru Indonesia, kami memiliki tanggung jawab untuk memastikan kehadiran Elnusa Petrofin tidak hanya mendukung keandalan distribusi energi, tetapi juga memberikan manfaat bagi masyarakat di sekitar wilayah operasional kami. Melalui Petrofin Peduli, kami mengoptimalkan kekuatan jaringan, kompetensi, dan sumber daya perusahaan untuk mendorong kemandirian masyarakat serta menjaga kelestarian lingkungan, Putiarsa Bagus Wibowo selaku Manager Corporate Communication & Relations Elnusa Petrofin.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/f84b75a0-2ee8-11ef-8b80-0a58a9feac02/cc3c5aa2-d5e0-47aa-9ccd-6687c8a9c6f5\n\n#VRITIMES #ElnusaPetrofin #PetrofinPeduli #CSRIndonesia #LingkunganHidup #CSRLingkungan",
+        "caption_instagram": "PT Elnusa Petrofin sukses merealisasikan 1.019 kegiatan Corporate Social Responsibility melalui program Petrofin Peduli sepanjang tahun 2026. Berbagai inisiatif strategis ini mencakup pengolahan 2.090 ban bekas mobil tangki untuk penahan abrasi pantai, edukasi keselamatan berkendara bagi 1.789 peserta di 44 sekolah dan desa, serta penyaluran bantuan tanggap darurat di 23 lokasi bencana seluruh Indonesia.\n\nSebagai perusahaan yang hadir di berbagai penjuru Indonesia, kami memiliki tanggung jawab untuk memastikan kehadiran Elnusa Petrofin tidak hanya mendukung keandalan distribusi energi, tetapi juga memberikan manfaat bagi masyarakat di sekitar wilayah operasional kami. Melalui Petrofin Peduli, kami mengoptimalkan kekuatan jaringan, kompetensi, dan sumber daya perusahaan untuk mendorong kemandirian masyarakat serta menjaga kelestarian lingkungan, Putiarsa Bagus Wibowo selaku Manager Corporate Communication & Relations Elnusa Petrofin.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/f84b75a0-2ee8-11ef-8b80-0a58a9feac02/cc3c5aa2-d5e0-47aa-9ccd-6687c8a9c6f5\nLink di bio untuk akses cepat.\n\n#VRITIMES #ElnusaPetrofin #PetrofinPeduli #CSRIndonesia #LingkunganHidup #CSRLingkungan",
+        "hashtags": [
+          "#VRITIMES",
+          "#ElnusaPetrofin",
+          "#PetrofinPeduli",
+          "#CSRIndonesia",
+          "#LingkunganHidup",
+          "#CSRLingkungan"
+        ],
+        "word_count": 119,
+        "facts": {
+          "key_facts": [
+            "PT Elnusa Petrofin merealisasikan 1.019 kegiatan CSR melalui program Petrofin Peduli sepanjang 2026.",
+            "Perusahaan mengolah 2.090 ban bekas mobil tangki menjadi struktur penahan abrasi pantai.",
+            "Sebanyak 1.789 peserta diedukasi mengenai keselamatan berkendara di 44 sekolah dan desa.",
+            "Bantuan tanggap darurat disalurkan ke 23 lokasi bencana sepanjang 2026."
+          ],
+          "key_numbers": [
+            "2.090",
+            "1.789",
+            "23",
+            "2026",
+            "1.019",
+            "2.250",
+            "23",
+            "23,6",
+            "44",
+            "25",
+            "2.400",
+            "114",
+            "29",
+            "85",
+            "367",
+            "58",
+            "328",
+            "98",
+            "53",
+            "22",
+            "274",
+            "24",
+            "21",
+            "13",
+            "2027"
+          ],
+          "direct_quote": {
+            "quote": "Sebagai perusahaan yang hadir di berbagai penjuru Indonesia, kami memiliki tanggung jawab untuk memastikan kehadiran Elnusa Petrofin tidak hanya mendukung keandalan distribusi energi, tetapi juga memberikan manfaat bagi masyarakat di sekitar wilayah operasional kami. Melalui Petrofin Peduli, kami mengoptimalkan kekuatan jaringan, kompetensi, dan sumber daya perusahaan untuk mendorong kemandirian masyarakat serta menjaga kelestarian lingkungan,",
+            "speaker_name": "Putiarsa Bagus Wibowo",
+            "speaker_role": "Manager Corporate Communication & Relations Elnusa Petrofin"
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "2.090",
+            "1.789",
+            "23",
+            "2026",
+            "1.019",
+            "2.250",
+            "23",
+            "23,6",
+            "44",
+            "25",
+            "2.400",
+            "114",
+            "29",
+            "85",
+            "367",
+            "58",
+            "328",
+            "98",
+            "53",
+            "22",
+            "274",
+            "24",
+            "21",
+            "13",
+            "2027"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-31/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-31/slot-2.jpg",
+      "low_res_image": true,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/1c54a056-bdd6-4c02-a668-d20b0d8cca42",
+        "title": "Marketing Drip dengan Workflow Automation dari Barantum",
+        "company": "Barantum",
+        "published_at": "2026-12-30T09:00:00+07:00",
+        "category": "Tips Bisnis",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/6e7ab470-b9c4-44fa-b136-c6eff6a50c30/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/6e7ab470-b9c4-44fa-b136-c6eff6a50c30/public",
+        "body": "Barantum adalah solusi aplikasi all in one CRM terbaik untuk bisnis yang menyediakan WhatsApp CRM, broadcast, chatbot, AI Agent, omnichannel, dan call center dalam satu platform terintegrasi. Kelola dan optimalkan seluruh perjalanan customer, mulai dari customer masuk, closing, dan repeat order.\n\nBanyak bisnis mengirim satu pesan promosi, lalu berhenti ketika pelanggan tidak merespons. Padahal keputusan membeli sering datang setelah beberapa kali bersentuhan dengan merek. Marketing drip mengisi jeda itu dengan rangkaian pesan bertahap, dan cara ini layak masuk dalam strategi marketing 2027.\n\nMarketing drip adalah rangkaian pesan yang dikirim bertahap kepada pelanggan sesuai tahap dan minatnya. Pesan pertama memperkenalkan, pesan berikutnya memberi informasi, dan pesan terakhir mengajak mengambil keputusan. Jedanya diatur supaya pelanggan tidak merasa dikejar.\n\nBisnis yang ingin memperkuat strategi marketing 2027 perlu memikirkan hyper personalization. Istilah ini berarti penyesuaian pesan sampai ke tingkat individu berdasarkan data dan riwayat pelanggan.\n\nRangkaian pesan bertahap menjadi wadah yang cocok untuk itu karena tiap pesan bisa disesuaikan dengan data tersebut. Pelanggan yang baru bertanya dan pelanggan lama tidak perlu menerima rangkaian yang sama. Keberhasilannya dapat dipantau lewat jumlah pesan yang dibaca, dibalas, dan berlanjut menjadi percakapan penjualan.\n\nAlur drip dapat dibagi berdasarkan tahap pelanggan, dan tiga jenis berikut paling sering dipakai. Setiap jenis punya tujuan dan isi pesan yang berbeda, sehingga tim dapat memilih yang paling sesuai dengan tahap pelanggan saat ini.\n\nDrip sambutan memperkenalkan bisnis kepada leads yang baru masuk. Pesannya berisi sapaan, gambaran singkat produk, dan cara menghubungi tim.\n\nPesan ini dikirim segera setelah leads tercatat, ketika minatnya masih hangat. Satu atau dua pesan pendek biasanya cukup untuk tahap ini.\n\nDrip nurturing menjaga hubungan dengan leads yang belum siap membeli. Isinya berupa informasi yang membantu mereka menimbang, seperti penjelasan fitur, jawaban atas keberatan umum, atau panduan penggunaan.\n\nPesan dikirim dengan jeda yang wajar supaya tidak terkesan menekan. Hentikan rangkaian bila leads sudah membalas dan serahkan ke sales.\n\nDrip lanjutan menyasar pelanggan yang sudah membeli. Isinya menawarkan produk pelengkap atau peningkatan paket sesuai riwayat pembelian mereka.\n\nAlur ini membuat pelanggan lama tetap mendapat perhatian setelah transaksi selesai. Hubungan yang terjaga membuka peluang pembelian ulang.\n\nBarantum merilis Workflow Studio untuk membangun marketing drip dan follow up automation dari data di CRM. Pesan dikirim lewat WhatsApp dan email, sehingga satu alur dapat menjangkau pelanggan di kedua kanal.\n\nSegmentasi memakai data yang sudah ada di CRM, seperti leads, kontak, dan deals. Misalnya, deals yang masih pending dapat diberi rangkaian berbeda dari deals yang sudah close won.\n\nKarena semua data terintegrasi di aplikasi CRM , hyper personalization bisa dijalankan. Workflow Studio membuat rangkaian pesan yang disesuaikan langsung dengan informasi dan riwayat interaksi tiap pelanggan. Pesan WhatsApp berjalan di WhatsApp API resmi yang terhubung dengan CRM, sehingga data pelanggan dan riwayat percakapan tetap berada dalam satu sistem.\n\n\"Saya sendiri merasa terbantu dan puas memakainya di tim. Karena itu saya yakin banyak pelanggan yang akan terbantu juga,\" kata Ahmad, tim Senior Marketing Barantum yang juga terlibat dalam operasional tim sales dan CS serta pengembangan sistem.\n\nPerusahaan yang berdiri sejak 2015 ini menjadi mitra resmi WhatsApp sejak 2021. Per 11 November 2026, rating Google-nya tercatat 4,9 dari 5 berdasarkan 1.328 ulasan.\n\nBisnis yang sedang menyusun strategi marketing 2027 dapat mengikuti demo online untuk melihat alur drip secara langsung.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Artikel tips praktis otomatisasi marketing sangat relevan untuk wawasan bisnis dan UMKM di sore hari.",
+      "captions": {
+        "caption_default": "Barantum yang berdiri sejak 2015 dan menjadi mitra resmi WhatsApp sejak 2021 resmi merilis Workflow Studio untuk membangun marketing drip dan follow up automation. Per 11 November 2026, rating Google Barantum tercatat 4,9 dari 5 berdasarkan 1.328 ulasan, membuktikan kualitas solusi aplikasi all-in-one CRM yang terintegrasi.\n\nSaya sendiri merasa terbantu dan puas memakainya di tim. Karena itu saya yakin banyak pelanggan yang akan terbantu juga — Ahmad (tim Senior Marketing Barantum yang juga terlibat dalam operasional tim sales dan CS serta pengembangan sistem).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/1c54a056-bdd6-4c02-a668-d20b0d8cca42\n\n#VRITIMES #Barantum #MarketingDrip #WorkflowAutomation #CRM #TipsBisnis",
+        "caption_instagram": "Barantum yang berdiri sejak 2015 dan menjadi mitra resmi WhatsApp sejak 2021 resmi merilis Workflow Studio untuk membangun marketing drip dan follow up automation. Per 11 November 2026, rating Google Barantum tercatat 4,9 dari 5 berdasarkan 1.328 ulasan, membuktikan kualitas solusi aplikasi all-in-one CRM yang terintegrasi.\n\nSaya sendiri merasa terbantu dan puas memakainya di tim. Karena itu saya yakin banyak pelanggan yang akan terbantu juga — Ahmad (tim Senior Marketing Barantum yang juga terlibat dalam operasional tim sales dan CS serta pengembangan sistem).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/1c54a056-bdd6-4c02-a668-d20b0d8cca42\nLink di bio untuk akses cepat.\n\n#VRITIMES #Barantum #MarketingDrip #WorkflowAutomation #CRM #TipsBisnis",
+        "hashtags": [
+          "#VRITIMES",
+          "#Barantum",
+          "#MarketingDrip",
+          "#WorkflowAutomation",
+          "#CRM",
+          "#TipsBisnis"
+        ],
+        "word_count": 83,
+        "facts": {
+          "key_facts": [
+            "Barantum menyediakan solusi aplikasi all-in-one CRM yang terintegrasi.",
+            "Barantum merilis Workflow Studio untuk membangun marketing drip dan follow up automation.",
+            "Barantum berdiri sejak 2015 dan menjadi mitra resmi WhatsApp sejak 2021.",
+            "Per 11 November 2026, rating Google Barantum tercatat 4,9 dari 5 berdasarkan 1.328 ulasan."
+          ],
+          "key_numbers": [
+            "2027",
+            "2015",
+            "2021",
+            "11 November 2026",
+            "4,9",
+            "5",
+            "1.328"
+          ],
+          "direct_quote": {
+            "quote": "Saya sendiri merasa terbantu dan puas memakainya di tim. Karena itu saya yakin banyak pelanggan yang akan terbantu juga",
+            "speaker_name": "Ahmad",
+            "speaker_role": "tim Senior Marketing Barantum yang juga terlibat dalam operasional tim sales dan CS serta pengembangan sistem"
+          },
+          "external_sources": [
+            "Google"
+          ],
+          "verified_numbers": [
+            "2027",
+            "2015",
+            "2021",
+            "11 November 2026",
+            "4,9",
+            "5",
+            "1.328"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2026-12-31/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2026-12-31/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/0102dc5b-2305-11ef-a2ea-0a58a9feac02/ae1706ba-c828-492c-9857-50a968a52b8b",
+      "title": "Bittime: Regulasi Kripto Asia Memasuki Fase Baru, Adopsi Institusi dan Inovasi Aset Digital Kian Berkembang",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Perkembangan regulasi kripto dan adopsi institusi yang menarik."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/77790d55-a529-4e15-8cec-0f70e665537c",
+      "title": "Jaga Kenyamanan Pengguna Jalan Saat Nataru, JMRB Siagakan 588 Petugas Kebersihan dan Perkuat Pengelolaan Sampah Berkelanjutan",
+      "company": "PT Jasamarga Related Business",
+      "category": "Umum",
+      "reason": "Kesiapan fasilitas publik dan layanan libur Natal Tahun Baru."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/f7a66131-7500-43d6-8f02-2407f771678b",
+      "title": "WTI Dibayangi Risiko Oversupply, Dupoin Futures Soroti Support US$75,55",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/03d109a4-7cfb-49f4-843a-3b23113eb2eb",
+      "title": "Tekanan Bearish Masih Kuat, Emas Berpotensi Terkoreksi di Penghujung 2026",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/56813ac2-358e-11ee-b6f6-0a58a9feac02/a4823e2a-1321-4ca2-972c-fc1bd46ce4e8",
+      "title": "Meja Dapur Bebas Noda dan Tahan Lama: Begini Caranya!",
+      "company": "VRITIMES",
+      "reason": "Rilis tipis tanpa data/kutipan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/484a6ef2-323f-4048-967c-83e895ba079a",
+      "title": "SUCOFINDO Gandeng NDS, Perluas Akses Perdagangan Indonesia – Tiongkok",
+      "company": "PT SUCOFINDO",
+      "reason": "Sudah pernah dipost sebelumnya"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/99150d11-f349-4e74-b4b2-f69d69e763e6",
+      "title": "Putra Terbaik Papua, Dimas Raih Gelar Sarjana Teknik Sipil di BINUS University",
+      "company": "VRITIMES",
+      "reason": "Topik serupa sudah ada"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/51334b79-3af6-408c-a2a7-ebbf55753736",
+      "title": "Kisah Dari Fakfak, Anak Petani Menatap Dunia",
+      "company": "VRITIMES",
+      "reason": "Topik serupa sudah ada"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/a9e7fb13-418d-465b-a2cb-069ec31afb9e",
+      "title": "Mengulas Keamanan Pangan dan Kesehatan Masyarakat: BINUS Book Review Bedah Buku Street Food Hygiene and Public Health",
+      "company": "VRITIMES",
+      "reason": "Liputan internal kampus"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/8c46de37-465e-482d-adc9-16b22bbf0c82",
+      "title": "Bedah Strategi Bisnis Modern Lewat Konsep Guanxi: Membangun Kepercayaan dan Kapital Relasional di Era Digital",
+      "company": "PT Widia Inovasi Nusantara",
+      "reason": "Liputan internal kampus"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/c7af2c5d-1f63-44a8-ba8f-3e7d3c1f16df",
+      "title": "Belajar Koding Jadi Lebih Mudah: BINUS Book Review Hadirkan Buku Pemrograman C Interaktif untuk Cetak Inovator Berdampak",
+      "company": "VRITIMES",
+      "reason": "Liputan internal kampus"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0a8b6f83-4277-11ef-8132-0a58a9feac02/3476bafc-ecbf-43c8-af23-b15177282e24",
+      "title": "Ruang Pelatihan Korporat Hybrid: Menata Ceiling Microphone dan Camera Tracking Tanpa Mengganggu Fokus Peserta",
+      "company": "PT MLV Teknologi",
+      "reason": "Terlalu teknis perangkat keras"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/6c322ce8-e8b8-44e7-a08e-f3f6a7315d0e/fc325c21-7944-4864-9aad-c991bbf3cb38",
+      "title": "Dari Matahari Terbenam Terakhir 2026 hingga Matahari Terbit Pertama 2027: Bali Tables Bantu Wisatawan Rencanakan Musim Tersibuk di Bali",
+      "company": "Bali Tables",
+      "reason": "Promosi layanan wisata spesifik"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/2a68fcd2-c23b-47fd-89e1-e3333d2559f4",
+      "title": "BRI Finance Perluas Pembiayaan Kendaraan Ramah Lingkungan, Perkuat Komitmen Keberlanjutan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Satu perusahaan dengan slot 1"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/00232eea-e9ca-40bc-be92-1e1bd7d1cd46",
+      "title": "Bidik Potensi Pasar Mobil Bekas, BRI Finance Perkuat Strategi Pembiayaan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Satu perusahaan dengan slot 1"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/835f9833-2010-4bd3-8d8e-8321d0c64532",
+      "title": "Meriahkan BRILiaN Fest 2026, BRI Finance Tawarkan Promo Khusus Pembiayaan Kendaraan bagi Pekerja BRI",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Satu perusahaan dengan slot 1"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/9474acff-53d4-475c-9e59-f1d2983bec9f",
+      "title": "Storage Tank Inspection dengan Elios 3, Ini Tahapan kerjanya",
+      "company": "VRITIMES",
+      "reason": "Edukasi teknis inspeksi industri"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/8982eafa-bb21-4eaf-8c79-cefa479f701f",
+      "title": "Emisi Gas Rumah Kaca Industri: Cara Drone Mendeteksi dan Mengukur Kebocoran Metana",
+      "company": "VRITIMES",
+      "reason": "Edukasi teknis industri niche"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/a9ee7920-8777-11ef-8c40-0a58a9feac02/2687fd20-dfd0-4cb3-8d3e-bb053317fba4",
+      "title": "Konser BTS di Jakarta Dongkrak Permintaan Hotel dan Aktivitas Pariwisata",
+      "company": "VRITIMES",
+      "reason": "Berita event hiburan umum"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/18e8ff5a-324a-4532-bb7a-0603d97d48e1/7fe434f6-2004-4d3c-8ff9-dc9864704941",
+      "title": "Bank IBK Indonesia Gelar “IBK Family Day 2026”, Ajak Anak Karyawan Mengenal Dunia Perbankan",
+      "company": "VRITIMES",
+      "reason": "Kegiatan internal perusahaan"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/f9694f61-a526-4959-af53-e90ce09f9691",
+      "title": "Libur Tahun Baru, BRI Region 6 Tetap Hadir Layani Nasabah Melalui 12 Unit Kerja Weekend Banking",
+      "company": "VRITIMES",
+      "reason": "Pengumuman operasional cabang bank"
+    }
+  ]
+}
