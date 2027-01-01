@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-01",
+    "slot": 3,
+    "title": "Panduan Bertransaksi Digital: Tips Melindungi Data dan Menghindari Penipuan",
+    "company": "PT Bank Neo Commerce Tbk",
+    "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/711a86a0-9623-4d5e-b93f-d992ad06a710"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 2,
+    "title": "Putra Terbaik Papua, Dimas Raih Gelar Sarjana Teknik Sipil di BINUS University",
+    "company": "BINUS University",
+    "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/99150d11-f349-4e74-b4b2-f69d69e763e6"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": 1,
+    "title": "BRI Finance Optimalkan Peluang Pasar EV, Catat Pertumbuhan Pembiayaan 13,8 Kali Lipat",
+    "company": "PT BRI Multifinance Indonesia",
+    "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7f541cc2-006a-435f-b0ba-8a81fda92e75"
+  },
+  {
     "date": "2026-12-31",
     "slot": 3,
     "title": "Marketing Drip dengan Workflow Automation dari Barantum",
@@ -187,26 +208,5 @@
     "title": "Hisense Raih Berbagai Pengakuan Industri, Perkuat Status sebagai Pemimpin Pasar \"Laser Projection\"",
     "company": "Hisense",
     "url": "https://vritimes.com/id/articles/8f23d5a3-dc2e-11ee-a262-0a58a9feac02/b668e048-2a8f-4d34-bfb9-8445cf695e38"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": 3,
-    "title": "MAI, sebelumnya MicroAd Indonesia, luncurkan layanan GEO agar brand muncul di jawaban ChatGPT dan Gemini",
-    "company": "PT Mahakarya Adi Indonesia",
-    "url": "https://vritimes.com/id/articles/809bc7f7-ab8d-49d8-b8e3-b78afef70997/fca80526-c048-4bcb-8669-fb9f31fb2369"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": 2,
-    "title": "SUCOFINDO NextGen Initiative: Dorong Generasi Muda Hadirkan Inovasi untuk Keberlanjutan",
-    "company": "PT SUCOFINDO",
-    "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/2614384f-c95f-48bc-be46-4a2111441091"
-  },
-  {
-    "date": "2026-12-18",
-    "slot": 1,
-    "title": "QMB Percepat Transisi Energi, PLTS 6,6 MWp Pangkas Emisi 8.300 Ton per Tahun",
-    "company": "PT QMB New Energy Materials",
-    "url": "https://vritimes.com/id/articles/b7671101-0eb2-4ecf-89f8-bd37b8a15742/01e1fbc2-0aad-403b-86cc-d732b25b2780"
   }
 ]

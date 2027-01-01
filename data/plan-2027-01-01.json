@@ -1,0 +1,377 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:16:00.695828+07:00",
+  "window_start_wib": "2026-12-31T00:00:00+07:00",
+  "window_end_wib": "2027-01-01T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7f541cc2-006a-435f-b0ba-8a81fda92e75",
+        "title": "BRI Finance Optimalkan Peluang Pasar EV, Catat Pertumbuhan Pembiayaan 13,8 Kali Lipat",
+        "company": "PT BRI Multifinance Indonesia",
+        "published_at": "2026-12-31T15:54:36+07:00",
+        "category": "Korporasi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/3a82381c-7705-471b-8cf9-8150740ffa2b/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/3a82381c-7705-471b-8cf9-8150740ffa2b/public",
+        "body": "Jakarta, 15 Desember 2026 – Pasar kendaraan di Indonesia terus mengalami perkembangan, seiring hadirnya pilihan teknologi dan model kendaraan yang semakin beragam. Kendaraan listrik (electric vehicle/EV) menjadi salah satu segmen yang menunjukkan pertumbuhan menonjol, sekaligus membuka peluang baru bagi industri pembiayaan. Menangkap perkembangan tersebut, PT BRI Multifinance Indonesia (“BRI Finance”) mencatat pertumbuhan penyaluran pembiayaan baru kendaraan listrik hingga Agustus 2026 sebesar 13,8 kali lipat dibandingkan periode yang sama tahun sebelumnya.\n\nPeningkatan tersebut menjadi gambaran berkembangnya pasar kendaraan listrik di tengah perubahan preferensi konsumen dan semakin luasnya pilihan kendaraan yang tersedia. Bagi industri multifinance, kondisi ini turut menghadirkan ruang pengembangan bisnis melalui produk pembiayaan yang mampu menjawab kebutuhan pasar yang terus bergerak.\n\nCorporate Secretary BRI Finance, Aditia Fakhri Ramadhani, “Pertumbuhan pembiayaan kendaraan listrik menunjukkan bahwa pasar otomotif semakin dinamis dengan hadirnya alternatif kendaraan yang semakin beragam. Kami melihat perkembangan ini sebagai peluang untuk memperkuat relevansi produk pembiayaan sekaligus mengantisipasi perubahan kebutuhan konsumen. Oleh karenanya, kami terus mencermati potensi di setiap segmen agar pengembangan bisnis dapat berjalan selaras dengan arah pasar.”\n\nPeluang tersebut juga tercermin dari perkembangan pasar kendaraan listrik dan hybrid bekas. Data Otoritas Jasa Keuangan (OJK) mencatat pembiayaan mobil bekas konvensional pada Juli 2026 mengalami kontraksi sebesar 4,52% secara tahunan menjadi Rp86,25 triliun. Sementara itu, pembiayaan mobil listrik dan hybrid bekas justru tumbuh 103,06% secara tahunan menjadi Rp1,52 triliun.\n\nData tersebut memperlihatkan bahwa dinamika pasar kendaraan tidak hanya berlangsung pada segmen kendaraan baru, tetapi juga mulai berkembang di pasar kendaraan bekas. Pertumbuhan pembiayaan kendaraan listrik dan hybrid bekas turut mengindikasikan semakin terbukanya pilihan bagi konsumen untuk mengakses teknologi kendaraan elektrifikasi melalui berbagai alternatif harga dan kondisi kendaraan.\n\n“Perkembangan pasar kendaraan bekas listrik dan hybrid menjadi salah satu aspek yang menarik untuk dicermati. Setiap segmen memiliki karakteristik dan kebutuhan konsumen yang berbeda. Kami melihat pentingnya memahami dinamika tersebut agar strategi pembiayaan yang dikembangkan tetap adaptif terhadap perubahan pasar,” tambah Dhani.\n\nDi sisi lain, pertumbuhan bisnis BRI Finance juga ditopang oleh kinerja positif pada segmen kendaraan konvensional. Hingga Agustus 2026, penyaluran pembiayaan baru (disbursement) untuk segmen mobil baru (new car) tercatat tumbuh sekitar 9,4 kali lipat dibandingkan periode yang sama tahun sebelumnya. Pencapaian ini didukung oleh permintaan pasar serta penguatan sinergi BRI Finance dengan ekosistem BRI.\n\nPerkembangan pada segmen kendaraan listrik maupun mobil baru tersebut mencerminkan upaya perusahaan dalam mengoptimalkan peluang di tengah perubahan industri otomotif. Dengan memperhatikan karakteristik masing-masing segmen, BRI Finance terus mengembangkan portofolio pembiayaan yang adaptif sekaligus memperkuat sinergi bisnis untuk mendukung pertumbuhan perusahaan.\n\n“Kami memandang keberlanjutan pertumbuhan bisnis perlu didukung oleh kemampuan membaca peluang dan memahami perubahan kebutuhan konsumen. Melalui penguatan sinergi dengan ekosistem BRI serta pengembangan portofolio di berbagai segmen kendaraan, kami berupaya menjaga momentum pertumbuhan sekaligus memperkuat daya saing perusahaan di industri pembiayaan,” tutup Dhani.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Pertumbuhan pembiayaan kendaraan listrik yang melonjak tajam menjadi berita korporasi yang sangat kuat.",
+      "captions": {
+        "caption_default": "PT BRI Multifinance Indonesia mencatat pertumbuhan penyaluran pembiayaan baru kendaraan listrik hingga Agustus 2026 sebesar 13,8 kali lipat berdasarkan data Otoritas Jasa Keuangan. Selain itu, pembiayaan mobil listrik dan hybrid bekas tumbuh 103,06% secara tahunan menjadi Rp1,52 triliun.\n\nPertumbuhan pembiayaan kendaraan listrik menunjukkan bahwa pasar otomotif semakin dinamis dengan hadirnya alternatif kendaraan yang semakin beragam. Kami melihat perkembangan ini sebagai peluang untuk memperkuat relevansi produk pembiayaan sekaligus mengantisipasi perubahan kebutuhan konsumen. Oleh karenanya, kami terus mencermati potensi di setiap segmen agar pengembangan bisnis dapat berjalan selaras dengan arah pasar. Demikian disampaikan Aditia Fakhri Ramadhani selaku Corporate Secretary BRI Finance.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7f541cc2-006a-435f-b0ba-8a81fda92e75\n\n#VRITIMES #BRIFinance #KendaraanListrik #Otomotif #Bisnis #PTBRIMultifinanceIndonesia",
+        "caption_instagram": "PT BRI Multifinance Indonesia mencatat pertumbuhan penyaluran pembiayaan baru kendaraan listrik hingga Agustus 2026 sebesar 13,8 kali lipat berdasarkan data Otoritas Jasa Keuangan. Selain itu, pembiayaan mobil listrik dan hybrid bekas tumbuh 103,06% secara tahunan menjadi Rp1,52 triliun.\n\nPertumbuhan pembiayaan kendaraan listrik menunjukkan bahwa pasar otomotif semakin dinamis dengan hadirnya alternatif kendaraan yang semakin beragam. Kami melihat perkembangan ini sebagai peluang untuk memperkuat relevansi produk pembiayaan sekaligus mengantisipasi perubahan kebutuhan konsumen. Oleh karenanya, kami terus mencermati potensi di setiap segmen agar pengembangan bisnis dapat berjalan selaras dengan arah pasar. Demikian disampaikan Aditia Fakhri Ramadhani selaku Corporate Secretary BRI Finance.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/7f541cc2-006a-435f-b0ba-8a81fda92e75\nLink di bio untuk akses cepat.\n\n#VRITIMES #BRIFinance #KendaraanListrik #Otomotif #Bisnis #PTBRIMultifinanceIndonesia",
+        "hashtags": [
+          "#VRITIMES",
+          "#BRIFinance",
+          "#KendaraanListrik",
+          "#Otomotif",
+          "#Bisnis",
+          "#PTBRIMultifinanceIndonesia"
+        ],
+        "word_count": 99,
+        "facts": {
+          "key_facts": [
+            "BRI Finance mencatat pertumbuhan penyaluran pembiayaan baru kendaraan listrik hingga Agustus 2026 sebesar 13,8 kali lipat.",
+            "Pembiayaan mobil listrik dan hybrid bekas tumbuh 103,06% secara tahunan menjadi Rp1,52 triliun.",
+            "Penyaluran pembiayaan baru untuk segmen mobil baru tercatat tumbuh sekitar 9,4 kali lipat hingga Agustus 2026.",
+            "Pembiayaan mobil bekas konvensional pada Juli 2026 mengalami kontraksi sebesar 4,52% menjadi Rp86,25 triliun."
+          ],
+          "key_numbers": [
+            "15 Desember 2026",
+            "13,8",
+            "Agustus 2026",
+            "Juli 2026",
+            "4,52%",
+            "Rp86,25 triliun",
+            "103,06%",
+            "Rp1,52 triliun",
+            "9,4"
+          ],
+          "direct_quote": {
+            "quote": "Pertumbuhan pembiayaan kendaraan listrik menunjukkan bahwa pasar otomotif semakin dinamis dengan hadirnya alternatif kendaraan yang semakin beragam. Kami melihat perkembangan ini sebagai peluang untuk memperkuat relevansi produk pembiayaan sekaligus mengantisipasi perubahan kebutuhan konsumen. Oleh karenanya, kami terus mencermati potensi di setiap segmen agar pengembangan bisnis dapat berjalan selaras dengan arah pasar.",
+            "speaker_name": "Aditia Fakhri Ramadhani",
+            "speaker_role": "Corporate Secretary BRI Finance"
+          },
+          "external_sources": [
+            "Otoritas Jasa Keuangan (OJK)"
+          ],
+          "verified_numbers": [
+            "15 Desember 2026",
+            "13,8",
+            "Agustus 2026",
+            "Juli 2026",
+            "4,52%",
+            "Rp86,25 triliun",
+            "103,06%",
+            "Rp1,52 triliun",
+            "9,4"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-01/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-01/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/99150d11-f349-4e74-b4b2-f69d69e763e6",
+        "title": "Putra Terbaik Papua, Dimas Raih Gelar Sarjana Teknik Sipil di BINUS University",
+        "company": "BINUS University",
+        "published_at": "2026-12-31T00:14:10+07:00",
+        "category": "Human Interest",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/5b236e3f-deb3-4bb6-92af-e5b53ff8ca6a/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/5b236e3f-deb3-4bb6-92af-e5b53ff8ca6a/public",
+        "body": "Kesempatan menempuh pendidikan tinggi memberi anak muda bekal untuk berkontribusi di daerah asalnya. Bagi Yulius Dimas Budi Herlambang, putra pasangan pensiunan guru dan perawat asal Jayapura, Papua, kesempatan itu terbuka melalui Beasiswa Afirmasi Pendidikan Tinggi (ADik) dari pemerintah Indonesia. Setelah menuntaskan studi Teknik Sipil di BINUS University , Dimas ingin menggunakan ilmunya untuk ikut membangun infrastruktur di Papua. Ia menjadi salah satu dari lebih dari 7.000 lulusan pada Wisuda ke-76 BINUS University di Jakarta International Convention Center (JICC).\n\nDimas mengetahui bahwa ia lolos Beasiswa ADik lewat pesan WhatsApp dari seorang teman yang melihat namanya di daftar penerima. Ayah dan ibunya sempat khawatir karena itu pertama kalinya Dimas merantau jauh dari keluarga. Ia meyakinkan mereka bahwa ia ingin mengambil kesempatan tersebut dan siap menjaga kepercayaan yang diberikan. Selama Dimas kuliah di Jakarta, kedua orang tuanya terus memberi semangat dan sesekali datang dari Jayapura untuk melihat keadaannya.\n\n“Dari mereka, saya belajar bahwa meskipun jauh dari keluarga, saya tidak benar-benar sendirian,” ujar Dimas, mengenang dukungan orang tua dan sahabatnya selama kuliah.\n\nBeasiswa ADik membantu meringankan biaya pendidikan Dimas. Di BINUS @Kemanggisan, BINUS University mendampinginya sejak masa adaptasi hingga ia menyelesaikan studi. Ketika capaian akademiknya sempat turun pada awal kuliah, Dimas menata kembali waktu belajar dan lebih aktif berdiskusi dengan teman serta dosen. Melalui Tim Beasiswa BINUS, ia juga mendapat pendampingan mentor.\n\n“Di BINUS, saya mendapat mentor yang membantu saya memahami materi kuliah yang sulit dan mempersiapkan ujian,” ujar Dimas.\n\nSebagai bagian dari salah satu mata kuliah, Dimas ikut memberikan penyuluhan tentang perundungan di sebuah sekolah dasar. Kegiatan itu memberinya kesempatan untuk bertemu orang baru, belajar bekerja sama, dan membangun kepercayaan diri.\n\nKetertarikan Dimas pada pengelolaan biaya konstruksi semakin kuat saat menjalani magang mandiri di Yogyakarta. Dalam pekerjaan pemeliharaan fasilitas, ia membantu menganalisis anggaran, memantau pekerjaan di lapangan, menghitung volume pekerjaan, menyusun daftar kuantitas pekerjaan (bill of quantities atau BOQ), dan berkoordinasi dengan kontraktor. Bagi Dimas, kesempatan terlibat langsung dalam proyek menjadi pengalaman paling berkesan karena ia bisa menerapkan ilmu Teknik Sipil sekaligus melihat bagaimana pekerjaan yang direncanakan dijalankan di lapangan.\n\nPengalaman tersebut memperkuat minat Dimas untuk meniti karier di bidang manajemen proyek dan biaya konstruksi. “Ke depannya, saya berharap ilmu dan pengalaman yang saya dapatkan bisa bermanfaat dan turut berkontribusi dalam pembangunan infrastruktur, khususnya di Papua,” ujar Dimas.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Kisah inspiratif pencapaian mahasiswa penerima beasiswa asal Papua yang sangat kuat dari sisi human interest.",
+      "captions": {
+        "caption_default": "Yulius Dimas Budi Herlambang resmi meraih gelar Sarjana Teknik Sipil di BINUS University melalui Beasiswa Afirmasi Pendidikan Tinggi ADik. Ia menjadi bagian dari lebih dari 7.000 lulusan pada Wisuda ke-76 BINUS University di Jakarta International Convention Center.\n\nDari mereka, saya belajar bahwa meskipun jauh dari keluarga, saya tidak benar-benar sendirian, — Dimas. Ia berencana menggunakan ilmu yang didapatnya untuk turut berkontribusi dalam pembangunan infrastruktur di Papua.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/99150d11-f349-4e74-b4b2-f69d69e763e6\n\n#VRITIMES #BINUSUniversity #SarjanaTeknikSipil #PendidikanIndonesia #InspirasiPapua #HumanInterest",
+        "caption_instagram": "Yulius Dimas Budi Herlambang resmi meraih gelar Sarjana Teknik Sipil di BINUS University melalui Beasiswa Afirmasi Pendidikan Tinggi ADik. Ia menjadi bagian dari lebih dari 7.000 lulusan pada Wisuda ke-76 BINUS University di Jakarta International Convention Center.\n\nDari mereka, saya belajar bahwa meskipun jauh dari keluarga, saya tidak benar-benar sendirian, — Dimas. Ia berencana menggunakan ilmu yang didapatnya untuk turut berkontribusi dalam pembangunan infrastruktur di Papua.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/99150d11-f349-4e74-b4b2-f69d69e763e6\nLink di bio untuk akses cepat.\n\n#VRITIMES #BINUSUniversity #SarjanaTeknikSipil #PendidikanIndonesia #InspirasiPapua #HumanInterest",
+        "hashtags": [
+          "#VRITIMES",
+          "#BINUSUniversity",
+          "#SarjanaTeknikSipil",
+          "#PendidikanIndonesia",
+          "#InspirasiPapua",
+          "#HumanInterest"
+        ],
+        "word_count": 66,
+        "facts": {
+          "key_facts": [
+            "Yulius Dimas Budi Herlambang meraih gelar Sarjana Teknik Sipil di BINUS University melalui Beasiswa Afirmasi Pendidikan Tinggi (ADik).",
+            "Dimas merupakan salah satu dari lebih dari 7.000 lulusan pada Wisuda ke-76 BINUS University di Jakarta International Convention Center.",
+            "Ia berencana menggunakan ilmu yang didapatnya untuk turut berkontribusi dalam pembangunan infrastruktur, khususnya di Papua."
+          ],
+          "key_numbers": [
+            "7.000",
+            "ke-76"
+          ],
+          "direct_quote": {
+            "quote": "Dari mereka, saya belajar bahwa meskipun jauh dari keluarga, saya tidak benar-benar sendirian,",
+            "speaker_name": "Dimas",
+            "speaker_role": ""
+          },
+          "external_sources": [],
+          "verified_numbers": [
+            "7.000",
+            "ke-76"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-01/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-01/slot-2.jpg",
+      "low_res_image": true,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/711a86a0-9623-4d5e-b93f-d992ad06a710",
+        "title": "Panduan Bertransaksi Digital: Tips Melindungi Data dan Menghindari Penipuan",
+        "company": "PT Bank Neo Commerce Tbk",
+        "published_at": "2026-12-31T10:04:00+07:00",
+        "category": "Tips Keuangan",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/75b0efb4-7131-4092-a3b9-6595601c219d/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/75b0efb4-7131-4092-a3b9-6595601c219d/public",
+        "body": "Perkembangan teknologi memberikan kemudahan dalam melakukan berbagai transaksi keuangan. Namun, kemudahan tersebut juga diikuti oleh risiko kejahatan digital. Pelaku penipuan terus mengembangkan modus untuk mencuri data pribadi, mengambil alih akun, hingga mengelabui korban agar mengirimkan uang.\n\nKarena itu, memahami cara menggunakan layanan keuangan digital dan menjaga kerahasiaan informasi pribadi menjadi bagian penting dari literasi keuangan. Jika mengalami penipuan, mengetahui cara melaporkan penipuan online dapat membantu korban mengambil langkah yang tepat untuk menindaklanjuti kejadian.\n\nJika menjadi korban penipuan, segera lakukan pelaporan agar transaksi dapat ditelusuri dan ditindaklanjuti. Ada beberapa kanal resmi yang dapat digunakan sesuai jenis kejadian. Lapor penipuan online sesegera mungkin agar pihak terkait dapat melakukan tindak lanjut berdasarkan informasi dan bukti yang tersedia.\n\nJika sudah melakukan transfer akibat penipuan, segera hubungi bank yang digunakan untuk bertransaksi. Selanjutnya, laporkan kejadian melalui Indonesia Anti-Scam Centre (IASC) di https://iasc.ojk.go.id/ .\n\nSiapkan bukti transfer, informasi rekening tujuan, tangkapan layar percakapan, serta kronologi kejadian. IASC merupakan forum koordinasi yang dipimpin Otoritas Jasa Keuangan (OJK) untuk mempercepat penanganan penipuan transaksi keuangan. Laporan dapat diteruskan kepada lembaga keuangan terkait untuk ditindaklanjuti, termasuk upaya penundaan transaksi dan pemblokiran rekening yang terindikasi digunakan dalam penipuan.\n\nPerlu dipahami bahwa cara melaporkan penipuan online agar uang kembali tidak menjamin dana akan dikembalikan. Kecepatan pelaporan dapat membantu proses penelusuran dan upaya penyelamatan dana yang masih tersedia.\n\nPastikan mengakses situs IASC melalui alamat resmi iasc.ojk.go.id. Waspadai situs palsu yang mengatasnamakan IASC serta pihak yang menawarkan bantuan pengembalian dana dengan meminta biaya, PIN, password, atau kode OTP. Pelaporan melalui IASC tidak dipungut biaya.\n\nUntuk mengetahui cara melaporkan penipuan online ke OJK, korban dapat menggunakan portal IASC melalui https://iasc.ojk.go.id/ . Siapkan bukti transaksi dan informasi pendukung sebelum mengisi formulir pelaporan.\n\nSelain IASC, masyarakat juga dapat menghubungi Kontak OJK 157 untuk memperoleh informasi dan menyampaikan pengaduan terkait sektor jasa keuangan. IASC berfokus pada koordinasi penanganan penipuan transaksi keuangan, sedangkan Kontak OJK 157 menyediakan layanan informasi dan pengaduan sektor jasa keuangan.\n\nCara melaporkan penipuan online ke polisi dapat dilakukan dengan mendatangi kantor polisi terdekat, khususnya Sentra Pelayanan Kepolisian Terpadu (SPKT). Korban juga dapat mengakses kanal pengaduan kejahatan siber Direktorat Tindak Pidana Siber Bareskrim Polri melalui https://patrolisiber.id/ .\n\nSiapkan identitas diri, bukti transfer, tangkapan layar percakapan, informasi rekening tujuan, nomor telepon pelaku, dan kronologi kejadian. Laporan kepada kepolisian diperlukan untuk proses hukum dan tetap perlu dilakukan secara terpisah dari pelaporan transaksi melalui IASC.\n\nJika penipuan terjadi melalui WhatsApp, cara melaporkan penipuan online via WhatsApp dapat dilakukan langsung melalui aplikasi. Berikut langkah-langkahnya:\n\n- Buka percakapan dengan nomor yang diduga melakukan penipuan.\n\n- Ketuk nama atau nomor kontak untuk membuka informasi profil.\n\n- Pilih opsi Laporkan atau Report.\n\n- Ikuti petunjuk yang tersedia pada aplikasi.\n\nSimpan bukti percakapan sebelum memblokir akun tersebut. Jika penipuan sudah menyebabkan kerugian finansial, tetap hubungi bank dan laporkan transaksi melalui kanal resmi yang tersedia.\n\nBaca juga: Cara Menabung di Tabungan NOW di Aplikasi neobank dari Bank Neo Commerce\n\nSelain memahami cara melaporkan penipuan online, penting untuk menerapkan langkah pencegahan ketika menggunakan layanan keuangan digital. Berikut beberapa hal yang dapat dilakukan.\n\nUnduh aplikasi melalui Google Play Store atau Apple App Store. Pastikan nama pengembangnya sesuai dengan penyedia layanan. Lakukan pembaruan aplikasi ketika versi terbaru tersedia untuk memperoleh peningkatan fitur dan keamanan.\n\nJangan membagikan nomor KTP, nomor kartu, masa berlaku kartu, CVV, PIN, password, dan OTP kepada siapa pun. Pihak bank tidak akan meminta PIN, password, atau OTP untuk proses verifikasi.\n\nBuat password yang panjang, unik, dan sulit ditebak. Hindari menggunakan tanggal lahir atau informasi pribadi lainnya. Gunakan password berbeda untuk setiap akun dan segera ganti jika terdapat indikasi kebocoran.\n\nSebelum melakukan pembayaran atau transfer, periksa nama penerima, nomor rekening, dan nominal transaksi. Pastikan permintaan transfer memang berasal dari orang atau institusi yang bersangkutan. Jika menerima instruksi transfer yang tidak biasa, lakukan konfirmasi melalui saluran komunikasi yang sudah dikenal.\n\nJangan sembarangan membuka tautan atau mengunduh file dari pengirim tidak dikenal. Waspadai file aplikasi berformat APK yang dibagikan melalui WhatsApp, SMS, atau kanal tidak resmi karena berpotensi menyebarkan malware.\n\nLakukan transaksi menggunakan perangkat pribadi yang memiliki pengamanan layar dan sistem operasi terbaru. Hindari mengakses layanan perbankan melalui perangkat umum atau jaringan Wi-Fi publik yang tidak tepercaya.\n\nPeriksa mutasi rekening secara berkala. Jika menemukan aktivitas yang tidak dikenali, segera hubungi bank melalui kanal pengaduan resmi.\n\nGunakan pengamanan tambahan yang tersedia pada aplikasi perbankan. Atur PIN dan password yang kuat, manfaatkan autentikasi biometrik jika tersedia, serta pastikan perangkat yang digunakan terlindungi dengan baik.\n\nAplikasi neobank dilengkapi menu Pengaturan Keamanan yang memungkinkan nasabah mengelola pengaturan akun dan transaksi. Melalui menu ini, nasabah dapat mengakses beberapa fitur keamanan, yaitu:\n\n1. Kata Sandi: Mengganti atau mengatur ulang PIN dan kata sandi.\n\n2. Nomor HP: Mengelola nomor ponsel yang terhubung dengan akun.\n\n3. Limit Transfer: Mengatur batas transaksi transfer.\n\n4. Pengaturan Perangkat: Mengelola perangkat yang digunakan untuk mengakses aplikasi.\n\n5. Daftar Izin Sistem: Melihat dan mengelola izin sistem aplikasi.\n\nSelain itu, tersedia pilihan metode login menggunakan Login Password Gestur dan Login Face ID untuk memberikan alternatif autentikasi saat mengakses aplikasi.\n\nUntuk mengakses dan mengatur fitur keamanan tersebut, ikuti langkah berikut:\n\n1. Login ke aplikasi neobank.\n\n2. Buka menu Profil.\n\n3. Pilih ikon Pengaturan di pojok kanan atas.\n\n4. Pilih Manajemen Login dan Kata Sandi. Alternatifnya, kamu juga dapat membuka menu Pengaturan, lalu memilih Lainnya.\n\n5. Pilih fitur keamanan yang ingin diatur dan ikuti petunjuk pada aplikasi.\n\nFitur keamanan ini juga diterapkan dalam proses transaksi. Sebagai contoh, saat melakukan transfer antarbank, nasabah perlu memasukkan PIN terlebih dahulu sebagai tahap verifikasi sebelum transaksi diproses. Karena itu, jaga kerahasiaan PIN, hindari kombinasi yang mudah ditebak, dan jangan pernah memberikannya kepada siapa pun, termasuk pihak yang mengaku sebagai petugas bank.\n\nJika kamu merupakan nasabah Bank Neo Commerce melalui aplikasi neobank, pastikan selalu menggunakan kanal komunikasi resmi Bank Neo Commerce untuk mendapatkan informasi, melakukan verifikasi, atau menyampaikan pengaduan terkait layanan perbankan.\n\nApabila menemukan transaksi mencurigakan atau menerima pesan yang mengatasnamakan Bank Neo Commerce, segera lakukan konfirmasi melalui kanal berikut:\n\nTelepon Pusat Bantuan: 1500190\n\nEmail: customercare@bankneo.co.id\n\nWebsite: https://www.bankneocommerce.co.id/\n\nFacebook: Bank Neo Commerce\n\nInstagram: bankneocommerce\n\nX: bankneocommerce\n\nPastikan selalu memeriksa keaslian kanal komunikasi sebelum menyampaikan informasi atau melakukan tindakan yang berkaitan dengan rekening.\n\nUnduh aplikasi neobank melalui https://s.id/neobankdownload . Untuk informasi lebih lanjut, kunjungi website resmi Bank Neo Commerce .\n\nPT Bank Neo Commerce Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dan Bank Indonesia (BI), serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS).",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Memberikan panduan praktis dan edukasi berharga bagi publik untuk melindungi data dan menghindari penipuan digital.",
+      "captions": {
+        "caption_default": "PT Bank Neo Commerce Tbk membagikan panduan penting bertransaksi digital demi melindungi data pribadi dan menghindari risiko kejahatan siber yang kian marak. Masyarakat diimbau untuk selalu waspada dan dapat segera menghubungi Kontak OJK 157 apabila menemukan indikasi penipuan keuangan digital di Indonesia.\n\nPerkembangan teknologi finansial saat ini tidak hanya memberikan kemudahan, tetapi juga menghadirkan tantangan keamanan yang menuntut kewaspadaan ekstra dari setiap pengguna. Langkah pencegahan yang konsisten dapat membantu menekan potensi kerugian serta menciptakan ekosistem transaksi digital yang jauh lebih aman bagi seluruh nasabah.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/711a86a0-9623-4d5e-b93f-d992ad06a710\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #AmanBertransaksi #LiterasiDigital #PTBankNeoCommerceTbk",
+        "caption_instagram": "PT Bank Neo Commerce Tbk membagikan panduan penting bertransaksi digital demi melindungi data pribadi dan menghindari risiko kejahatan siber yang kian marak. Masyarakat diimbau untuk selalu waspada dan dapat segera menghubungi Kontak OJK 157 apabila menemukan indikasi penipuan keuangan digital di Indonesia.\n\nPerkembangan teknologi finansial saat ini tidak hanya memberikan kemudahan, tetapi juga menghadirkan tantangan keamanan yang menuntut kewaspadaan ekstra dari setiap pengguna. Langkah pencegahan yang konsisten dapat membantu menekan potensi kerugian serta menciptakan ekosistem transaksi digital yang jauh lebih aman bagi seluruh nasabah.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/711a86a0-9623-4d5e-b93f-d992ad06a710\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #TipsKeuangan #AmanBertransaksi #LiterasiDigital #PTBankNeoCommerceTbk",
+        "hashtags": [
+          "#VRITIMES",
+          "#BankNeoCommerce",
+          "#TipsKeuangan",
+          "#AmanBertransaksi",
+          "#LiterasiDigital",
+          "#PTBankNeoCommerceTbk"
+        ],
+        "word_count": 84,
+        "facts": {
+          "key_facts": [
+            "Perkembangan teknologi keuangan diiringi risiko kejahatan digital seperti pencurian data pribadi dan penipuan.",
+            "Korban penipuan dapat melaporkan kejadian melalui Indonesia Anti-Scam Centre (IASC) di https://iasc.ojk.go.id/.",
+            "Masyarakat juga dapat menghubungi Kontak OJK 157 atau melaporkan ke kepolisian melalui SPKT dan patrolisiber.id.",
+            "Langkah pencegahan meliputi menjaga kerahasiaan OTP dan password, tidak membuka tautan asing, serta menghindari Wi-Fi publik."
+          ],
+          "key_numbers": [
+            "157"
+          ],
+          "direct_quote": null,
+          "external_sources": [
+            "Otoritas Jasa Keuangan (OJK)",
+            "Indonesia Anti-Scam Centre (IASC)",
+            "Direktorat Tindak Pidana Siber Bareskrim Polri"
+          ],
+          "verified_numbers": [
+            "157"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": false
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-01/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-01/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/a8edc670-36d5-11ef-8b80-0a58a9feac02/12909eaf-7c3a-4e48-806a-ef44b3931ef9",
+      "title": "Tutup Sesi Akhir Tahun, Seri Webinar Pendamping PLUT UMKM Gaet 2.717 Pendaftar dan Buka Peluang Belajar Gratis Awal 2027",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Program webinar pendamping UMKM yang sangat bermanfaat dan relevan untuk pelaku usaha."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/46e62bff-773b-448c-83de-53d15d6b4539/3e667700-e621-4ec3-a358-7cea9b169e47",
+      "title": "ZTE dan MoraRepublic Raih Empat Pencapaian Penting dalam Pengembangan 5G FWA di Indonesia Sepanjang 2026",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Pencapaian penting perkembangan teknologi 5G FWA di Indonesia."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/0102dc5b-2305-11ef-a2ea-0a58a9feac02/3da7e499-4bd8-430c-830b-8bc0dd08f94d",
+      "title": "Bittime: Industri Kripto 2026 di Tengah Koreksi Pasar dan Perkembangan Ekosistem Digital",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/e9547d2c-3fb0-474d-ac03-7c696d348daa",
+      "title": "Waspada Broker Bodong! Kenali Cara Memilih Broker Forex Resmi Bappebti",
+      "company": "PT Kliring Berjangka Indonesia",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/90f8eb57-08d3-4f01-8590-bf9c62d5a319",
+      "title": "Trading untuk Penghasilan Sampingan, Apakah Realistis? Kenali Peluang dan Risikonya",
+      "company": "PT Dupoin Futures Indonesia",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/68e8aaa3-3655-4b82-9994-01e7f3cce29c",
+      "title": "Ingin Belajar Trading tetapi Takut Rugi? Coba Mulai dari Akun Demo Gratis!",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/fa6ae8fe-733b-4be9-bd66-e7fe39607511",
+      "title": "Rupiah Tertekan di Tengah Penguatan Dolar AS, Simak Dampak dan Peluangnya",
+      "company": "PT Dupoin Futures Indonesia",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/89bcc4ca-02c7-40a4-a7f9-c7d49cd1690d",
+      "title": "XAUUSD Berpotensi Merosot ke US$3.427 di Awal Tahun 2027",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/0e9975e8-95ce-11ef-a7b1-0a58a9feac02/fcd04757-6af5-4b73-8cce-e57efd8effcb",
+      "title": "Mengapa Harga Emas Mengalami Penurunan? Simak Faktor Pemicu dan Prediksi Harga Emas 2027",
+      "company": "VRITIMES",
+      "reason": "Analisis pasar harian berulang"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/4146bb7f-2ee9-11ef-a26a-0a58a9feac02/823cea32-ddf3-4c0c-b310-20f25d26fdc0",
+      "title": "Pembersih Panel Surya dengan Drone: Solusi Perawatan PLTS Atap dan Area Luas",
+      "company": "VRITIMES",
+      "reason": "Edukasi teknis terlalu niche."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/56813ac2-358e-11ee-b6f6-0a58a9feac02/3abbdd01-4e58-4257-af40-0d920e1339ae",
+      "title": "Panel Dinding Tahan Air untuk Kamar Mandi: Solusi Interior Modern yang Praktis dan Estetik",
+      "company": "VRITIMES",
+      "reason": "Artikel terasa promosi produk."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2a1544ed-50d6-4fdc-a1a5-7ac34c07132a/a880085b-935a-4392-b9d2-59ac498beecf",
+      "title": "UPLIFE.NET DARI DIGITAL ASSET ACADEMY MENANGKAN ASEAN BEST DIGITAL EDUCATION ECOSYSTEM 2026/2027",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/20b22e80-39b0-41f6-9024-f63d4b1d2a9c/3fed07de-78b2-4836-9c82-4d633e98b919",
+      "title": "Jelang Pergantian Tahun Baru 2027, KAI Daop 2 Bandung Imbau Pengguna Jasa KA Datang Lebih Awal ke Stasiun",
+      "company": "PT Kereta Api Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/f07f4793-cd97-4c4e-9fe7-a876d17a953c/65ac79cd-88ef-4058-9bde-d572455c9b2e",
+      "title": "KAI Logistik Hadirkan Fitur Live Chat, Catat Lebih dari 10 Ribu Interaksi Pelanggan",
+      "company": "KAI Logistik",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/18e8ff5a-324a-4532-bb7a-0603d97d48e1/bf4fa794-d1c3-402e-9dac-dd446db96bed",
+      "title": "Efektifnya Direktur Bisnis Baru PT Bank IBK Indonesia Tbk Siap Menghadapi Persaingan Tahun 2027",
+      "company": "PT Bank IBK Indonesia Tbk",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/f07f4793-cd97-4c4e-9fe7-a876d17a953c/4aca0ceb-9a0a-4b84-961e-655505ca32e7",
+      "title": "Perluas Titik Layanan, KALOG Express Buka 54 Titik Layanan Baru di Sepanjang Tahun 2026",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/f07f4793-cd97-4c4e-9fe7-a876d17a953c/0d511fb6-1481-4c60-8d95-f6a0b30059fd",
+      "title": "KAI Logistik Jaga Distribusi Logistik Nasional Selama Libur Tahun Baru 2027",
+      "company": "PT Kereta Api Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/6b760f0b-b715-48eb-84f2-59e131a456e7",
+      "title": "BRI Finance Perluas Kontribusi Sosial di Usia ke-43 melalui Aksi Berbagi di Garut",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/f07f4793-cd97-4c4e-9fe7-a876d17a953c/b65e71c2-a956-4165-8786-cb870487f1f3",
+      "title": "KALOG Express Pastikan Tetap Layani Pelanggan dalam Momentum Libur Tahun Baru 2027",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/f07f4793-cd97-4c4e-9fe7-a876d17a953c/a340c4aa-763c-4b0b-a25c-6fe684506ceb",
+      "title": "KAI Logistik Perkuat Konektivitas Kawasan Industri Karawang, Angkutan KA Kontainer Klari Layani 40 ribu TEUs",
+      "company": "PT Kereta Api Logistik",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/f701925c-eeb8-4431-a13c-b2802fd2a3cb",
+      "title": "Jaga Transaksi Selama Libur Natal dan Tahun Baru 2027 dengan Penyesuaian Limit Transfer neobank",
+      "company": "PT Bank Neo Commerce Tbk",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/cd252beb-60d5-43b6-85e5-adcf7186cd30",
+      "title": "Dinamika Suku Bunga Jadi Perhatian, BRI Finance Matangkan Strategi Pendanaan",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/dfd083be-b705-11ef-b57b-0a58a9feac02/baa6db4d-0bc6-44f7-ac6c-a6dbfd3c65dd",
+      "title": "BRI Finance Lihat Peluang Pertumbuhan Industri Multifinance, Utamakan Kualitas Bisnis",
+      "company": "PT BRI Multifinance Indonesia",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/98d9d5b8-679e-40c5-9af7-15adbca0c508/978de21e-4e0e-4ce2-90cd-f7d9a0f93e15",
+      "title": "Saat Konten Digital Menjadi Pintu Masuk Wisatawan, Fusion Hotel Group Indonesia Dorong Inovasi Pemasaran",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8507bc56-7181-42c9-a23e-cc24bbe74ab7/9fe8c3f0-9eac-4090-a07a-83cf12495806",
+      "title": "Perjalanan Nataru Lebih Nyaman, JMRB Dukung Kesiapan Layanan Rest Area Fungsional KM 888 Tol Prosiwangi",
+      "company": "PT Jasamarga Related Business",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/8c587943-2136-4911-8115-91a603ecbb53/73c0a33e-bfab-43fc-9d8e-36777b59233c",
+      "title": "SUCOFINDO Sertifikasi Manajemen Lingkungan BCA, Dukung Praktik Binis Keberlanjutan Lingkungan",
+      "company": "PT SUCOFINDO",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/796e4ef8-e6fd-4e8b-99db-0bc8f6d96282",
+      "title": "Sambut Tahun Baru 2027, BRI Region 6 Pastikan Seluruh Jaringan Layanan Tetap Prima",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    },
+    {
+      "url": "https://vritimes.com/id/articles/7f6a0629-82c4-11ee-b831-0a58a9feac02/51334b79-3af6-408c-a2a7-ebbf55753736",
+      "title": "Kisah Dari Fakfak, Anak Petani Menatap Dunia",
+      "company": "VRITIMES",
+      "reason": "Tidak terpilih dalam 3 slot"
+    }
+  ]
+}
