@@ -1,5 +1,26 @@
 [
   {
+    "date": "2027-01-02",
+    "slot": 3,
+    "title": "Yuk, Kenali Modus Social Engineering dan Cara Menghindarinya",
+    "company": "PT Bank Neo Commerce Tbk",
+    "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/deec0160-567e-4185-b499-c9b21c9c0cab"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 2,
+    "title": "Menyambut 2027 Dengan “A Year of Wonders”, Bali Exotic Marine Park Resmi Luncurkan Exotic Wonders Gallery",
+    "company": "Bali Exotic Marine Park",
+    "url": "https://vritimes.com/id/articles/cdfe79fe-96de-40ac-a0ee-5b72edb6fe48/17932c93-bf3b-4ded-9b07-124ae73393c5"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 1,
+    "title": "Indonet Perluas Layanan Bundling Internet, Gratis AI ke Pelanggan Broadband Internet",
+    "company": "Indonet",
+    "url": "https://vritimes.com/id/articles/f320d8e2-b92a-424e-8c05-29eb3b521472/d113c7b7-6f15-4bd9-a1e1-2afbbb18d604"
+  },
+  {
     "date": "2027-01-01",
     "slot": 3,
     "title": "Panduan Bertransaksi Digital: Tips Melindungi Data dan Menghindari Penipuan",
@@ -187,26 +208,5 @@
     "title": "Domestik Tumbuh Solid, Trafik Kargo IPCC Naik 19,47% YoY hingga November 2026",
     "company": "PT Indonesia Kendaraan Terminal Tbk",
     "url": "https://vritimes.com/id/articles/b204b3d2-66bd-4969-84bc-4492f7cafda1/e0601566-9388-4abb-92e2-1f7a4d88ff14"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": 3,
-    "title": "Bangun Follow Up Automation dengan Barantum CRM",
-    "company": "Barantum",
-    "url": "https://vritimes.com/id/articles/e998fa8e-2ede-11ef-8b80-0a58a9feac02/4faebf28-9166-48ae-939a-758a7e93b63f"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": 2,
-    "title": "BRI Region 11 Yogyakarta Bersama YBM BRILiaN Hadirkan Kepedulian Sosial melalui Khitanan Massal 131 Anak, Santunan Mualaf, dan Paket Pendidikan",
-    "company": "PT Bank Rakyat Indonesia",
-    "url": "https://vritimes.com/id/articles/cce54af1-6eeb-4d7e-a350-5a9433099add/93f47662-3129-4cdd-87fc-1d19d712121e"
-  },
-  {
-    "date": "2026-12-21",
-    "slot": 1,
-    "title": "Hisense Raih Berbagai Pengakuan Industri, Perkuat Status sebagai Pemimpin Pasar \"Laser Projection\"",
-    "company": "Hisense",
-    "url": "https://vritimes.com/id/articles/8f23d5a3-dc2e-11ee-a262-0a58a9feac02/b668e048-2a8f-4d34-bfb9-8445cf695e38"
   }
 ]

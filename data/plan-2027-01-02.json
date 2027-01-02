@@ -1,0 +1,240 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:15:47.726969+07:00",
+  "window_start_wib": "2027-01-01T00:00:00+07:00",
+  "window_end_wib": "2027-01-02T08:30:00+07:00",
+  "used_fallback_window": false,
+  "dry_run": false,
+  "slots": [
+    {
+      "slot": 1,
+      "time_wib": "09:00",
+      "theme": "Berita korporasi / pengumuman paling kuat",
+      "article": {
+        "url": "https://vritimes.com/id/articles/f320d8e2-b92a-424e-8c05-29eb3b521472/d113c7b7-6f15-4bd9-a1e1-2afbbb18d604",
+        "title": "Indonet Perluas Layanan Bundling Internet, Gratis AI ke Pelanggan Broadband Internet",
+        "company": "Indonet",
+        "published_at": "2027-01-01T08:45:40+07:00",
+        "category": "Teknologi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/43fcd387-df44-4efd-9fe5-d1f170a4b8cd/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/43fcd387-df44-4efd-9fe5-d1f170a4b8cd/public",
+        "body": "Indonet memperluas layanan bundling internet dengan bonus akses dan AI Credit bagi pelanggan internet broadband, termasuk pelanggan internet rumah dan apartemen, mulai 1 Januari 2027. Melalui penawaran ini, pelanggan dapat menikmati konektivitas Indonet sekaligus mengakses berbagai fitur AI dalam satu platform. Inisiatif ini menjadi bagian dari upaya Indonet untuk memperluas akses dan mendorong pemanfaatan teknologi AI dalam aktivitas digital sehari-hari.\n\nJakarta, 1 Januari 2027 — Indonet memperluas layanan bundling internet dengan bonus akses dan AI Credit untuk pelanggan broadband internet, termasuk pelanggan internet untuk perumahan dan apartemen. Penawaran ini melengkapi layanan serupa yang sebelumnya telah tersedia untuk pelanggan dedicated internet, sehingga memberikan kesempatan lebih luas bagi pelanggan untuk menerapkan teknologi AI dalam aktivitas sehari-hari.\n\nBerdasarkan Survei Penetrasi Internet dan Perilaku Penggunaan Internet 2026 dari Asosiasi Penyelenggara Jasa Internet Indonesia (APJII), pemanfaatan Artificial Intelligence (AI) oleh masyarakat Indonesia mencakup berbagai kebutuhan, mulai dari hiburan melalui pembuatan gambar dan video generatif (36,5%), edukasi dan riset (30,2%), hingga pekerjaan dan produktivitas (26,9%). Beragamnya penggunaan tersebut menunjukkan bahwa AI semakin relevan dalam aktivitas digital sehari-hari. Namun, akses terhadap layanan AI berbayar masih menjadi salah satu pertimbangan bagi pengguna. Melalui perluasan penawaran bundling ini, Indonet ingin memberikan kesempatan lebih luas bagi pelanggan untuk memanfaatkan teknologi AI.\n\n“AI semakin menjadi bagian dari aktivitas digital masyarakat. Kami melihat bahwa internet dan AI merupakan dua hal yang saling melengkapi. Indonet memiliki pengalaman dalam menyediakan layanan konektivitas yang andal, dan kami ingin terus mengembangkan kapabilitas tersebut seiring dengan kemajuan teknologi digital, termasuk AI. Melalui bundling ini, pelanggan dapat menikmati konektivitas Indonet sekaligus mengeksplorasi berbagai kemampuan AI,” ujar Donauly Situmorang, Presiden Direktur Indonet dan CEO Indonesia Group Digital Edge.\n\nMemperluas Kesempatan untuk Mengeksplorasi AI\n\nPlatform AI Indonet mengintegrasikan berbagai kapabilitas mulai dari chat assistant hingga fitur pembuatan gambar dan video dalam satu platform. Melalui layanan internet, gratis AI, pelanggan Indonet dapat mengakses dan memanfaatkan berbagai fitur tersebut sesuai kebutuhan, mulai dari merangkum informasi dan membantu proses belajar hingga menghasilkan konten kreatif.\n\n“Kami menghadirkan layanan bundling ini untuk memberikan nilai tambah dalam berlangganan internet Indonet. Dengan tambahan bonus akses dan AI Credit, pelanggan broadband internet kini dapat menikmati layanan konektivitas sekaligus memanfaatkan berbagai fitur AI melalui platform AI Indonet. Penawaran ini menjadi bagian dari upaya kami untuk terus mengembangkan layanan yang relevan dengan kebutuhan pelanggan,” ujar Yudie Haryanto, Direktur Sales & Marketing Indonet.\n\nUntuk membantu pelanggan mengoptimalkan pemanfaatan fitur AI, Indonet juga menyediakan pelatihan dan workshop online yang membahas cara menggunakan berbagai fitur dalam platform AI Indonet. Informasi mengenai jadwal dan pendaftaran workshop dapat diperoleh melalui akun Instagram resmi Indonet di @indonet.id\n\nLayanan bundling internet, gratis AI untuk pelanggan broadband internet mulai tersedia pada 1 Januari 2027 dan diberikan secara otomatis kepada pelanggan sesuai dengan ketentuan yang berlaku.\n\nInformasi lebih lanjut mengenai layanan dan ketentuan dapat diakses melalui https://indonet.id/id/broadband-internet-id/",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Berita ekspansi layanan bundling dan AI yang kuat untuk slot pagi.",
+      "captions": {
+        "caption_default": "Indonet resmi memperluas layanan bundling internet yang dilengkapi bonus akses serta AI Credit bagi para pelanggan broadband internet, dengan jadwal ketersediaan mulai 1 Januari 2027. Berdasarkan data Asosiasi Penyelenggara Jasa Internet Indonesia (APJII), penetrasi digital terus menunjukkan pertumbuhan signifikan di tengah masyarakat.\n\nAI semakin menjadi bagian dari aktivitas digital masyarakat. Kami melihat bahwa internet dan AI merupakan dua hal yang saling melengkapi. Indonet memiliki pengalaman dalam menyediakan layanan konektivitas yang andal, dan kami ingin terus mengembangkan kapabilitas tersebut seiring dengan kemajuan teknologi digital, termasuk AI. Melalui bundling ini, pelanggan dapat menikmati konektivitas Indonet sekaligus mengeksplorasi berbagai kemampuan AI, ujar Donauly Situmorang selaku Presiden Direktur Indonet dan CEO Indonesia Group Digital Edge.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/f320d8e2-b92a-424e-8c05-29eb3b521472/d113c7b7-6f15-4bd9-a1e1-2afbbb18d604\n\n#VRITIMES #Indonet #Teknologi #ArtificialIntelligence #Internet",
+        "caption_instagram": "Indonet resmi memperluas layanan bundling internet yang dilengkapi bonus akses serta AI Credit bagi para pelanggan broadband internet, dengan jadwal ketersediaan mulai 1 Januari 2027. Berdasarkan data Asosiasi Penyelenggara Jasa Internet Indonesia (APJII), penetrasi digital terus menunjukkan pertumbuhan signifikan di tengah masyarakat.\n\nAI semakin menjadi bagian dari aktivitas digital masyarakat. Kami melihat bahwa internet dan AI merupakan dua hal yang saling melengkapi. Indonet memiliki pengalaman dalam menyediakan layanan konektivitas yang andal, dan kami ingin terus mengembangkan kapabilitas tersebut seiring dengan kemajuan teknologi digital, termasuk AI. Melalui bundling ini, pelanggan dapat menikmati konektivitas Indonet sekaligus mengeksplorasi berbagai kemampuan AI, ujar Donauly Situmorang selaku Presiden Direktur Indonet dan CEO Indonesia Group Digital Edge.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/f320d8e2-b92a-424e-8c05-29eb3b521472/d113c7b7-6f15-4bd9-a1e1-2afbbb18d604\nLink di bio untuk akses cepat.\n\n#VRITIMES #Indonet #Teknologi #ArtificialIntelligence #Internet",
+        "hashtags": [
+          "#VRITIMES",
+          "#Indonet",
+          "#Teknologi",
+          "#ArtificialIntelligence",
+          "#Internet"
+        ],
+        "word_count": 111,
+        "facts": {
+          "key_facts": [
+            "Indonet memperluas layanan bundling internet dengan bonus akses dan AI Credit bagi pelanggan broadband internet.",
+            "Layanan bundling internet dan gratis AI mulai tersedia pada 1 Januari 2027.",
+            "Indonet menyediakan pelatihan dan workshop online untuk membantu pelanggan mengoptimalkan fitur AI."
+          ],
+          "key_numbers": [
+            "1 Januari 2027",
+            "36,5%",
+            "30,2%",
+            "26,9%"
+          ],
+          "direct_quote": {
+            "quote": "AI semakin menjadi bagian dari aktivitas digital masyarakat. Kami melihat bahwa internet dan AI merupakan dua hal yang saling melengkapi. Indonet memiliki pengalaman dalam menyediakan layanan konektivitas yang andal, dan kami ingin terus mengembangkan kapabilitas tersebut seiring dengan kemajuan teknologi digital, termasuk AI. Melalui bundling ini, pelanggan dapat menikmati konektivitas Indonet sekaligus mengeksplorasi berbagai kemampuan AI,",
+            "speaker_name": "Donauly Situmorang",
+            "speaker_role": "Presiden Direktur Indonet dan CEO Indonesia Group Digital Edge"
+          },
+          "external_sources": [
+            "Asosiasi Penyelenggara Jasa Internet Indonesia (APJII)"
+          ],
+          "verified_numbers": [
+            "1 Januari 2027",
+            "36,5%",
+            "30,2%",
+            "26,9%"
+          ],
+          "dropped_numbers": [],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-02/slot-1.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-02/slot-1.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "time_wib": "13:00",
+      "theme": "Human-interest, CSR, atau komunitas",
+      "article": {
+        "url": "https://vritimes.com/id/articles/cdfe79fe-96de-40ac-a0ee-5b72edb6fe48/17932c93-bf3b-4ded-9b07-124ae73393c5",
+        "title": "Menyambut 2027 Dengan “A Year of Wonders”, Bali Exotic Marine Park Resmi Luncurkan Exotic Wonders Gallery",
+        "company": "Bali Exotic Marine Park",
+        "published_at": "2027-01-01T16:57:44+07:00",
+        "category": "Edukasi",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/b03c796f-cfa8-4b4d-ab85-977215e6dab3/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/b03c796f-cfa8-4b4d-ab85-977215e6dab3/public",
+        "body": "Menyambut 2027, Bali Exotic Marine Park membuka Exotic Wonders Gallery untuk publik, ruang edukasi kelautan tempat pengunjung mengenal lumba-lumba sebelum berinteraksi, berlandaskan nilai C.A.R.E: Conservation, Animal Welfare, Research, and Education.\n\nDENPASAR, 1 Januari 2027 — Menyambut tahun 2027, Bali Exotic Marine Park (BEMP) resmi membuka Exotic Wonders Gallery (EWG) untuk publik. Galeri edukasi kelautan seluas 320 meter persegi ini menjadi ruang pengenalan bagi pengunjung untuk memahami lumba-lumba dan ekosistem laut sebelum mengikuti sesi interaksi.\n\nMelalui alur kunjungan baru ini, pengunjung terlebih dahulu menonton tayangan pengantar di Movie Room, lalu berkeliling Exotic Wonders Gallery didampingi steward dan edukator untuk mengenal karakter, anatomi, dan kehidupan mamalia laut. Pendekatan ini bertujuan menumbuhkan rasa hormat dan kekaguman terhadap satwa yang hadir di lembaga konservasi sebagai duta kaumnya untuk mengajari manusia.\n\nExotic Wonders Gallery dikurasi oleh Vincent Ivan Tanaya, BBus(Mktg), dan divalidasi secara ilmiah oleh drh. Ida Bagus Nararya Primastana Adnyana, S.Kh., M.Si., dan drh. Brigita Galilea Adu. Di dalamnya, pengunjung dapat menjumpai instalasi anatomi lumba-lumba, diorama ekosistem laut, materi literasi lingkungan, Segara Classroom, serta Zona Arts & Culture yang mengangkat nilai Tri Hita Karana, termasuk melalui karya fotografi berjudul Tirta Amerta Jati.\n\nPada 2027, BEMP menargetkan 12.000 anak berusia di bawah 12 tahun dari berbagai kebangsaan belajar melalui galeri ini. Pengembangan galeri ini mengacu pada Tujuan Pembangunan Berkelanjutan PBB, terutama SDG 4 tentang pendidikan berkualitas dan SDG 14 tentang ekosistem laut.\n\nKepala Bidang Pengembangan Destinasi Pariwisata Dinas Pariwisata Kota Denpasar, Desak Ayu Made Oka Putri Dewi, menilai wisata edukasi dapat memperkuat variasi daya tarik pariwisata Denpasar sekaligus mendukung peningkatan kunjungan wisatawan.\n\n\"Salah satunya pariwisata edukasi ini memberikan dukungan segmentasi yang sangat positif untuk meningkatkan kunjungan wisatawan ke Bali, khususnya Kota Denpasar,\" katanya.\n\nSementara itu, Pengelola Ekosistem Laut dan Pesisir Ahli Pertama Balai Pengelolaan Kelautan (BPK) Denpasar, Muhammad Dikya Fadilah, menekankan pentingnya kolaborasi berbagai pihak dalam meningkatkan pemahaman masyarakat mengenai konservasi biota laut.\n\n\"Dalam upaya konservasi ini memang kita butuh kolaborasi dan upaya kolektif untuk mendukung perlindungan dari biota-biota di dunia ini,\" ujarnya.\n\nPeresmian Exotic Wonders Gallery digelar pada 30 Desember 2026 dalam rangkaian syukuran akhir tahun bertajuk A Year of Wonders , dihadiri perwakilan BKSDA Bali, Dinas Pariwisata Kota Denpasar, Balai Pengelolaan Kelautan Denpasar, Dinas Kelautan dan Perikanan Provinsi Bali, Universitas Udayana, serta komunitas konservasi dan fotografi.\n\nExotic Wonders Gallery buka setiap hari pukul 10.00–16.00 WITA di Bali Exotic Marine Park, Denpasar, Bali. Galeri dapat dikunjungi sebagai bagian dari kunjungan ke BEMP maupun secara terpisah dengan tiket berkisar antara Rp90.000-Rp120.000. Anak di bawah 1 tahun tidak dikenakan tiket masuk.\n\nInformasi lebih lanjut tersedia melalui exoticwonders.org.",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Fokus pada galeri edukasi konservasi satwa laut yang sangat baik untuk siang hari.",
+      "captions": {
+        "caption_default": "Bali Exotic Marine Park meresmikan Exotic Wonders Gallery seluas 320 meter persegi di Denpasar pada tahun 2026 sebagai ruang edukasi kelautan yang menargetkan 12.000 anak di bawah usia 12 tahun pada 2027.\n\nMenanggapi hal tersebut, menurut data Dinas Pariwisata Kota Denpasar menyatakan bahwa \"Salah satunya pariwisata edukasi ini memberikan dukungan segmentasi yang sangat positif untuk meningkatkan kunjungan wisatawan ke Bali, khususnya Kota Denpasar,\" — Desak Ayu Made Oka Putri Dewi (Kepala Bidang Pengembangan Destinasi Pariwisata Dinas Pariwisata Kota Denpasar).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cdfe79fe-96de-40ac-a0ee-5b72edb6fe48/17932c93-bf3b-4ded-9b07-124ae73393c5\n\n#VRITIMES #BaliExoticMarinePark #Edukasi #PariwisataBali #PressRelease",
+        "caption_instagram": "Bali Exotic Marine Park meresmikan Exotic Wonders Gallery seluas 320 meter persegi di Denpasar pada tahun 2026 sebagai ruang edukasi kelautan yang menargetkan 12.000 anak di bawah usia 12 tahun pada 2027.\n\nMenanggapi hal tersebut, menurut data Dinas Pariwisata Kota Denpasar menyatakan bahwa \"Salah satunya pariwisata edukasi ini memberikan dukungan segmentasi yang sangat positif untuk meningkatkan kunjungan wisatawan ke Bali, khususnya Kota Denpasar,\" — Desak Ayu Made Oka Putri Dewi (Kepala Bidang Pengembangan Destinasi Pariwisata Dinas Pariwisata Kota Denpasar).\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/cdfe79fe-96de-40ac-a0ee-5b72edb6fe48/17932c93-bf3b-4ded-9b07-124ae73393c5\nLink di bio untuk akses cepat.\n\n#VRITIMES #BaliExoticMarinePark #Edukasi #PariwisataBali #PressRelease",
+        "hashtags": [
+          "#VRITIMES",
+          "#BaliExoticMarinePark",
+          "#Edukasi",
+          "#PariwisataBali",
+          "#PressRelease"
+        ],
+        "word_count": 79,
+        "facts": {
+          "key_facts": [
+            "Bali Exotic Marine Park meresmikan Exotic Wonders Gallery seluas 320 meter persegi untuk publik sebagai ruang edukasi kelautan.",
+            "Galeri ini menawarkan berbagai fasilitas termasuk Movie Room, instalasi anatomi lumba-lumba, dan diorama ekosistem laut.",
+            "Pada tahun 2027, BEMP menargetkan 12.000 anak di bawah usia 12 tahun untuk belajar melalui galeri ini.",
+            "Tiket masuk galeri berkisar antara Rp90.000-Rp120.000 dengan operasional setiap hari pukul 10.00–16.00 WITA."
+          ],
+          "key_numbers": [
+            "320",
+            "2027",
+            "12.000",
+            "12",
+            "4",
+            "14",
+            "30",
+            "2026",
+            "16.00",
+            "90.000",
+            "120.000",
+            "1"
+          ],
+          "direct_quote": {
+            "quote": "Salah satunya pariwisata edukasi ini memberikan dukungan segmentasi yang sangat positif untuk meningkatkan kunjungan wisatawan ke Bali, khususnya Kota Denpasar,",
+            "speaker_name": "Desak Ayu Made Oka Putri Dewi",
+            "speaker_role": "Kepala Bidang Pengembangan Destinasi Pariwisata Dinas Pariwisata Kota Denpasar"
+          },
+          "external_sources": [
+            "Dinas Pariwisata Kota Denpasar",
+            "Balai Pengelolaan Kelautan (BPK) Denpasar",
+            "BKSDA Bali",
+            "Dinas Kelautan dan Perikanan Provinsi Bali",
+            "Universitas Udayana"
+          ],
+          "verified_numbers": [
+            "320",
+            "2027",
+            "12.000",
+            "12",
+            "4",
+            "14",
+            "30",
+            "2026",
+            "16.00",
+            "90.000",
+            "120.000",
+            "1"
+          ],
+          "dropped_numbers": [
+            "10.000"
+          ],
+          "quote_verified": true
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-02/slot-2.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-02/slot-2.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "time_wib": "16:00",
+      "theme": "Tips, teknologi, riset, atau edukatif",
+      "article": {
+        "url": "https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/deec0160-567e-4185-b499-c9b21c9c0cab",
+        "title": "Yuk, Kenali Modus Social Engineering dan Cara Menghindarinya",
+        "company": "PT Bank Neo Commerce Tbk",
+        "published_at": "2027-01-01T23:05:04+07:00",
+        "category": "Keamanan Digital",
+        "image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/adc93925-9278-4f30-addf-acce885f6930/public",
+        "raw_image_url": "https://imagedelivery.net/H6_s_Eb_ylTWnSEV3HlmYQ/prd/adc93925-9278-4f30-addf-acce885f6930/public",
+        "body": "Kemajuan teknologi menghadirkan tantangan baru dalam keamanan digital. Salah satunya adalah penyalahgunaan kecerdasan buatan atau Artificial Intelligence (AI) untuk mendukung aksi penipuan.\n\nPelaku dapat memanfaatkan AI untuk membuat pesan lebih meyakinkan, meniru suara seseorang, hingga memanipulasi wajah dalam video. Teknik tersebut kerap digunakan dalam social engineering, yaitu upaya manipulasi psikologis untuk mendorong korban memberikan informasi rahasia atau melakukan transaksi yang menguntungkan pelaku.\n\nModus ini dapat menyasar siapa saja. Karena itu, penting untuk mengenali cara kerja social engineering dan memahami langkah yang dapat dilakukan untuk menjaga keamanan data serta transaksi digital.\n\nSocial engineering merupakan teknik manipulasi psikologis yang digunakan untuk memengaruhi seseorang agar mengungkapkan informasi sensitif atau melakukan tindakan tertentu. Berikut beberapa modus social engineering yang perlu diwaspadai.\n\nAI dapat digunakan untuk membuat pesan atau email phishing yang terlihat meyakinkan. Pelaku biasanya menyampaikan informasi mendesak, seperti rekening bermasalah, hadiah, atau permintaan pembaruan data. Korban kemudian diarahkan ke situs palsu untuk memasukkan username, password, PIN, atau kode verifikasi.\n\nPeriksa alamat situs dan identitas pengirim sebelum mengeklik tautan. Hindari memasukkan data pribadi melalui halaman yang sumbernya tidak jelas.\n\nTeknologi AI memungkinkan pelaku meniru suara seseorang berdasarkan rekaman audio. Suara tiruan tersebut dapat digunakan untuk menyamar sebagai keluarga, teman, atau rekan kerja.\n\nMisalnya, korban menerima telepon dari seseorang yang suaranya menyerupai anggota keluarga dan meminta uang karena keadaan darurat. Sebelum mengirimkan dana, hubungi orang tersebut melalui nomor yang biasa digunakan untuk memastikan kebenaran permintaan.\n\nDeepfake merupakan teknik manipulasi audio atau visual menggunakan AI sehingga seseorang terlihat atau terdengar seolah-olah mengatakan maupun melakukan sesuatu yang sebenarnya tidak pernah terjadi.\n\nPelaku dapat memanfaatkan teknologi ini untuk meniru wajah orang terdekat atau pihak tertentu melalui video. Karena itu, jangan langsung mempercayai instruksi dalam panggilan video. Lakukan verifikasi melalui saluran komunikasi lain yang sudah dikenal.\n\nAda beberapa langkah yang dapat diterapkan untuk mengurangi risiko menjadi korban manipulasi digital dan menjaga keamanan transaksi.\n\nJangan membagikan nomor KTP, CVV, masa berlaku kartu debit, PIN, password, atau kode OTP kepada siapa pun. Jika ada pihak yang meminta informasi tersebut dengan alasan verifikasi rekening, hentikan komunikasi dan hubungi bank melalui kanal resmi.\n\nJangan terburu-buru mengikuti instruksi dari pihak yang mengatasnamakan bank, keluarga, atau institusi tertentu. Periksa kebenaran informasi melalui nomor atau kanal komunikasi resmi yang sudah diketahui.\n\nJika menerima permintaan transfer mendadak, lakukan konfirmasi secara langsung kepada pihak terkait melalui saluran komunikasi lain.\n\nGunakan situs dan aplikasi resmi. Hindari mengeklik tautan atau mengunduh file dari sumber yang tidak dikenal, termasuk aplikasi berformat APK yang dibagikan melalui WhatsApp atau SMS.\n\nSebelum memasukkan data, periksa kembali alamat situs dan pastikan aplikasi diunduh melalui toko aplikasi resmi.\n\nNotifikasi transaksi membantu kamu mengetahui aktivitas rekening dengan lebih cepat. Pastikan izin notifikasi untuk aplikasi neobank sudah aktif melalui pengaturan perangkat agar informasi transaksi dapat diterima.\n\nJika notifikasi tidak muncul, periksa kembali pengaturan notifikasi pada perangkat. Segera hubungi bank melalui kanal resmi jika menemukan transaksi yang tidak dikenali.\n\nSimpan kartu debit di tempat yang aman. Saat menggunakan ATM atau mesin EDC, pastikan tidak ada orang yang melihat ketika kamu memasukkan PIN. Jangan memberikan kartu kepada pihak lain dan periksa kembali kartu setelah transaksi selesai.\n\nBuat password yang panjang, unik, dan sulit ditebak. Hindari menggunakan informasi pribadi atau memakai password yang sama untuk berbagai akun. Manfaatkan autentikasi biometrik atau autentikasi dua faktor jika tersedia.\n\nPastikan nama penerima, nomor rekening, dan nominal transaksi sudah sesuai sebelum mengonfirmasi transfer. Verifikasi secara mandiri setiap permintaan transfer yang diterima melalui telepon atau pesan.\n\nPeriksa riwayat transaksi secara berkala untuk memastikan seluruh aktivitas sesuai dengan penggunaan rekening. Segera hubungi bank jika menemukan transaksi atau aktivitas yang tidak dikenali.\n\nJika menjadi sasaran social engineering, segera hentikan komunikasi dan jangan berikan informasi tambahan. Jika sudah terlanjur membagikan data rahasia atau melakukan transfer, lakukan langkah berikut:\n\n1. Hubungi bank melalui kanal resmi.\n\n2. Simpan bukti-bukti transaksi dan percakapan.\n\n3. Laporkan transaksi penipuan melalui Indonesia Anti-Scam Centre (IASC) di https://iasc.ojk.go.id/ .\n\n4. Ajukan laporan kepada kepolisian untuk proses hukum.\n\nIASC merupakan forum koordinasi yang dipimpin Otoritas Jasa Keuangan (OJK) untuk mempercepat penanganan penipuan transaksi keuangan. Laporan yang masuk dapat diteruskan kepada lembaga keuangan terkait untuk ditindaklanjuti, termasuk upaya penundaan transaksi dan pemblokiran rekening yang terindikasi digunakan dalam penipuan. IASC juga menjadi bagian dari koordinasi penanganan pengaduan bersama Bareskrim Polri.\n\nPastikan hanya mengakses situs resmi IASC melalui alamat iasc.ojk.go.id. Waspadai situs palsu atau pihak yang menjanjikan pengembalian dana dengan meminta biaya, PIN, password, maupun kode OTP.\n\nUntuk mengetahui langkah pelaporan secara lebih lengkap, termasuk dokumen yang perlu disiapkan dan kanal pengaduan yang tersedia, baca artikel [Panduan Bertransaksi Digital: Tips Melindungi Data dan Menghindari Penipuan ].\n\nAplikasi neobank dilengkapi menu Pengaturan Keamanan yang memungkinkan nasabah mengelola pengaturan akun dan transaksi. Melalui menu ini, nasabah dapat mengakses beberapa fitur keamanan, yaitu:\n\n1. Kata Sandi: Mengganti atau mengatur ulang PIN dan kata sandi.\n\n2. Nomor HP: Mengelola nomor ponsel yang terhubung dengan akun.\n\n3. Limit Transfer: Mengatur batas transaksi transfer.\n\n4. Pengaturan Perangkat: Mengelola perangkat yang digunakan untuk mengakses aplikasi.\n\n5. Daftar Izin Sistem: Melihat dan mengelola izin sistem aplikasi.\n\nSelain itu, tersedia pilihan metode login menggunakan Login Password Gestur dan Login Face ID sebagai alternatif autentikasi saat mengakses aplikasi.\n\nUntuk mengakses dan mengatur fitur keamanan tersebut, ikuti langkah berikut:\n\n1. Login ke aplikasi neobank.\n\n2. Buka menu Profil.\n\n3. Pilih ikon Pengaturan di pojok kanan atas.\n\n4. Pilih Manajemen Login dan Kata Sandi. Alternatifnya, kamu juga dapat membuka menu Pengaturan, lalu memilih Lainnya.\n\n5. Pilih fitur keamanan yang ingin diatur dan ikuti petunjuk pada aplikasi.\n\nFitur-fitur tersebut dapat dimanfaatkan untuk membantu menjaga keamanan akun dan mengelola akses transaksi.\n\nJika kamu merupakan nasabah neobank, pastikan selalu menggunakan kanal komunikasi resmi Bank Neo Commerce untuk memperoleh informasi, melakukan verifikasi, atau menyampaikan pengaduan terkait layanan perbankan.\n\nApabila menemukan transaksi mencurigakan atau menerima pesan yang mengatasnamakan Bank Neo Commerce, segera lakukan konfirmasi melalui kanal berikut:\n\nTelepon Pusat Bantuan: 1500190\n\nEmail: customercare@bankneo.co.id\n\nWebsite: https://www.bankneocommerce.co.id/\n\nFacebook: Bank Neo Commerce\n\nInstagram: bankneocommerce\n\nX: bankneocommerce\n\nPastikan selalu memeriksa keaslian kanal komunikasi sebelum menyampaikan informasi atau melakukan tindakan yang berkaitan dengan rekening.\n\nUnduh aplikasi neobank melalui https://s.id/neobankdownload. Untuk informasi lebih lanjut, kunjungi website resmi Bank Neo Commerce .\n\nPT Bank Neo Commerce Tbk berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dan Bank Indonesia (BI), serta merupakan peserta penjaminan Lembaga Penjamin Simpanan (LPS).",
+        "image_width": null,
+        "image_height": null,
+        "low_res": false
+      },
+      "selection_reason": "Tips praktis mengenali modus social engineering sangat relevan untuk publik luas di sore hari.",
+      "captions": {
+        "caption_default": "PT Bank Neo Commerce Tbk mengimbau masyarakat untuk mewaspadai berbagai modus kejahatan digital seperti social engineering yang kini semakin canggih. Pelaku kejahatan siber dapat memanfaatkan teknologi kecerdasan buatan untuk membuat pesan mendesak, meniru suara melalui voice cloning, hingga memanipulasi visual menggunakan deepfake demi mengelabui korban.\n\nUntuk mengantisipasi ancaman tersebut, nasabah dan masyarakat luas diminta agar senantiasa menjaga kerahasiaan data pribadi serta tidak pernah membagikan informasi sensitif seperti kata sandi maupun kode OTP. Edukasi keamanan digital ini diharapkan mampu menekan risiko kerugian finansial akibat penipuan online.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/deec0160-567e-4185-b499-c9b21c9c0cab\n\n#VRITIMES #BankNeoCommerce #KeamananDigital #SocialEngineering #WaspadaScam #PTBankNeoCommerceTbk",
+        "caption_instagram": "PT Bank Neo Commerce Tbk mengimbau masyarakat untuk mewaspadai berbagai modus kejahatan digital seperti social engineering yang kini semakin canggih. Pelaku kejahatan siber dapat memanfaatkan teknologi kecerdasan buatan untuk membuat pesan mendesak, meniru suara melalui voice cloning, hingga memanipulasi visual menggunakan deepfake demi mengelabui korban.\n\nUntuk mengantisipasi ancaman tersebut, nasabah dan masyarakat luas diminta agar senantiasa menjaga kerahasiaan data pribadi serta tidak pernah membagikan informasi sensitif seperti kata sandi maupun kode OTP. Edukasi keamanan digital ini diharapkan mampu menekan risiko kerugian finansial akibat penipuan online.\n\nBaca selengkapnya di VRITIMES 👉 https://vritimes.com/id/articles/2995d474-fa0a-11ed-8a73-0a58a9feac02/deec0160-567e-4185-b499-c9b21c9c0cab\nLink di bio untuk akses cepat.\n\n#VRITIMES #BankNeoCommerce #KeamananDigital #SocialEngineering #WaspadaScam #PTBankNeoCommerceTbk",
+        "hashtags": [
+          "#VRITIMES",
+          "#BankNeoCommerce",
+          "#KeamananDigital",
+          "#SocialEngineering",
+          "#WaspadaScam",
+          "#PTBankNeoCommerceTbk"
+        ],
+        "word_count": 85,
+        "facts": {
+          "key_facts": [
+            "Pelaku kejahatan digital dapat memanfaatkan Artificial Intelligence untuk membuat pesan meyakinkan, meniru suara, hingga memanipulasi wajah dalam video.",
+            "Modus social engineering mencakup phishing dengan pesan mendesak, voice cloning untuk meniru suara, dan deepfake untuk memanipulasi visual.",
+            "Masyarakat diimbau untuk tidak pernah membagikan data rahasia seperti nomor KTP, PIN, password, atau kode OTP kepada siapa pun.",
+            "Korban penipuan dapat melaporkan kasus melalui Indonesia Anti-Scam Centre (IASC) di https://iasc.ojk.go.id/.",
+            "Aplikasi neobank dilengkapi menu Pengaturan Keamanan untuk membantu nasabah mengelola pengaturan akun dan transaksi."
+          ],
+          "key_numbers": [],
+          "direct_quote": null,
+          "external_sources": [
+            "Indonesia Anti-Scam Centre (IASC)",
+            "Otoritas Jasa Keuangan (OJK)",
+            "Bareskrim Polri"
+          ],
+          "verified_numbers": [],
+          "dropped_numbers": [],
+          "quote_verified": false
+        }
+      },
+      "cover_local_path": "/home/runner/work/vritimes-auto-repost/vritimes-auto-repost/output/2027-01-02/slot-3.jpg",
+      "cover_public_url": "https://gradynazaynett.github.io/vritimes-auto-repost/covers/2027-01-02/slot-3.jpg",
+      "low_res_image": false,
+      "status": "planned"
+    }
+  ],
+  "backups": [
+    {
+      "url": "https://vritimes.com/id/articles/7ad328c3-98eb-4943-8e9e-12ce8cc1a55a/d4f95556-85fa-4552-8567-cc13e195308d",
+      "title": "Selamat Tahun Baru 2027 dari Sanct Social: Tahun Pertama Ditutup dengan Lebih dari 11.000 Orang di Platform",
+      "company": "PT Sanct Social Indonesia",
+      "category": "Umum",
+      "reason": "Pencapaian akhir tahun startup sosial yang inspiratif."
+    },
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/a5c804f8-e727-49b4-9a69-c27b4755fa81",
+      "title": "Optimisme BRI Region 6 Menatap Tahun 2027",
+      "company": "VRITIMES",
+      "category": "Umum",
+      "reason": "Kinerja positif perbankan menyambut tahun baru."
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://vritimes.com/id/articles/28496057-5da0-4412-89b7-692d6ef1dda2/a46b6d1a-7ad3-4ebc-a88a-2db77a6924fa",
+      "title": "Kinerja Positif 2026 Sebagai Modal Pertumbuhan Tahun 2027.",
+      "company": "VRITIMES",
+      "reason": "Duplikat konten rilis sebelumnya."
+    }
+  ]
+}
